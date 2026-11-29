@@ -18,10 +18,18 @@ const handleSelect = (menuItem) => {
 </script>
 
 <template>
-  <div class="info-item info-item--nav-menu" aria-label="全澳八州酒庄列表">
+  <nav
+    class="info-item info-item--nav-menu"
+    aria-labelledby="nav-menu-brand nav-menu-title"
+    aria-describedby="nav-menu-usage"
+  >
     <header class="nav-menu-header">
-      <p class="nav-menu-header-title">点击展开全澳八州酒庄列表</p>
+      <p id="nav-menu-brand" class="nav-menu-header-brand">全澳名酒在线首页</p>
+      <p id="nav-menu-title" class="nav-menu-header-title">点击展开全澳八州酒庄列表</p>
     </header>
+    <p id="nav-menu-usage" class="nav-menu-sr-only">
+      全澳八州酒庄目录导航。点选下方州或领地名称，将在新标签页打开该州酒庄列表。
+    </p>
     <ul class="nav-menu-list">
       <li
         v-for="menuItem in navMenuItems"
@@ -36,12 +44,17 @@ const handleSelect = (menuItem) => {
                 fill="currentColor" />
             </svg>
           </span>
-          <span class="nav-menu-name-text pointer" @click.stop="handleSelect(menuItem)">
+          <button
+            type="button"
+            class="nav-menu-name-text"
+            :aria-current="activeRegionPath && menuItem.regionPath === activeRegionPath ? 'true' : undefined"
+            @click.stop="handleSelect(menuItem)"
+          >
             {{ menuItem.navName }}{{ menuItem.capitalLabel }}
-          </span>
+          </button>
         </span>
         <span class="nav-menu-arrow" aria-hidden="true">›</span>
       </li>
     </ul>
-  </div>
+  </nav>
 </template>
