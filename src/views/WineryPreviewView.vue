@@ -11,7 +11,12 @@ import { getAvailableNavRegions, findRegionByPath, getNavDataSync } from '@/util
 import { buildWineGridRoute } from '@/utils/wineGridRoute'
 import { buildWineryDetailRouteTarget } from '@/utils/wineryDetailPage'
 import { resolveWineryItemKey } from '@/utils/wineryItemKey'
-import { resolveWinerySubNavPath, WINERY_DEFAULT_SUB_NAV } from '@/utils/wineryRouteUtils'
+import {
+  buildProducerPublicPath,
+  buildWineryListRouteTarget,
+  resolveWinerySubNavPath,
+  WINERY_DEFAULT_SUB_NAV
+} from '@/utils/wineryRouteUtils'
 import { loadItemRegion, fetchWineryCatalogPage, loadNavCatalog } from '@/utils/catalogRepository'
 import { isApiEnabled } from '@/utils/auswineApi'
 import { withLoading } from '@/utils/loadingUtils'
@@ -48,11 +53,11 @@ const VISIT_FILTER_OPTIONS = [
 ]
 
 const WINERY_SORT_OPTIONS = [
-  { value: 'default', label: '默认排序' },
-  { value: 'nameAsc', label: '名称 A→Z' },
-  { value: 'nameDesc', label: '名称 Z→A' },
-  { value: 'locEn', label: '按英文排序' },
-  { value: 'locCn', label: '按中文排序' },
+  { value: 'default', label: '默认：按邮编、地名' },
+  { value: 'nameAsc', label: '酒庄名称 A→Z' },
+  { value: 'nameDesc', label: '酒庄名称 Z→A' },
+  { value: 'locEn', label: '按英文地名、邮编' },
+  { value: 'locCn', label: '按中文地名、邮编（无中文则按英文）' },
 ]
 
 const PLACEHOLDER_TAG_RE = /^tag\d+$/i
@@ -134,6 +139,21 @@ const pageSeoHeading = computed(() => {
   const region = regionTitle.value || '澳洲'
   const sub = activeSubNavLabel.value || '酒庄'
   return `${region} · ${sub}`
+})
+
+const winerySortHint = computed(() => {
+  switch (winerySortBy.value) {
+    case 'nameAsc':
+      return '当前按酒庄英文名称 A→Z 排列。'
+    case 'nameDesc':
+      return '当前按酒庄英文名称 Z→A 排列。'
+    case 'locEn':
+      return '当前按英文地名与邮编排列。'
+    case 'locCn':
+      return '当前按中文地名与邮编排列；很多地点没有中文译名，这类仍按英文地名排。'
+    default:
+      return '默认按邮编由小到大，同一邮编再按英文地名。'
+  }
 })
 
 const applyWineryListSeo = () => {
@@ -435,7 +455,7 @@ watch(
         const entry = item?.entry
         if (!entry?.regionPath || !entry?.subNavPath) return ''
         const key = resolveWineryItemKey(entry)
-        return toAbsoluteUrl(`winery/${entry.regionPath}/${entry.subNavPath}/${key}`)
+        return toAbsoluteUrl(buildProducerPublicPath(entry.regionPath, entry.subNavPath, key))
       },
     })
   },
@@ -550,13 +570,7 @@ const openWineryPreviewInNewWindow = (menuItem) => {
   if (!regionPathValue) return
   const region = findRegionByPath(regionPathValue)
   const firstSubNav = region?.subNavList?.find((subNav) => subNav?.isShow !== false)?.subNavPath || WINERY_DEFAULT_SUB_NAV
-  const href = router.resolve({
-    name: 'WineryPreview',
-    params: {
-      regionPath: regionPathValue,
-      subNav: firstSubNav
-    }
-  }).href
+  const href = router.resolve(buildWineryListRouteTarget(regionPathValue, firstSubNav)).href
   window.open(href, '_blank', 'noopener,noreferrer')
 }
 
@@ -653,11 +667,10 @@ const handleSearchTargetFocus = async () => {
 
   if (hitRegionPath && hitRegionPath !== regionPath.value) {
     await router.replace({
-      name: 'WineryPreview',
-      params: {
-        regionPath: hitRegionPath,
-        subNav: resolveWinerySubNavPath(hitSubNavPath, currentRegionData.value)
-      },
+      ...buildWineryListRouteTarget(
+        hitRegionPath,
+        resolveWinerySubNavPath(hitSubNavPath, currentRegionData.value)
+      ),
       query: { ...route.query }
     })
     return
@@ -666,8 +679,7 @@ const handleSearchTargetFocus = async () => {
   const resolvedHitSubNav = resolveWinerySubNavPath(hitSubNavPath, currentRegionData.value)
   if (resolvedHitSubNav && resolvedHitSubNav !== currentSubNav.value?.subNavPath) {
     await router.replace({
-      name: 'WineryPreview',
-      params: { regionPath: regionPath.value, subNav: resolvedHitSubNav },
+      ...buildWineryListRouteTarget(regionPath.value, resolvedHitSubNav),
       query: { ...route.query }
     })
     return
@@ -759,13 +771,7 @@ const normalizeSubNavRoute = () => {
   const fallback = enabledSubNavs.value[0]
   if (!fallback) return
   if (!routeSubNavPath || routeSubNavPath !== resolvedSubNav || !byRoute) {
-    router.replace({
-      name: 'WineryPreview',
-      params: {
-        regionPath: regionPath.value,
-        subNav: resolveWinerySubNavPath(routeSubNavPath, currentRegionData.value)
-      }
-    })
+    router.replace(buildWineryListRouteTarget(regionPath.value, resolvedSubNav))
   }
 }
 
@@ -773,13 +779,7 @@ const handleSubNavClick = (subItem) => {
   if (subNavDisabledMap.value[subItem]) return
   const targetSubNav = enabledSubNavs.value.find((subNav) => subNav.subNavName === subItem)
   if (!targetSubNav || !regionPath.value) return
-  router.replace({
-    name: 'WineryPreview',
-    params: {
-      regionPath: regionPath.value,
-      subNav: targetSubNav.subNavPath
-    }
-  })
+  router.replace(buildWineryListRouteTarget(regionPath.value, targetSubNav.subNavPath))
 }
 
 const applyLocalSearch = async () => {
@@ -1023,6 +1023,7 @@ onUnmounted(() => {
         <span v-if="hasActiveWineryFilters">筛选结果 · </span>
         <span v-else>本栏共 </span>
         <strong>{{ filteredDataTotal }}</strong> 家酒庄
+        <span class="wine-filter-hint-sort">{{ winerySortHint }}</span>
       </p>
     </template>
 
@@ -1074,8 +1075,10 @@ onUnmounted(() => {
               :loading="getImageLoading(row.idx)" decoding="async" :fetchpriority="getImageFetchPriority(row.idx)">
           </div>
           <div class="info-title fs16" :title="row.data.title">{{ row.data.title }}</div>
-          <div v-if="row.data.enTitle" class="info-sub info-sub--under-title" :title="row.data.enTitle">
-            {{ row.data.enTitle }}
+          <div class="info-sub-slot">
+            <div v-if="row.data.enTitle" class="info-sub info-sub--under-title" :title="row.data.enTitle">
+              {{ row.data.enTitle }}
+            </div>
           </div>
           <div class="info-meta-line info-meta-line--winery">
             <span class="info-meta-chip info-meta-chip--type">{{ row.display.wineryType }}</span>

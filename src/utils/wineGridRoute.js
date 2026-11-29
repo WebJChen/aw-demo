@@ -38,3 +38,11 @@ export function buildWineGridRoute(options = {}) {
 export function isLegacyWineRegionRouteName(name) {
   return isLegacyRegionRoute(name)
 }
+
+/** 仅属于酒款栏的子路径；与酒庄类型撞名的 other-spirits 不算 */
+export function isWineOnlySubNavPath(subNavPath) {
+  const raw = String(subNavPath || '').trim()
+  if (!raw) return false
+  if (raw.toLowerCase() === 'other-spirits') return false
+  return getWineSubNavCatalog().some((subNav) => subNav?.subNavPath === raw)
+}

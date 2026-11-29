@@ -1,5 +1,6 @@
 import { findRegionByPath } from '@/utils/navHelpers'
 import { useNavStore } from '@/stores/navStore'
+import { isProducerDetailRouteName, isProducerListRouteName } from '@/utils/wineryRouteUtils'
 
 /**
  * 记录酒款网格 / 酒庄页最后访问路由，供根路径恢复。
@@ -11,7 +12,7 @@ export function attachNavRoutePersistence(router, catalogRouteNames) {
     const navStore = useNavStore()
     const params = {}
 
-    if (to.name === 'WineryPreview' || to.name === 'WineryDetail') {
+    if (isProducerListRouteName(to.name) || isProducerDetailRouteName(to.name)) {
       if (typeof to.params.regionPath === 'string' && to.params.regionPath) {
         params.regionPath = to.params.regionPath
       }

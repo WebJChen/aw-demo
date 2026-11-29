@@ -456,24 +456,7 @@ export function buildWineHitKey(regionPath, subNavPath, sourceItemIndex, wineIte
   return buildCatalogHitKey('wine', regionPath, subNavPath, wineItem, sourceItemIndex)
 }
 
-export function buildWineryDetailRouteTarget(regionPath, subNavPath, itemKeyOrIndex) {
-  const raw = String(itemKeyOrIndex ?? '').trim()
-  const itemKey = raw.includes('__')
-    ? raw
-    : buildWineryItemKey(regionPath, subNavPath, itemKeyOrIndex)
-  return {
-    name: 'WineryDetail',
-    params: {
-      regionPath,
-      subNav: subNavPath,
-      itemKey
-    }
-  }
-}
-
-export function buildWineryListRouteTarget(regionPath, subNavPath) {
-  return {
-    name: 'WineryPreview',
-    params: { regionPath, subNav: subNavPath }
-  }
-}
+export {
+  buildWineryDetailRouteTarget,
+  buildWineryListRouteTarget,
+} from '@/utils/wineryRouteUtils'

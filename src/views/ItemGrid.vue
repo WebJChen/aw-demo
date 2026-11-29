@@ -36,7 +36,7 @@ import {
   SEARCH_SOURCE_WINE,
   matchesWineCatalogItem,
 } from '@/utils/searchUtils'
-import { WINERY_DEFAULT_SUB_NAV } from '@/utils/wineryRouteUtils'
+import { buildWineryListRouteTarget, WINERY_DEFAULT_SUB_NAV } from '@/utils/wineryRouteUtils'
 import { buildCatalogHitKey, findCatalogEntryIndexByHitKey } from '@/utils/catalogHitKey'
 import { resolveItemGridImageUrl } from '@/utils/itemImageResolver'
 import { buildWineDisplay } from '@/utils/wineGridExtras'
@@ -138,10 +138,7 @@ const openWineryPreviewInNewWindow = (menuItem) => {
   if (!targetRegionPath) return
   const region = findRegionByPath(targetRegionPath)
   const firstSubNav = region?.subNavList?.find((subNav) => subNav?.isShow !== false)?.subNavPath || WINERY_DEFAULT_SUB_NAV
-  const href = router.resolve({
-    name: 'WineryPreview',
-    params: { regionPath: targetRegionPath, subNav: firstSubNav }
-  }).href
+  const href = router.resolve(buildWineryListRouteTarget(targetRegionPath, firstSubNav)).href
   window.open(href, '_blank', 'noopener,noreferrer')
 }
 
@@ -1168,8 +1165,10 @@ onUnmounted(() => {
             decoding="async" :fetchpriority="getImageFetchPriority(row.idx)">
         </div>
         <div class="info-title fs16" :title="row.data.title">{{ row.data.title }}</div>
-        <div v-if="row.data.enTitle" class="info-sub info-sub--under-title" :title="row.data.enTitle">{{
-          row.data.enTitle }}
+        <div class="info-sub-slot">
+          <div v-if="row.data.enTitle" class="info-sub info-sub--under-title" :title="row.data.enTitle">{{
+            row.data.enTitle }}
+          </div>
         </div>
         <div class="info-ec-score-row" :title="'评分 ' + gridRatingText(row)" role="presentation">
           <span class="info-ec-score-num">{{ gridRatingText(row) }}</span>

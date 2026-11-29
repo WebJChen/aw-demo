@@ -1,4 +1,5 @@
 import { buildWineGridRoute } from '@/utils/wineGridRoute'
+import { buildWineryListRouteTarget } from '@/utils/wineryRouteUtils'
 import { getItemCoverPath } from '@/utils/itemImageResolver'
 import { createCatalogSlugAllocator, createWineSlugAllocator } from '@/utils/catalogHitKey'
 
@@ -459,11 +460,7 @@ const resolveSearchResultRoute = (result, keyword = '') => {
     const subNav =
       result.subNavPath === 'wine' ? 'wineries' : result.subNavPath
     return {
-      name: 'WineryPreview',
-      params: {
-        regionPath: result.regionPath,
-        subNav
-      },
+      ...buildWineryListRouteTarget(result.regionPath, subNav),
       query
     }
   }

@@ -6,6 +6,7 @@ import { storeToRefs } from 'pinia'
 import { useNavStore } from '@/stores/navStore'
 import { buildNavMenuItems, findRegionByPath } from '@/utils/navHelpers'
 import { WINE_GRID_ROUTE_NAME, buildWineGridRoute } from '@/utils/wineGridRoute'
+import { isProducerListRouteName } from '@/utils/wineryRouteUtils'
 import CategoryDetailPanel from '@/views/CategoryDetailPanel.vue'
 import { Z_INDEX } from '@/constants/zIndex'
 
@@ -75,7 +76,7 @@ onUnmounted(() => {
 
 watch(() => [route.name, route.params.regionPath], ([name, regionPathValue]) => {
   if (name === 'OrderList' || name === 'OrderDetail') return
-  if (name === 'WineryPreview') {
+  if (isProducerListRouteName(name)) {
     const region = findRegionByPath(regionPathValue)
     if (region?.navName) navStore.setActiveNav(region.navName)
     return

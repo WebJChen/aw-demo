@@ -10,9 +10,18 @@ import {
 	FALLBACK_WINE_SUB_NAV_PATH,
 	WINE_GRID_ROUTE_NAME,
 	isLegacyWineRegionRouteName,
+	isWineOnlySubNavPath,
 	resolveWineSubNavPath
 } from "@/utils/wineGridRoute"
 import { buildWineryItemKey } from "@/utils/wineryItemKey"
+import {
+	buildWineryDetailRouteTarget,
+	buildWineryListRouteTarget,
+	isProducerDetailRouteName,
+	isProducerListRouteName,
+	resolveWinerySubNavPath,
+	WINERY_DEFAULT_SUB_NAV,
+} from "@/utils/wineryRouteUtils"
 
 const navData = getNavDataSync()
 
@@ -37,6 +46,31 @@ const serviceNavRoutes = [
 	{ name: 'canberra', path: 'canberra' }
 
 ]
+
+const redirectLegacyProducerList = (to) => ({
+	name: 'WineryPreview',
+	params: {
+		regionPath: to.params.regionPath,
+		subNav: typeof to.params.subNav === 'string' && to.params.subNav
+			? to.params.subNav
+			: WINERY_DEFAULT_SUB_NAV
+	},
+	query: to.query
+})
+
+const redirectLegacyProducerDetail = (to) => ({
+	name: 'WineryDetail',
+	params: {
+		regionPath: to.params.regionPath,
+		subNav: to.params.subNav,
+		itemKey: buildWineryItemKey(
+			to.params.regionPath,
+			to.params.subNav,
+			to.params.itemIndex
+		)
+	},
+	query: to.query
+})
 
 
 
@@ -150,27 +184,19 @@ const routes = [
 
 						path: 'winery/:regionPath/:subNav/item/:itemIndex',
 
+						redirect: (to) => redirectLegacyProducerDetail(to)
+
+					},
+
+					{
+
+						path: 'winery/:regionPath/:subNav/:itemKey',
+
 						redirect: (to) => ({
 
 							name: 'WineryDetail',
 
-							params: {
-
-								regionPath: to.params.regionPath,
-
-								subNav: to.params.subNav,
-
-								itemKey: buildWineryItemKey(
-
-									to.params.regionPath,
-
-									to.params.subNav,
-
-									to.params.itemIndex
-
-								)
-
-							},
+							params: to.params,
 
 							query: to.query
 
@@ -180,7 +206,47 @@ const routes = [
 
 					{
 
-						path: 'winery/:regionPath/:subNav/:itemKey',
+						path: 'winery/:regionPath/:subNav?',
+
+						redirect: (to) => redirectLegacyProducerList(to)
+
+					},
+
+					{
+
+						path: 'spirits/:regionPath/:subNav/item/:itemIndex',
+
+						redirect: (to) => redirectLegacyProducerDetail(to)
+
+					},
+
+					{
+
+						path: 'spirits/:regionPath/:subNav/:itemKey',
+
+						redirect: (to) => ({
+
+							name: 'WineryDetail',
+
+							params: to.params,
+
+							query: to.query
+
+						})
+
+					},
+
+					{
+
+						path: 'spirits/:regionPath/:subNav?',
+
+						redirect: (to) => redirectLegacyProducerList(to)
+
+					},
+
+					{
+
+						path: ':regionPath/:subNav/:itemKey',
 
 						name: 'WineryDetail',
 
@@ -190,7 +256,7 @@ const routes = [
 
 					{
 
-						path: 'winery/:regionPath/:subNav?',
+						path: ':regionPath/:subNav?',
 
 						name: 'WineryPreview',
 
@@ -218,21 +284,13 @@ const routes = [
 
 			...serviceNavRoutes.map((item) => ({
 
-				path: `${item.path}/:subNav?`,
+				path: item.path,
 
-				redirect: (to) => ({
+				redirect: () => ({
 
 					name: WINE_GRID_ROUTE_NAME,
 
-					params: {
-
-						subNav: typeof to.params.subNav === 'string' && to.params.subNav
-
-							? to.params.subNav
-
-							: FALLBACK_WINE_SUB_NAV_PATH
-
-					}
+					params: { subNav: FALLBACK_WINE_SUB_NAV_PATH }
 
 				})
 
@@ -284,31 +342,21 @@ const buildRestoreTargetFromLastRoute = (lastRoute, persisted) => {
 
 
 
-	if (lastRoute.name === 'WineryPreview') {
+	if (isProducerListRouteName(lastRoute.name)) {
 
 		const regionPath = String(params.regionPath || '').trim() || navData[0]?.path || 'tasmania'
 
 		const region = findRegionByPath(regionPath)
 
-		const itemSubNav = String(params.subNav || '').trim()
+		const itemSubNav = resolveWinerySubNavPath(params.subNav, region)
 
-			|| region?.subNavList?.find((subNav) => subNav?.isShow !== false)?.subNavPath
-
-			|| 'wineries'
-
-		return {
-
-			name: 'WineryPreview',
-
-			params: { regionPath, subNav: itemSubNav === 'wine' ? 'wineries' : itemSubNav }
-
-		}
+		return buildWineryListRouteTarget(regionPath, itemSubNav)
 
 	}
 
 
 
-	if (lastRoute.name === 'WineryDetail') {
+	if (isProducerDetailRouteName(lastRoute.name)) {
 
 		const regionPath = String(params.regionPath || '').trim() || navData[0]?.path || 'tasmania'
 
@@ -330,13 +378,7 @@ const buildRestoreTargetFromLastRoute = (lastRoute, persisted) => {
 
 		if (!itemKey) return null
 
-		return {
-
-			name: 'WineryDetail',
-
-			params: { regionPath, subNav: itemSubNav, itemKey }
-
-		}
+		return buildWineryDetailRouteTarget(regionPath, itemSubNav, itemKey)
 
 	}
 
@@ -395,6 +437,31 @@ const readPersistedNavState = () => {
 
 
 router.beforeEach((to, _from, next) => {
+
+	if (isProducerListRouteName(to.name) || isProducerDetailRouteName(to.name)) {
+		const regionPath = String(to.params.regionPath || '').trim()
+		const subNav = String(to.params.subNav || '').trim()
+		if (!findRegionByPath(regionPath)) {
+			next({
+				name: WINE_GRID_ROUTE_NAME,
+				params: { subNav: FALLBACK_WINE_SUB_NAV_PATH },
+				replace: true
+			})
+			return
+		}
+		if (isProducerListRouteName(to.name) && (!subNav || isWineOnlySubNavPath(subNav))) {
+			next({
+				name: WINE_GRID_ROUTE_NAME,
+				params: {
+					subNav: isWineOnlySubNavPath(subNav)
+						? subNav
+						: resolveWineSubNavPath({ activeSubNavName: readPersistedNavState()?.activeSubNav })
+				},
+				replace: true
+			})
+			return
+		}
+	}
 
 	if (to.name === WINE_GRID_ROUTE_NAME && !to.params.subNav) {
 
