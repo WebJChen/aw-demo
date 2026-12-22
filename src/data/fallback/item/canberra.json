@@ -1,0 +1,1151 @@
+{
+  "id": 8,
+  "navName": "堪培拉",
+  "capital": "首都领地.ACT",
+  "available": true,
+  "path": "canberra",
+  "subNavList": [
+    {
+      "subNavName": "葡萄酒酒庄",
+      "subNavPath": "wineries",
+      "isShow": true,
+      "itemData": [
+        {
+          "title": "布林达贝拉山",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Brindabella Hills Winery",
+          "region": "堪培拉产区（Canberra District）",
+          "town": "Wallaroo",
+          "postcode": "2618",
+          "info": {
+            "name": "布林达贝拉山（Brindabella Hills Winery）",
+            "desc": "Brindabella Hills Winery在沃拉鲁（Wallaroo），堪培拉产区。园在马兰比吉河（Murrumbidgee）上方山脊，西望布林达贝拉山脉（Brindabellas）。门店周末及多数公共假期可品可售。",
+            "tags": [
+              "品鉴室",
+              "餐厅"
+            ],
+            "terroir": {
+              "summary": "堪培拉以北约25公里。官网写环丘、排水花岗岩土。网店现有庄园Chardonnay、Riesling与起泡桃红。",
+              "subRegion": "堪培拉产区（Canberra District）",
+              "grapes": [
+                "Chardonnay",
+                "Riesling"
+              ]
+            },
+            "story": {
+              "summary": "官网写园与酒厂在起伏丘陵、俯视马兰比吉河。未写开园年份。"
+            },
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "联系页Address：156 Woodgrove Cl, Wallaroo NSW 2618。页眉另写Hall ACT 2618。距霍尔（Hall）约12公里，沿Wallaroo Road；Southwell Road转Brooklands Road再转Woodgrove Close，在路尽头。"
+              },
+              {
+                "label": "预约",
+                "text": "10人以上发问询。不足10人可直接到店。电话(02) 6188 5405。无公开邮箱，用官网表单。"
+              },
+              {
+                "label": "用餐",
+                "text": "餐厅周六、周日，二至三道配酒。婚礼与活动可用两层草坪台。价格以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室",
+              "餐厅"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "156 Woodgrove Cl, Wallaroo NSW 2618"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：(02) 6188 5405（+61 2 6188 5405）；官网联系表单"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周末及多数公共假期10:00–17:00可品可售；工作日仅售酒（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "伊甸路",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Eden Road Wines",
+          "region": "堪培拉产区（Canberra District）",
+          "town": "Murrumbateman",
+          "postcode": "2582",
+          "info": {
+            "name": "伊甸路（Eden Road Wines）",
+            "desc": "Eden Road Wines门店在穆伦巴蒂曼（Murrumbateman），堪培拉产区。2006年成立。Visit页写周四至周日10:00–16:30，只作品鉴，无餐厅。",
+            "tags": [
+              "品鉴室"
+            ],
+            "terroir": {
+              "summary": "两块庄园园均超过五十年。穆伦巴蒂曼园1972年植于原Doonkuna Estate，海拔620米，黑腐殖土覆深黏土，官网写宜Riesling、Sauvignon Blanc与带胡椒的Shiraz。Cullarin园1971年由Edgar Riek始植于乔治湖（Lake George），花岗岩卵石与砂壤，官网写较凉、宜Chardonnay与Pinot Noir。亦向腾巴伦巴（Tumbarumba）、冈达盖（Gundagai）收果。",
+              "subRegion": "堪培拉产区（Canberra District）",
+              "grapes": [
+                "Chardonnay",
+                "Shiraz",
+                "Sangiovese",
+                "Pinot Gris",
+                "Pinot Noir",
+                "Malbec",
+                "Riesling",
+                "Sauvignon Blanc"
+              ]
+            },
+            "story": {
+              "summary": "2006年开业。2017年Celine Rousseau任酿酒：巴黎出生，香槟与波尔多训练，1997年到澳。装瓶在园内完成。",
+              "timeline": [
+                {
+                  "year": "1971",
+                  "title": "Cullarin始植",
+                  "desc": "乔治湖Cullarin园由Edgar Riek始植。"
+                },
+                {
+                  "year": "1972",
+                  "title": "穆伦巴蒂曼园",
+                  "desc": "现庄园园植于原Doonkuna Estate。"
+                },
+                {
+                  "year": "2006",
+                  "title": "成立Eden Road",
+                  "desc": "以两块老藤庄园园与邻近凉爽产区收果做酒。"
+                },
+                {
+                  "year": "2017",
+                  "title": "Celine Rousseau",
+                  "desc": "自Chalkers Crossing加入。"
+                }
+              ]
+            },
+            "awards": [
+              {
+                "title": "Jimmy Watson Trophy",
+                "issuer": "官网Our Story（未写届次）"
+              }
+            ],
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "3182 Barton Highway, Murrumbateman NSW 2582。"
+              },
+              {
+                "label": "预约",
+                "text": "导览品鉴1至8人。电话0466 226 808，邮箱enquiries@edenroadwines.com.au。账务另用accounts@edenroadwines.com.au。"
+              },
+              {
+                "label": "品鉴",
+                "text": "季节5款，含小批量。约1小时。A$20/人，购酒可抵（以每人计）。可另购奶酪盘。无餐厅。价格以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "3182 Barton Highway, Murrumbateman NSW 2582"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：0466 226 808（+61 466 226 808）；邮箱：enquiries@edenroadwines.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周四至周日10:00–16:30（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "四风",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Four Winds Vineyard",
+          "region": "堪培拉产区（Canberra District）",
+          "town": "Murrumbateman",
+          "postcode": "2582",
+          "info": {
+            "name": "四风（Four Winds Vineyard）",
+            "desc": "Four Winds Vineyard在穆伦巴蒂曼（Murrumbateman），堪培拉产区。1998年植园。门店七日开放，有木柴披萨。2019年并入Kyeema Estate园。",
+            "tags": [
+              "品鉴室",
+              "餐厅"
+            ],
+            "terroir": {
+              "summary": "本园约33英亩，1998–1999年植Shiraz、Riesling、Cabernet、Merlot、Sangiovese。Kyeema Estate距此约20分钟拖拉机路程，官网写有Tempranillo、Chardonnay、Viognier，以及旧Penfolds克隆Shiraz与珍藏Merlot。",
+              "subRegion": "堪培拉产区（Canberra District）",
+              "grapes": [
+                "Shiraz",
+                "Riesling",
+                "Cabernet",
+                "Merlot",
+                "Sangiovese",
+                "Tempranillo",
+                "Chardonnay",
+                "Viognier"
+              ]
+            },
+            "story": {
+              "summary": "先向BRL Hardy交售葡萄，并少量自酿。2006年BRL Hardy撤出本产区后加大自酿。2013年门店落成。地名Four Winds来自早年住户Scheherazade。",
+              "timeline": [
+                {
+                  "year": "1998",
+                  "title": "始植",
+                  "desc": "合同售果予BRL Hardy，少量自有标。"
+                },
+                {
+                  "year": "2013",
+                  "title": "门店",
+                  "desc": "联邦拨款建门店。同年获Canberra and Capital Region Tourism Awards的Visitor Experience Award。"
+                },
+                {
+                  "year": "2019",
+                  "title": "Kyeema Estate",
+                  "desc": "并入Kyeema Estate，并以Four Winds标发该园酒。"
+                },
+                {
+                  "year": "2024",
+                  "title": "Jimmy Watson",
+                  "desc": "2023 Shiraz获Melbourne Royal Wine Awards的Jimmy Watson Memorial Trophy。"
+                }
+              ]
+            },
+            "awards": [
+              {
+                "title": "Jimmy Watson Memorial Trophy（2023 Shiraz）",
+                "issuer": "Melbourne Royal Wine Awards",
+                "year": "2024"
+              }
+            ],
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "9 Patemans Lane, Murrumbateman NSW 2582。联系页写距堪培拉城区35公里；Patemans Lane自穆伦巴蒂曼通往冈达鲁（Gundaroo）的Murrumbateman Road岔出。场内免费停车，含两席无障碍车位。"
+              },
+              {
+                "label": "预约",
+                "text": "官网可订室内外桌。周末最多10人，勿拆多单。室内最多6人。15人以上团体套餐仅工作日，坐干草棚外。室内席约90分钟，室外约2小时。电话(02) 6227 0189，邮箱hello@fourwindsvineyard.com.au。"
+              },
+              {
+                "label": "用餐",
+                "text": "披萨：周一至周五12:00–15:00，周六周日11:30–15:30。也可自组冷柜拼盘。室外可带拴绳犬。无障碍停车与卫生间。六瓶及以上官网免运（以结算页为准）。"
+              }
+            ],
+            "services": [
+              "品鉴室",
+              "餐厅"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "9 Patemans Lane, Murrumbateman NSW 2582"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：(02) 6227 0189（+61 2 6227 0189）；邮箱：hello@fourwindsvineyard.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周一至周五11:00–16:00，周六周日11:00–17:00（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "巴顿",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Barton Estate",
+          "region": "堪培拉产区（Canberra District）",
+          "town": "Murrumbateman",
+          "postcode": "2582",
+          "info": {
+            "name": "巴顿（Barton Estate）",
+            "desc": "Barton Estate在穆伦巴蒂曼（Murrumbateman），堪培拉产区。1997年成立。官网写小型家族、庄园果手工酿造。门店周六、周日10:00–17:00。",
+            "tags": [
+              "品鉴室"
+            ],
+            "terroir": {
+              "summary": "官网写用庄园果做堪培拉产区酒。网店页未列出可读酒款表。",
+              "subRegion": "堪培拉产区（Canberra District）"
+            },
+            "story": {
+              "summary": "1997年成立。联系仅官网表单，无公开电话或邮箱。",
+              "year": "1997"
+            },
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "2307 Barton Hwy, Murrumbateman NSW。"
+              },
+              {
+                "label": "预约",
+                "text": "用官网联系表。首页写欢迎团体周末到访。"
+              },
+              {
+                "label": "品鉴",
+                "text": "官网写A$10/人。价格以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "2307 Barton Hwy, Murrumbateman NSW"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "官网联系表单（无公开电话、邮箱）"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周六、周日10:00–17:00（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "潘克赫斯特",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Pankhurst Wines",
+          "region": "堪培拉产区（Canberra District）",
+          "town": "Wallaroo",
+          "postcode": "2618",
+          "info": {
+            "name": "潘克赫斯特（Pankhurst Wines）",
+            "desc": "Pankhurst Wines在沃拉鲁（Wallaroo），堪培拉产区。门店周末及公共假期10:00–17:00坐品。官网建议提前预约。",
+            "tags": [
+              "品鉴室"
+            ],
+            "terroir": {
+              "summary": "官网写低影响田间管理。首页现酒含起泡Pinot Chardonnay、Marsanne、Chardonnay、Pinot Noir、Tempranillo、Cabernet Sauvignon。",
+              "subRegion": "堪培拉产区（Canberra District）",
+              "grapes": [
+                "Pinot Noir",
+                "Chardonnay",
+                "Marsanne",
+                "Tempranillo",
+                "Cabernet Sauvignon"
+              ]
+            },
+            "story": {
+              "summary": "联系页写Allan与Christine Pankhurst。官网未写开园年。"
+            },
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "56 Woodgrove Close, Wallaroo NSW 2618。花园可拴绳带犬，有水碗。"
+              },
+              {
+                "label": "预约",
+                "text": "建议提前约。团体先电话或邮件。手机0418 667 433；联系页另写+61 2 6230 2592。邮箱allanandchristine@pankhurstwines.com.au。"
+              },
+              {
+                "label": "品鉴",
+                "text": "坐品，含园史与种植说明。有品鉴费，VIP会员或购满6瓶免收。周末有新南威尔士州南海岸奶酪盘，建议另约。有旧桶家具与托盘可售。价格以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "56 Woodgrove Close, Wallaroo NSW 2618"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：0418 667 433（+61 418 667 433）；座机：+61 2 6230 2592；邮箱：allanandchristine@pankhurstwines.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周六、周日及公共假期10:00–17:00（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "草鹦鹉葡萄园",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Grass Parrot Vineyard",
+          "region": "新南威尔士州·Rockley Mount",
+          "town": "Rockley Mount",
+          "postcode": "2795",
+          "info": {
+            "name": "草鹦鹉葡萄园（Grass Parrot Vineyard）",
+            "desc": "Grass Parrot Vineyard是Bathurst附近的家族葡萄园，现官网写没有正式对外酒窖门，主要通过邮件和市集售酒。",
+            "tags": [
+              "线上售酒",
+              "市集",
+              "无酒窖门"
+            ],
+            "terroir": {
+              "summary": "巴瑟斯特（Bathurst）附近罗克利芒特（Rockley Mount）的家族葡萄园。没有正式对外酒窖门，售酒走邮件和市集。",
+              "subRegion": "罗克利芒特（Rockley Mount）",
+              "grapes": [
+                "见在售酒款"
+              ],
+              "style": "无线下固定品鉴室"
+            },
+            "story": {
+              "summary": "购买前先用电话或邮件联系。"
+            },
+            "visitGuide": [
+              {
+                "label": "参观",
+                "text": "没有正式公开酒窖门；如要购买请先联系。"
+              }
+            ],
+            "services": [
+              "线上售酒"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "700 Rockley Road, Rockley Mount NSW 2795"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "(02) 6337 2691 / grassparrot2@telstra.com"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "无正式酒窖门；按市集和邮件联系"
+              }
+            ]
+          }
+        },
+        {
+          "title": "马朱拉山",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Mount Majura Vineyard",
+          "region": "堪培拉产区（Canberra District）",
+          "town": "Majura",
+          "postcode": "2609",
+          "info": {
+            "name": "马朱拉山（Mount Majura Vineyard）",
+            "desc": "Mount Majura Vineyard在马朱拉（Majura），堪培拉产区。门店七日10:00–17:00。无餐厅咖啡馆。坐品、季节出品与野餐。",
+            "tags": [
+              "品鉴室"
+            ],
+            "terroir": {
+              "summary": "园约9.3公顷。Tempranillo约占总面积两成，2000年先植Rock Block，2004年将一处Pinot Noir改接为Little Dam，2009年起将Merlot改接为Dry Spur。2008年起有TSG（Tempranillo、Shiraz、Graciano）。官网亦写Riesling、起泡The Silurian与苦艾酒。",
+              "subRegion": "堪培拉产区（Canberra District）",
+              "climate": "大陆性昼夜温差大",
+              "grapes": [
+                "Tempranillo",
+                "Shiraz",
+                "Graciano",
+                "Riesling",
+                "Pinot Noir",
+                "Merlot"
+              ],
+              "style": "TSG、The Silurian起泡、苦艾酒、Piquette"
+            },
+            "story": {
+              "summary": "Tempranillo页写2000年始植、2003年首个年份。联系页活动提到酿酒Jeremy。",
+              "timeline": [
+                {
+                  "year": "2000",
+                  "title": "始植Tempranillo",
+                  "desc": "Rock Block。"
+                },
+                {
+                  "year": "2003",
+                  "title": "首个Tempranillo年份",
+                  "desc": "官网写该年酒仍可饮。"
+                },
+                {
+                  "year": "2008",
+                  "title": "TSG",
+                  "desc": "桶试后固定Tempranillo领头、Shiraz与Graciano入混。"
+                }
+              ]
+            },
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "88 Lime Kiln Road, Majura ACT 2609。预订页写距堪培拉城区约15分钟。可自带野餐毯在门外草地。犬只可，预约备注。全面火险日无园内步道。"
+              },
+              {
+                "label": "预约",
+                "text": "当日须电话(02) 6262 3070或0493 490 220。线上截止提前24小时。周末最多10人同桌。可直接到店，周末不保证有位。无公开门店邮箱；批发另用sales@mountmajura.com.au。"
+              },
+              {
+                "label": "品鉴",
+                "text": "联系页写品鉴10:00–16:00。预订页：Local Favourites A$20/人、Winemakers Choice A$30/人、Tempranillo单块A$40/人、苦艾酒A$20/人；会员双人品鉴可免（须登录）。每场约1小时。可只订桌，按杯或整瓶，拼盘另点；订桌预收A$10/人抵消费。无茶咖啡。价格以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "88 Lime Kiln Road, Majura ACT 2609"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：(02) 6262 3070（+61 2 6262 3070）；手机：0493 490 220（+61 493 490 220）"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "每日10:00–17:00（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "争议角色",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Contentious Character",
+          "region": "堪培拉产区（Canberra District）",
+          "town": "Kingston",
+          "postcode": "2604",
+          "info": {
+            "name": "争议角色（Contentious Character）",
+            "desc": "Contentious Character现门店在金斯顿（Kingston）滨水，堪培拉。首页写都市酒庄，从旺博因（Wamboin）起步，中间经过菲什维克（Fyshwick）Dairy Road。Book页写周二休息。",
+            "tags": [
+              "品鉴室",
+              "餐厅"
+            ],
+            "terroir": {
+              "summary": "Book页写凉爽气候酒，首个年份2015，果来自多个产区。网店分类有红、白、桃红、起泡。",
+              "subRegion": "堪培拉产区（Canberra District）",
+              "style": "红、白、桃红、起泡"
+            },
+            "story": {
+              "summary": "官网写先在旺博因，后迁Dairy Road，现门店在金斯顿滨水Unit 156/45 Eastlake Parade（联系页写原Cinnabar、邻Molto）。"
+            },
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "156/45 Eastlake Parade, Kingston ACT 2604。庭院可坐。"
+              },
+              {
+                "label": "预约",
+                "text": "建议预约，周末与活动尤甚。可只作品鉴。线上品鉴最多12人；更大团至30人邮件bookings@contentiouscharacter.com.au。餐厅订位与12人以上活动：(02) 6238 3830。酒会与网店：cellar@contentiouscharacter.com.au，0408 032 059。"
+              },
+              {
+                "label": "用餐",
+                "text": "Book页：周三16:00–17:00有限菜单，17:00–22:00晚餐；周四至周一11:00–15:00午餐，15:00–17:00有限菜单，17:00–22:00晚餐。有限菜单为tapas、奶酪盘与部分小吃。品鉴约30–45分钟，A$20–50/人，可加拼盘。价格以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室",
+              "餐厅"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "156/45 Eastlake Parade, Kingston ACT 2604"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：(02) 6238 3830（+61 2 6238 3830）；酒会：0408 032 059（+61 408 032 059）；邮箱：bookings@contentiouscharacter.com.au、cellar@contentiouscharacter.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周二休息。周三16:00–22:00，周四至周一11:00–22:00（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subNavName": "洋酒酒庄",
+      "subNavPath": "spirit",
+      "isShow": true,
+      "itemData": [
+        {
+          "title": "堪培拉蒸馏",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "The Canberra Distillery",
+          "region": "堪培拉（Canberra）",
+          "town": "Mitchell",
+          "postcode": "2911",
+          "info": {
+            "name": "堪培拉蒸馏（The Canberra Distillery）",
+            "desc": "The Canberra Distillery在米切尔（Mitchell），70 Dacre Street。首页现写周一至周六10:00–16:00开放，周日及公共假期关闭。不再写装修停业。",
+            "tags": [
+              "品鉴室"
+            ],
+            "terroir": {
+              "summary": "小批量。Experiences页写金酒、伏特加、利口酒、威士忌、朗姆可免费试，或遇当日馏分。",
+              "subRegion": "堪培拉（Canberra）",
+              "style": "金酒、伏特加、利口酒、威士忌、朗姆"
+            },
+            "story": {
+              "summary": "首页写用本地风味与原料试组合。旧稿写装修至2026年初，与现官网开门信息不符，以现页为准。"
+            },
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "70 Dacre St, Mitchell ACT 2911。Experiences页写距城区约10分钟。轮椅可入教室与卫生间。"
+              },
+              {
+                "label": "预约",
+                "text": "团体与课程：info@thecanberradistillery.com.au，电话0493 438 430。上门外场金酒课最少10人。"
+              },
+              {
+                "label": "品鉴",
+                "text": "门店试饮免费。巧克力课A$35/人约1小时（Fudgemental纯素软糖）。金酒汤力课每月周六13:00或15:30，最多12人，含The Lazy Grazer拼盘。团体另有A$50/人1.5小时参观、A$70/人2小时金酒课。价格以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "70 Dacre St, Mitchell ACT 2911"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：0493 438 430（+61 493 438 430）；邮箱：info@thecanberradistillery.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周一至周六10:00–16:00；周日及公共假期关闭（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "仙馔",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Ambrosia Distillery",
+          "region": "堪培拉（Canberra）",
+          "town": "Fyshwick",
+          "postcode": "2906",
+          "info": {
+            "name": "仙馔（Ambrosia Distillery）",
+            "desc": "Ambrosia Distillery现址写5A Geelong Street，菲什维克（Fyshwick）。一人经营。官网无固定钟点，出发前须电话或邮件确认是否在厂。",
+            "tags": [
+              "品鉴室"
+            ],
+            "terroir": {
+              "summary": "首页写澳洲小批量、本地原料。具体酒款表页读不到。另有Ambrosia Lounge鸡尾酒廊，不在同一门牌。",
+              "subRegion": "堪培拉（Canberra）",
+              "style": "风味伏特加、金酒"
+            },
+            "story": {
+              "summary": "首页写一人送货与布展，常不在厂。旧稿Dairy Road套间与现页Geelong Street不一致，以现页为准。"
+            },
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "页上两处：5A Geelong Street, Fyshwick ACT 2906，同段另写ACT 2609。廊在Building 2, 1 Dairy Road, Fyshwick ACT 2609，电话0422 636 314，邮箱tim@ambrosiadistillery.com，钟点与厂区分开。"
+              },
+              {
+                "label": "预约",
+                "text": "到厂先联系Andrew：0431 038 802，andrew@ambrosiadistillery.com。"
+              }
+            ],
+            "services": [
+              "品鉴室"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "5A Geelong Street, Fyshwick ACT 2906"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：0431 038 802（+61 431 038 802）；邮箱：andrew@ambrosiadistillery.com"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "建议联系"
+              }
+            ]
+          }
+        },
+        {
+          "title": "地下烈酒",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Underground Spirits",
+          "region": "堪培拉（Canberra）",
+          "town": "Kambah",
+          "postcode": "2902",
+          "info": {
+            "name": "地下烈酒（Underground Spirits）",
+            "desc": "Underground Spirits酒厂在坎巴（Kambah），2/66 Primmer Court。官网Contact无开门星期。首页主打焦糖伏特加。",
+            "tags": [
+              "品鉴室"
+            ],
+            "terroir": {
+              "summary": "网店现列Caramel Vodka、Caramel Espresso Martini、Gin、Canberra BRAVE Gin、Native Gin、Floriade Gin、夏季Gin。抓取时多款显示售罄。",
+              "subRegion": "堪培拉（Canberra）",
+              "style": "焦糖伏特加、金酒、预调鸡尾酒"
+            },
+            "story": {
+              "summary": "首页写生于堪培拉。官网未写创立年。Our Distillery页404。"
+            },
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "2/66 Primmer Court, Kambah ACT 2902。零售点另见官网stockist页。"
+              },
+              {
+                "label": "预约",
+                "text": "酒厂电话0492 805 716，邮箱sales@undergroundspirits.com.au。旅游局另写0473 550 542，不采用。"
+              },
+              {
+                "label": "购酒配送",
+                "text": "页眉写零售满A$75免运，以结算页为准。"
+              }
+            ],
+            "services": [
+              "品鉴室"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "2/66 Primmer Court, Kambah ACT 2902"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：0492 805 716（+61 492 805 716）；邮箱：sales@undergroundspirits.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "建议联系"
+              }
+            ]
+          }
+        },
+        {
+          "title": "本地烈酒",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Local Spirit Group",
+          "region": "堪培拉（Canberra）",
+          "town": "Hall",
+          "postcode": "2618",
+          "info": {
+            "name": "本地烈酒（Local Spirit Group）",
+            "desc": "Local Spirit Group门店在霍尔（Hall），6a Victoria Street。酒厂在比尔德（Beard），联系页写不对公众开放。Winery页写自有葡萄酒整套仍待上架。",
+            "tags": [
+              "品鉴室"
+            ],
+            "terroir": {
+              "summary": "集团品牌含Local Spirit蒸馏、Flora金酒、Cheers Mate单一麦芽、Unicorn Elixir。门店页写20款以上自有烈酒与利口酒可免费试。冰箱售本产区啤酒，也卖当地葡萄酒。",
+              "subRegion": "堪培拉（Canberra）",
+              "style": "伏特加、金酒、单一麦芽、利口酒、预调鸡尾酒"
+            },
+            "story": {
+              "summary": "堪培拉自有。Winery页写收本区葡萄、整套酒款将在随后数月推出，现不能当已开园酒庄写。"
+            },
+            "visitGuide": [
+              {
+                "label": "怎么去",
+                "text": "接待在6a Victoria Street, Hall ACT 2618。比尔德厂区邮编页写2620，不接待参观。"
+              },
+              {
+                "label": "预约",
+                "text": "包场或团体最多约50人，可自带食物。电话0406 820 082。邮箱Ben@LocalSpirit.co；批发页另写Ben@LocalSpirit.com.au。"
+              },
+              {
+                "label": "用餐",
+                "text": "Food Van Friday：15:00–20:00，餐车约17:00起，轮换餐车看其Facebook。周六周日门店10:00–16:00。试饮免费。价格以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "6a Victoria Street, Hall ACT 2618"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：0406 820 082（+61 406 820 082）；邮箱：Ben@LocalSpirit.co、Ben@LocalSpirit.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周六、周日10:00–16:00。周五餐车夜15:00–20:00（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "subNavName": "其它酒类酒庄",
+      "subNavPath": "other-spirits",
+      "isShow": true,
+      "itemData": [
+        {
+          "title": "首都酿",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Capital Brewing Co",
+          "region": "堪培拉（Canberra）",
+          "town": "Fyshwick",
+          "postcode": "2609",
+          "info": {
+            "name": "首都酿（Capital Brewing Co）",
+            "desc": "Capital Brewing Co在菲什维克（Fyshwick）Dairy Road，堪培拉城区东南。生产罐区与龙头吧同址，户外草坪与Brodburger餐车常驻，可点核心与限定鲜啤。",
+            "tags": [
+              "品鉴室",
+              "酒吧",
+              "啤酒",
+              "简餐",
+              "走入",
+              "携犬"
+            ],
+            "terroir": {
+              "summary": "生产与龙头在Dairy Road工业带，毗邻杰拉博姆贝拉湿地（Jerrabomberra Wetlands）一侧。多龙头轮换核心、试点与季节啤酒；另有收购的Batlow等苹果酒可点。",
+              "subRegion": "堪培拉（Canberra）·菲什维克（Fyshwick）",
+              "style": "精酿啤酒"
+            },
+            "story": {
+              "summary": "约2016年由本地合伙人筹建，2017年Dairy Road厂与龙头吧开业；后扩展员工所有制与气候认证叙述，并收购Batlow Cider品牌。",
+              "timeline": [
+                {
+                  "year": "2016",
+                  "title": "筹建",
+                  "desc": "本地合伙人启动Capital Brewing品牌。"
+                },
+                {
+                  "year": "2017",
+                  "title": "Dairy Road开业",
+                  "desc": "菲什维克生产厂与龙头吧对外开放。"
+                }
+              ]
+            },
+            "visitGuide": [
+              {
+                "label": "预约",
+                "text": "可走入；四人及以上团体官网建议提前订座。厂区参观可联系预订。"
+              },
+              {
+                "label": "品鉴",
+                "text": "可点杯酒、品鉴桨与外带。费与菜单以当日公示为准。"
+              },
+              {
+                "label": "用餐",
+                "text": "场地常驻Brodburger等简餐；以当日公示为准。"
+              },
+              {
+                "label": "携犬",
+                "text": "户外区可携犬（资料有写）。"
+              },
+              {
+                "label": "购酒配送",
+                "text": "龙头吧可外带。以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室",
+              "酒吧",
+              "啤酒",
+              "简餐",
+              "零售"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "Building 3/1 Dairy Road, Fyshwick ACT 2609"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：(02) 6105 9448 / +61 2 6105 9448；邮箱：info@capitalbrewing.co"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周一至周四11:30–21:00，周五至周六11:30–22:00，周日11:30–21:00（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "弯辐",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "BentSpoke Brewing Co",
+          "region": "堪培拉（Canberra）",
+          "town": "Braddon",
+          "postcode": "2612",
+          "info": {
+            "name": "弯辐（BentSpoke Brewing Co）",
+            "desc": "BentSpoke Brewing Co在布拉登（Braddon）Mort Street，堪培拉内北。BrewPub下层吧台与上层酿造同址，日常约二十余款鲜啤与苹果酒，另有手抽艾尔。",
+            "tags": [
+              "品鉴室",
+              "酒吧",
+              "啤酒",
+              "简餐",
+              "走入"
+            ],
+            "terroir": {
+              "summary": "布拉登现场酿造与餐吧一体；Mitchell另有灌装生产仓，常规公众接待以Mort Street为准。龙头含核心、限定、Hopinator调味与手抽。",
+              "subRegion": "堪培拉（Canberra）·布拉登（Braddon）",
+              "style": "精酿啤酒"
+            },
+            "story": {
+              "summary": "2014年6月由酿酒师Richard Watkins与Tracy Margrain在布拉登开业；后在Mitchell增设灌装仓，Crankshaft等酒款多次出现在全国民意啤酒榜。",
+              "timeline": [
+                {
+                  "year": "2014",
+                  "title": "BrewPub开业",
+                  "desc": "布拉登Mort Street现场酿造餐吧对外开放。"
+                },
+                {
+                  "year": "2015",
+                  "title": "Mitchell灌装仓",
+                  "desc": "取得Mitchell第二址作灌装与产能扩展。"
+                }
+              ]
+            },
+            "visitGuide": [
+              {
+                "label": "预约",
+                "text": "可走入；团体宜先联系。入口资料写自Elouera Street一侧。"
+              },
+              {
+                "label": "品鉴",
+                "text": "可点杯酒、品鉴桨、手抽与外带罐/Traveller。费与菜单以当日公示为准。"
+              },
+              {
+                "label": "用餐",
+                "text": "餐吧菜单；以当日公示为准。"
+              },
+              {
+                "label": "购酒配送",
+                "text": "柜台售罐与Traveller灌装。以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室",
+              "酒吧",
+              "啤酒",
+              "简餐",
+              "零售"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "38 Mort Street, Braddon ACT 2612（Entry from Elouera Street）"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：(02) 6257 5220 / +61 2 6257 5220；邮箱：lovebeer@bentspokebrewing.com.au；总询：info@bentspokebrewing.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "每日11:00起至深夜（资料亦写约至午夜）；以当日公示为准（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "密码",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Cypher Brewing Co",
+          "region": "堪培拉（Canberra）",
+          "town": "Gungahlin",
+          "postcode": "2912",
+          "info": {
+            "name": "密码（Cypher Brewing Co）",
+            "desc": "Cypher Brewing Co在冈加林（Gungahlin）Hinder Street，轻轨冈加林广场站旁。约15百升系统现场酿造，十余龙头轮换核心与限定，附餐吧与儿童活动区。",
+            "tags": [
+              "品鉴室",
+              "酒吧",
+              "啤酒",
+              "简餐",
+              "走入"
+            ],
+            "terroir": {
+              "summary": "冈加林镇中心现场酿造餐吧。龙头主打自酿艾尔、拉格与季节限定，厨房为酒吧简餐。",
+              "subRegion": "堪培拉（Canberra）·冈加林（Gungahlin）",
+              "style": "精酿啤酒"
+            },
+            "story": {
+              "summary": "本地团队约2023年在冈加林开设镇区第一家酿造餐吧，强调社区活动与现场鲜啤。",
+              "timeline": [
+                {
+                  "year": "2023",
+                  "title": "开业",
+                  "desc": "Hinder Street酿造餐吧对外开放。"
+                }
+              ]
+            },
+            "visitGuide": [
+              {
+                "label": "预约",
+                "text": "可走入；周末团体宜先在官网订座。"
+              },
+              {
+                "label": "品鉴",
+                "text": "可点自酿龙头与外带。费与菜单以当日公示为准。"
+              },
+              {
+                "label": "用餐",
+                "text": "厨房有独立营业段；以当日公示为准。"
+              },
+              {
+                "label": "购酒配送",
+                "text": "柜台可外带。以当日公示为准。"
+              }
+            ],
+            "services": [
+              "品鉴室",
+              "酒吧",
+              "啤酒",
+              "简餐",
+              "零售"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "Unit 3 & 4, 35 Hinder Street, Gungahlin ACT 2912"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：0423 244 404 / +61 423 244 404；邮箱：info@cypherbrewing.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周一至周二11:00–21:00，周三至周日11:00–23:00（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        },
+        {
+          "title": "威格纳尔",
+          "img": "",
+          "imgSource": [],
+          "enTitle": "Wignall Brewery at The Pot Belly",
+          "region": "堪培拉（Canberra）",
+          "town": "Belconnen",
+          "postcode": "2617",
+          "info": {
+            "name": "威格纳尔（Wignall Brewery at The Pot Belly）",
+            "desc": "Wignall Brewery在贝尔康嫩（Belconnen）Weedon Close的The Pot Belly酒吧内。现场微酿供应店内龙头，英式与澳式风格并存，酒吧亦办现场音乐。",
+            "tags": [
+              "品鉴室",
+              "酒吧",
+              "啤酒",
+              "走入"
+            ],
+            "terroir": {
+              "summary": "接待与微酿同在Pot Belly。小批次现酿常占部分龙头，其余为外购精酿与自有烈酒叙述；以酒吧当日龙头为准。",
+              "subRegion": "堪培拉（Canberra）·贝尔康嫩（Belconnen）",
+              "style": "精酿啤酒"
+            },
+            "story": {
+              "summary": "Pot Belly为贝尔康嫩长驻音乐酒吧；业主团队以Wignall名义在店内微酿，作酒吧配套现酿项目。",
+              "timeline": [
+                {
+                  "year": "1976",
+                  "title": "酒吧沿革",
+                  "desc": "资料记载Pot Belly自1970年代起在贝尔康嫩营业。"
+                }
+              ]
+            },
+            "visitGuide": [
+              {
+                "label": "预约",
+                "text": "可走入；乐队夜与团体宜先联系。"
+              },
+              {
+                "label": "品鉴",
+                "text": "可点Wignall现酿及其他龙头。费与菜单以当日公示为准。"
+              },
+              {
+                "label": "购酒配送",
+                "text": "以酒吧当日零售安排为准。"
+              }
+            ],
+            "services": [
+              "品鉴室",
+              "酒吧",
+              "啤酒"
+            ],
+            "features": [
+              {
+                "icon": "#22c55e",
+                "title": "地址",
+                "desc": "5/26 Weedon Close, Belconnen ACT 2617"
+              },
+              {
+                "icon": "#3b82f6",
+                "title": "联系方式",
+                "desc": "电话：(02) 6251 4530 / +61 2 6251 4530；邮箱：info@potbellybar.com.au"
+              },
+              {
+                "icon": "#f59e0b",
+                "title": "营业时间",
+                "desc": "周三、周四自16:00起，周五自15:00起，周六自16:00起；周一、周二及周日关闭；公共假期关闭；乐队夜可更晚；具体收档以当日公示为准（AEST，澳大利亚东部标准时间）"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

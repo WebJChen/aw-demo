@@ -1,0 +1,25 @@
+{
+  "id": 5,
+  "navName": "维多利亚州",
+  "capital": "墨尔本",
+  "available": true,
+  "path": "victoria",
+  "sharded": true,
+  "subNavList": [
+    {
+      "subNavName": "葡萄酒酒庄",
+      "subNavPath": "wineries",
+      "isShow": true
+    },
+    {
+      "subNavName": "洋酒酒庄",
+      "subNavPath": "spirit",
+      "isShow": true
+    },
+    {
+      "subNavName": "其它酒类酒庄",
+      "subNavPath": "other-spirits",
+      "isShow": true
+    }
+  ]
+}

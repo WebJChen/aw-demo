@@ -1,7 +1,38 @@
 {
   "version": 1,
   "shardMinChars": 102400,
-  "item": {},
+  "item": {
+    "tasmania": [
+      "wineries",
+      "Spirits",
+      "other-spirits"
+    ],
+    "new-south-wales": [
+      "wineries",
+      "Spirits",
+      "other-spirits"
+    ],
+    "south-australia": [
+      "wineries",
+      "spirits",
+      "other-spirits"
+    ],
+    "western-australia": [
+      "wineries",
+      "spirits",
+      "other-spirits"
+    ],
+    "victoria": [
+      "wineries",
+      "spirit",
+      "other-spirits"
+    ],
+    "queensland": [
+      "wineries",
+      "spirit",
+      "other-spirits"
+    ]
+  },
   "wine": {
     "new-south-wales": [
       "red-wine",

@@ -1,0 +1,6215 @@
+{
+  "subNavPath": "other-spirits",
+  "subNavName": "其它酒类酒庄",
+  "isShow": true,
+  "itemData": [
+    {
+      "title": "阳光酿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sunshine Brewery",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Maroochydore",
+      "postcode": "4558",
+      "info": {
+        "name": "阳光酿（Sunshine Brewery）",
+        "desc": "Sunshine Brewery在马鲁奇多（Maroochydore）Fishermans Road，阳光海岸中部。小批次精酿与品鉴酒窖门同址，可试龙头鲜啤并外带。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与酒窖门在Fishermans Road工业带。龙头轮换季节与限定啤酒，强调现场装瓶与鲜度。",
+          "subRegion": "阳光海岸（Sunshine Coast）·马鲁奇多（Maroochydore）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "阳光海岸中部独立精酿接待点，以酒窖门试饮与外带为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日酒窖门可走入；团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "28 Fishermans Road, Maroochydore QLD 4558"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 7 5543 3881"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日12:00–19:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "喧哗",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Brouhaha Brewery",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Baringa",
+      "postcode": "4551",
+      "info": {
+        "name": "喧哗（Brouhaha Brewery）",
+        "desc": "Brouhaha Brewery在巴林加（Baringa）Edison Crescent，阳光海岸。约35百升生产厂与双层龙头吧同址，可俯视酿造区点桨与限定酒。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与龙头在Edison Crescent。约16个龙头主打核心与季节酒；周末常有餐车与现场音乐。",
+          "subRegion": "阳光海岸（Sunshine Coast）·巴林加（Baringa）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "自马勒尼（Maleny）起步，后迁入巴林加专用生产厂与龙头吧；供应昆州零售与酒吧渠道。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入为主，不接受常规订座。团体与活动宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点品鉴桨、杯酒与啤酒鸡尾酒；周末常有轮换餐车。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "户外许可区可携犬（资料有写）。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "龙头吧可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1 Edison Crescent, Baringa QLD 4551"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 5356 9512（酒吧）/ 07 5356 9510（行政）；邮箱：contact@brouhahabrewery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周二15:00–18:00；周三至周四13:00–19:00；周五至周六11:00–22:00；周日11:00–20:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "岸酿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sunshine Coast Brewery",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Kunda Park",
+      "postcode": "4556",
+      "info": {
+        "name": "岸酿（Sunshine Coast Brewery）",
+        "desc": "Sunshine Coast Brewery在昆达园（Kunda Park）Endeavour Drive，马鲁奇多附近工业区。酿造厂与龙头酒吧同址，可点自酿鲜啤、品鉴与灌装外带。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "零售"
+        ],
+        "terroir": {
+          "summary": "门店在Endeavour Drive工业园。龙头直连酒窖；另有酒窖门外带窗。",
+          "subRegion": "阳光海岸（Sunshine Coast）·昆达园（Kunda Park）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "阳光海岸工业区长营独立精酿；酒吧接待已逾二十年量级。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "酒吧与酒窖门可走入；团体宜先致电。"
+          },
+          {
+            "label": "品鉴",
+            "text": "酒吧可点龙头试饮与灌装；酒窖门侧重外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "酒窖门与酒吧均可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "13 Endeavour Drive, Kunda Park QLD 4556"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 5476 6666（+61 7 5476 6666）；邮箱：admin@sunshinecoastbrewery.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "酒吧：周四至周五11:00–18:00、周六11:00–16:00；酒窖门：周二至周三11:00–15:00、周四至周五11:00–18:00、周六11:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "滑流",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Slipstream Brewing",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Yeerongpilly",
+      "postcode": "4105",
+      "info": {
+        "name": "滑流（Slipstream Brewing）",
+        "desc": "Slipstream Brewing在伊龙皮利（Yeerongpilly）Wilkie Street，布里斯班南侧。酿造、酒吧与厨房同址，可在不锈钢酿造设备旁用餐点自酿。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "午餐",
+          "晚餐"
+        ],
+        "terroir": {
+          "summary": "生产主场在Wilkie Street。核心系列与季节酒同厂出品；菜单偏现代澳餐。",
+          "subRegion": "布里斯班（Brisbane）·伊龙皮利（Yeerongpilly）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班独立精酿品牌；Yeerongpilly为生产与接待主场，阳光海岸另有无生产的Social House不单立本条。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可网上订座；走入视空位。团体与活动宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点杯酒、桨与套餐搭配。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "同址厨房供应午餐与晚餐时段餐单。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可外带自酿。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "午餐",
+          "晚餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "94 Wilkie Street, Yeerongpilly QLD 4105"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 3892 4582（+61 7 3892 4582）；邮箱：bookings@slipstreambrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周四11:00–21:00；周五至周六11:00–22:00；周日11:00–21:00；周一休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布酿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Brisbane Brewing Co. West End",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "West End",
+      "postcode": "4101",
+      "info": {
+        "name": "布酿（Brisbane Brewing Co. West End）",
+        "desc": "Brisbane Brewing Co. West End在西区（West End）Boundary Street。现场酿造与龙头吧同址，可看酿造区点自酿、简餐与部分自产烈酒系列。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "西区Boundary Street为现场酿造点。系列含IPA、酸啤等；另有硬柠檬水等延伸饮品。",
+          "subRegion": "布里斯班（Brisbane）·西区（West End）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班本地精酿品牌；西区强调现场酿造与龙头，伍伦加巴（Woolloongabba）另有接待点不并入本条门牌。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可订座；小团体走入视空位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自酿杯酒与简餐。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可外带听装核心系列。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "124 Boundary Street, West End QLD 4101"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 3891 1011（分机2）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四16:00–晚；周五至周六12:00–晚；周日及假日12:00–晚（具体打烊以当日公示为准）（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "暂名",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Working Title Brew Co.",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Newstead",
+      "postcode": "4006",
+      "info": {
+        "name": "暂名（Working Title Brew Co.）",
+        "desc": "Working Title Brew Co.在纽斯特德（Newstead）Doggett Street仓库改造空间。独立酿造餐吧，约12个轮换龙头为现场自酿，并有简餐与街机区。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Doggett Street。龙头轮换浑浊淡色艾尔、西海岸IPA、野生与桶陈等。",
+          "subRegion": "布里斯班（Brisbane）·纽斯特德（Newstead）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "纽斯特德独立酿造餐吧；强调现场自酿与轻松仓库氛围。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可联系订座；走入视空位。活动宜先发邮件。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头杯酒与厨房简餐；另有鸡尾酒与本地酒。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "85 Doggett Street, Newstead QLD 4006"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 3367 0490（+61 7 3367 0490）；邮箱：cheers@workingtitlebrew.co"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四16:00–21:00；周五至周六12:00–22:00；周日12:00–18:00；周一至周二休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "四叉",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "XXXX Brewery",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Milton",
+      "postcode": "4064",
+      "info": {
+        "name": "四叉（XXXX Brewery）",
+        "desc": "XXXX Brewery在米尔顿（Milton）Paten Street，布里斯班西缘。大型生产啤酒厂附Alehouse接待，可预约参观生产线并在酒吧试饮。",
+        "tags": [
+          "参观",
+          "品鉴室",
+          "啤酒",
+          "酒吧"
+        ],
+        "terroir": {
+          "summary": "米尔顿厂区为昆州历史大厂址。参观约90分钟，结束后在Alehouse品鉴；另有活动与宴会空间。",
+          "subRegion": "布里斯班（Brisbane）·米尔顿（Milton）",
+          "style": "精酿与传统拉格等啤酒"
+        },
+        "story": {
+          "summary": "昆州历史啤酒品牌生产参观点；Alehouse承接品鉴、活动与日常酒吧接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "厂区参观须网上预订；Alehouse可走入。须年满18岁参加参观。"
+          },
+          {
+            "label": "品鉴",
+            "text": "参观含随后品鉴；Alehouse另有杯酒与小食。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "参观须知",
+            "text": "须平底封闭鞋；参观前勿饮酒；行李与相机须寄柜；路线含台阶，行动辅助器具可能无法通行。"
+          }
+        ],
+        "services": [
+          "参观",
+          "品鉴室",
+          "酒吧",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "20 Paten Street, Milton QLD 4064"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0460 430 790（Alehouse）；邮箱：XXXX.AleHouse@lionco.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "Alehouse周三至周日约10:30–17:00；参观档同周三至周日（须预订，档期以预订页为准）（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "泊涛",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Balter Brewing Company",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Currumbin Waters",
+      "postcode": "4223",
+      "info": {
+        "name": "泊涛（Balter Brewing Company）",
+        "desc": "Balter Brewing Company在库伦宾沃特斯（Currumbin Waters）Traders Way，黄金海岸。生产仓与龙头吧、啤酒花园同址，可在酿造区旁点限定酒与餐车简餐。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与龙头在Traders Way。多龙头轮换核心与限定；周末常有现场音乐与餐车。",
+          "subRegion": "黄金海岸（Gold Coast）·库伦宾（Currumbin）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "黄金海岸冲浪文化背景的独立精酿；Currumbin Waters为生产与接待主场。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "龙头吧可走入；活动与参观可联系活动邮箱。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点杯酒、限定与非酒精选项；常有餐车。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "因生产许可与市政规定，室内不可携犬。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可购周边与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "14 Traders Way, Currumbin Waters QLD 4223"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 5525 6916（+61 7 5525 6916）；邮箱：events@balter.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四15:00–20:00；周五15:00–21:00；周六12:00–21:00；周日12:00–19:00；周一至周二休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "黑酒花",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Black Hops II",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Biggera Waters",
+      "postcode": "4216",
+      "info": {
+        "name": "黑酒花（Black Hops II）",
+        "desc": "Black Hops II在比格拉沃特斯（Biggera Waters）Pine Ridge Road，为黑酒花生产总部与大型龙头吧。约16个龙头供应自酿，并可预约酿造参观。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "参观"
+        ],
+        "terroir": {
+          "summary": "生产总部在Pine Ridge Road。核心、东海岸系列与限定同厂出品；另有本地酒与手工烈酒杯售。",
+          "subRegion": "黄金海岸（Gold Coast）·比格拉沃特斯（Biggera Waters）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "2015年起于伯利角（Burleigh Heads）车库起步；Biggera Waters为现生产总部。伯利原址龙头另址，本条仅录生产总部。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "龙头吧可走入；订座与活动可选对应门店。酿造参观宜先订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点桨与杯酒。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可外带与购周边。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "参观",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "671 Pine Ridge Road, Biggera Waters QLD 4216"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：taproom@blackhops.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周六12:00–19:00；周日12:00–18:00；周一至周二休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "坚毅",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Fortitude Brewing Co.",
+      "region": "昆士兰州·坦伯林山（Tamborine Mountain）",
+      "town": "Mount Tamborine",
+      "postcode": "4271",
+      "info": {
+        "name": "坚毅（Fortitude Brewing Co.）",
+        "desc": "Fortitude Brewing Co.在坦伯林山（Mount Tamborine）Long Road。酿造厂与约15个龙头同址，另有子品牌Noisy Minor，可点桨、披萨与周末现场音乐。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "会员"
+        ],
+        "terroir": {
+          "summary": "门店在Long Road山城街址。龙头同时供应Fortitude与Noisy Minor；可灌装外带。",
+          "subRegion": "坦伯林山（Tamborine Mountain）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "坦伯林山独立精酿接待点；同址延伸Noisy Minor系列与会员折扣。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可致电订座；活动宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点桨、杯酒与现做披萨。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可灌装与包装外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "零售",
+          "会员"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "165 Long Road, Mount Tamborine QLD 4271"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 5545 4273（+61 7 5545 4273）；邮箱：enquiries@fortitudebrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四11:00–15:00；周五至周六11:00–21:00；周日11:00–17:00（宜先查当日公示）（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "石溪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Stony Creek Brewing Company",
+      "region": "昆士兰州·伊普斯威奇周边（Ipswich）",
+      "town": "Ipswich",
+      "postcode": "4305",
+      "info": {
+        "name": "石溪（Stony Creek Brewing Company）",
+        "desc": "Stony Creek Brewing Company在伊普斯威奇（Ipswich）Limestone Street（Pumpyard）。家庭经营独立精酿，现场酿造并保留部分原4 Hearts系列，可堂食与听周末演出。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "午餐",
+          "晚餐"
+        ],
+        "terroir": {
+          "summary": "接待在Limestone Street遗产厂房。自酿与保留的4 Hearts酒款同售；有室内与可携犬巷弄座位。",
+          "subRegion": "伊普斯威奇（Ipswich）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "约2024年接手原4 Hearts / Pumpyard场地，延续现场酿造与酒吧接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周末与高峰建议网上订座；走入视空位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自酿与简餐。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "巷弄座位可携犬（资料有写）。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "午餐",
+          "晚餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "88 Limestone Street, Ipswich QLD 4305（入口亦见South Street一侧）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0435 380 290 / 0466 672 223"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四12:00–21:00；周五至周六12:00–22:00；周日11:30–17:00；周一至周二休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "铁丘",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Iron Hills Meadery",
+      "region": "昆士兰州·风景环区（Scenic Rim）",
+      "town": "Beaudesert",
+      "postcode": "4285",
+      "info": {
+        "name": "铁丘（Iron Hills Meadery）",
+        "desc": "Iron Hills Meadery在博德瑟特（Beaudesert）William Street。风景环区小批次蜜酒品鉴室，可试干型至甜型蜜酒并自选奶酪盘。",
+        "tags": [
+          "品鉴室",
+          "蜜酒",
+          "简餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "品鉴室在William Street街铺。蜜酒以风景环区蜂蜜为核，风格从传统干型到果味与橡木、甜型轮换。",
+          "subRegion": "风景环区（Scenic Rim）·博德瑟特（Beaudesert）",
+          "style": "蜜酒"
+        },
+        "story": {
+          "summary": "博德瑟特家庭经营蜜酒接待点；强调本地蜂蜜与轻松品鉴。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入；大团体建议先订以便留位与备奶酪盘。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点试饮、杯酒与自选奶酪盘。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "蜜酒",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Unit 1, 15 William Street, Beaudesert QLD 4285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0406 753 171；邮箱：info@ironhillsmeadery.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日11:00–15:00；偶有延长至17:00的市集/长周末，宜先确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "海明威",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hemingway's Brewery Cairns Wharf",
+      "region": "昆士兰州·凯恩斯（Cairns）",
+      "town": "Cairns City",
+      "postcode": "4870",
+      "info": {
+        "name": "海明威（Hemingway's Brewery Cairns Wharf）",
+        "desc": "Hemingway's Brewery Cairns Wharf在凯恩斯（Cairns）Wharf Street邮轮码头遗产建筑。现场酿造餐吧面向三一湾（Trinity Inlet），可点自酿、简餐与水岸座位。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "午餐",
+          "晚餐"
+        ],
+        "terroir": {
+          "summary": "码头厂址可从室内望见酿造设备。自酿搭配水岸餐吧菜单；另有桌球与电子飞镖等休闲设施。",
+          "subRegion": "凯恩斯（Cairns）·码头（Wharf）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "远北昆独立精酿品牌；凯恩斯码头为水岸酿造餐吧之一，另有道格拉斯港等接待点不并入本条门牌。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "2–20人可网上订座；更大团体与活动宜先邮件。走入亦留有座位，高峰或须等候。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自酿杯酒与餐吧菜品。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "厨房约每日12:00–21:00（与酒吧钟点可能不同）。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "午餐",
+          "晚餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "4 Wharf Street, Cairns QLD 4870"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 403 446 386 / +61 482 173 756；邮箱：cnsmanager@hemingwaysbrewery.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日12:00–22:00；厨房约12:00–21:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "马卡利",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Macalister Brewing Company",
+      "region": "昆士兰州·凯恩斯（Cairns）",
+      "town": "Smithfield",
+      "postcode": "4878",
+      "info": {
+        "name": "马卡利（Macalister Brewing Company）",
+        "desc": "Macalister Brewing Company在史密斯菲尔德（Smithfield）Danbulan Street，凯恩斯以北。约3500升微酿与酒吧同址，可从吧台望见酿造区点12个龙头与手拉泵艾尔。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "生产与酒吧在Danbulan Street。自酿为主，另有软饮、葡萄酒与本地烈酒杯售；无餐车时有拼盘。",
+          "subRegion": "凯恩斯（Cairns）·史密斯菲尔德（Smithfield）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "约2017年由Rob与Rachel创办；酿酒师具酿造科学学历，小批次手工出酒。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入；餐车日与周末宜预留时间。活动宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与手拉泵酒；周三/五傍晚与周末常有餐车。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "室内不可携犬（市政规定）；户外可栓留并有水碗。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "6 Danbulan Street, Smithfield QLD 4878"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0408 086 814；邮箱：rob@macalisterbrewingcompany.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三12:00–22:00；周四12:00–19:00；周五至周六12:00–22:00；周日12:00–19:00；周一至周二休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "塞尼",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Selwyn Nicholas Brewing Co.",
+      "region": "昆士兰州·汤斯维尔（Townsville）",
+      "town": "Garbutt",
+      "postcode": "4810",
+      "info": {
+        "name": "塞尼（Selwyn Nicholas Brewing Co.）",
+        "desc": "Selwyn Nicholas Brewing Co.在加巴特（Garbutt）Woolcock Street，汤斯维尔（Townsville）市区西侧。旧健身房改成的微酿场与龙头吧同址，可试本地鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Woolcock Street工业/商业带。轮换龙头强调小批次本地口味。",
+          "subRegion": "汤斯维尔（Townsville）·加巴特（Garbutt）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "汤斯维尔近年新开的微酿接待点，以现场酿造与龙头走入为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日可走入；团体宜先联系。地图源偶见周三开放，以门店当日公示为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "365 Woolcock St, Garbutt QLD 4810"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 402 567 533"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日12:00起（闭店约19:00–21:00不等，AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "铜湖",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Copperlode Brewing Co.",
+      "region": "昆士兰州·凯恩斯（Cairns）",
+      "town": "Edmonton",
+      "postcode": "4869",
+      "info": {
+        "name": "铜湖（Copperlode Brewing Co.）",
+        "desc": "Copperlode Brewing Co.在埃德蒙顿（Edmonton）Hargreaves Street，凯恩斯（Cairns）南郊。酿造用水取自同名水库，酒馆与生产同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "远北热带城区南侧工业带。用水强调来自铜湖坝（Copperlode Dam）周边水源。",
+          "subRegion": "凯恩斯（Cairns）·埃德蒙顿（Edmonton）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "凯恩斯南侧独立精酿，酒馆周末常有餐车，并提供预约参观。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日酒馆可走入；酿造参观多经第三方行程预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐食。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "周五至周六常有合作餐车；其余以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1B Hargreaves St, Edmonton QLD 4869"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 7 4019 7861；邮箱：gm@copperlodebrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四14:00起至较晚；周五至周日12:00起至较晚（AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "弹道",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ballistic Beer Co Salisbury",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Salisbury",
+      "postcode": "4107",
+      "info": {
+        "name": "弹道（Ballistic Beer Co Salisbury）",
+        "desc": "Ballistic Beer Co Salisbury在索尔兹伯里（Salisbury）McCarthy Road，布里斯班（Brisbane）南侧。总部酿造厂与酒窖门同址，可试轮换龙头并参加参观。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "旧军火厂改造的生产总部。约17个轮换龙头，强调现场酿造与酒窖门接待。",
+          "subRegion": "布里斯班（Brisbane）·索尔兹伯里（Salisbury）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "2017年起对外开放的旗舰酿造厂；斯普林菲尔德等分址另核，本条只录生产总部。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日酒窖门可走入；参观与包场宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "周五至周日晚常有餐车；以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "53-55 McCarthy Rd, Salisbury QLD 4107"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3277 6656；邮箱：manager.salisbury@ballisticbeer.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四16:00–19:30；周五13:30–22:00；周六13:00–22:00；周日13:00–19:00（AEST，澳大利亚东部标准时间）；周一至周三休息"
+          }
+        ]
+      }
+    },
+    {
+      "title": "快活谷",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Happy Valley Brewing Co",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Stafford",
+      "postcode": "4053",
+      "info": {
+        "name": "快活谷（Happy Valley Brewing Co）",
+        "desc": "Happy Valley Brewing Co在斯塔福德（Stafford）Wolverhampton Street，布里斯班北侧。独立酿造厂与龙头吧同址，轮换龙头约十余款。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "北布里斯班工业带内的生产兼接待点。强调小批次实验风格与社区龙头。",
+          "subRegion": "布里斯班（Brisbane）·斯塔福德（Stafford）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "约2020年开业的北区独立精酿，由家酿起步做成现场酿造龙头吧。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "厨房时段短于龙头；周四至周日有餐，以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "34 Wolverhampton Street, Stafford QLD 4053"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0451 534 053；邮箱：grasshopper@happyvalleybrewingco.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三16:00–19:00；周四16:00起至较晚；周五至周日12:00起至较晚（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "重犯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Felons Brewing Co",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Brisbane City",
+      "postcode": "4000",
+      "info": {
+        "name": "重犯（Felons Brewing Co）",
+        "desc": "Felons Brewing Co在布里斯班市（Brisbane City）Boundary Street，故事桥（Story Bridge）下霍华德·史密斯码头（Howard Smith Wharves）。现场酿造餐吧与河岸座位同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "河岸工作酿造厂，可在大型发酵罐旁用餐。主打清爽澳式艾尔与轮换限定。",
+          "subRegion": "布里斯班（Brisbane）·市中心河岸",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班河岸大型酿造餐吧；桶厅等分空间另核，本条录Boundary Street生产主场。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日11:00起可走入；室内餐位可订，户外多留走入。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与酿造参观。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "酿造餐厅与炸鱼薯条等分区营业；以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "店内有外带冰箱；网店另售。以结算页为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "户外区可带犬；室内不可。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "5 Boundary Street, Brisbane City QLD 4000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3188 9090；邮箱：contact@felonsbrewingco.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周日11:00起至较晚（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "街区",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Precinct Brewing",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Miami",
+      "postcode": "4220",
+      "info": {
+        "name": "街区（Precinct Brewing）",
+        "desc": "Precinct Brewing在迈阿密（Miami）Christine Avenue，黄金海岸（Gold Coast）中南部。旧工坊改建的现场酿造厂、龙头吧与餐厅同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "黄金海岸近海滩工业街区内的独立酿造。强调本地原料与轮换龙头。",
+          "subRegion": "黄金海岸（Gold Coast）·迈阿密（Miami）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "黄金海岸独立精酿，生产、龙头与餐厅集中在同一址。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "龙头每日约12:00起可走入；团体与参观宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅时段见营业时间卡；可配精酿与简餐。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "17 Christine Ave, Miami QLD 4220"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5576 0108；邮箱：enjoy@precinctbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "龙头约每日12:00起；餐厅周一至周四16:00–22:00，周五至周六12:00–00:00，周日12:00–22:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "神父",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Padre Brewing Co.",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Miami",
+      "postcode": "4220",
+      "info": {
+        "name": "神父（Padre Brewing Co.）",
+        "desc": "Padre Brewing Co.在迈阿密（Miami）Ozone Parade，黄金海岸近海滩。现场酿造与龙头餐吧同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "黄金海岸迈阿密街区的生产兼接待点。龙头与简餐配套。",
+          "subRegion": "黄金海岸（Gold Coast）·迈阿密（Miami）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "黄金海岸独立精酿接待点，生产与龙头同址。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周一至周日可走入；团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "有餐吧菜单；以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "9 Ozone Parade, Miami QLD 4220"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0402 127 418"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四16:00–22:00；周五至周日12:00起至较晚（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "马多克",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Madocke Beer Brewing Company",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Ashmore",
+      "postcode": "4214",
+      "info": {
+        "name": "马多克（Madocke Beer Brewing Company）",
+        "desc": "Madocke Beer Brewing Company在阿什莫尔（Ashmore）Southport Nerang Road，黄金海岸中部。酿造厂与龙头吧同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "黄金海岸内陆干道旁的独立酿造接待点。龙头与厨房同址。",
+          "subRegion": "黄金海岸（Gold Coast）·阿什莫尔（Ashmore）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "黄金海岸独立精酿，以生产仓龙头接待访客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "厨房时段可能略短于龙头；以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "286 Southport Nerang Rd, Ashmore QLD 4214"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0494 371 885；邮箱：info@madocke.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四15:00–21:00；周五11:30–22:00；周六11:30–21:00；周日11:30–19:00（AEST，澳大利亚东部标准时间）；周一至周二休息"
+          }
+        ]
+      }
+    },
+    {
+      "title": "猎鹿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hound and Stag Brewing Co",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Arundel",
+      "postcode": "4214",
+      "info": {
+        "name": "猎鹿（Hound and Stag Brewing Co）",
+        "desc": "Hound and Stag Brewing Co在阿伦德尔（Arundel）Wrights Place，黄金海岸北侧。现场酿造、多龙头与餐厅同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "北黄金海岸工业仓区内的酿造餐吧。约24个龙头，兼现场音乐与包场。",
+          "subRegion": "黄金海岸（Gold Coast）·阿伦德尔（Arundel）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "北黄金海岸大型独立精酿接待点，生产与餐吧同址。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；包场与团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点多龙头试饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "厨房收档早于龙头；以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "指定区域可带犬。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "13 Wrights Pl, Arundel QLD 4214"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0423 103 076；邮箱：manager@houndnstag.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三17:00–22:00；周四15:00–22:00；周五12:00起至较晚；周六11:30起至较晚；周日11:30–19:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "远岭",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Range Brewing Newstead",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Newstead",
+      "postcode": "4006",
+      "info": {
+        "name": "远岭（Range Brewing Newstead）",
+        "desc": "Range Brewing Newstead在纽斯特德（Newstead）Byres Street，布里斯班内城。酿造厂与龙头吧同址，可试鲜啤并点披萨。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "纽斯特德工业街区内的生产主场。帕丁顿、坎普希尔等分址无本条生产，不单立。",
+          "subRegion": "布里斯班（Brisbane）·纽斯特德（Newstead）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班独立精酿品牌的生产龙头；本条只录Newstead酿造主场。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周二至周日可走入；餐位可全日预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头鲜啤。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "有披萨等简餐；以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台与网店可购。以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "4 Byres Street, Newstead QLD 4006"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3113 9058"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周四16:00起至较晚；周五至周日12:00起至较晚（AEST，澳大利亚东部标准时间）；周一休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "全力",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "All Inn Brewing Co",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Banyo",
+      "postcode": "4014",
+      "info": {
+        "name": "全力（All Inn Brewing Co）",
+        "desc": "All Inn Brewing Co在班约（Banyo）Elliott Road，布里斯班北侧。独立酿造厂与酒窖门同址，可试核心与季节款。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "北布里斯班工业带内的基础型独立精酿。啤酒不经巴氏消毒与过滤，多数适合素食饮食者。",
+          "subRegion": "布里斯班（Brisbane）·班约（Banyo）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "约2012年起运营的布里斯班早期独立精酿之一，生产与接待同址。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售罐与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "189 Elliott Rd, Banyo QLD 4014"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0478 519 414"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周三10:00–18:00；周四至周五10:00–21:00；周六12:00–21:00；周日12:00–19:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "努沙头",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Heads of Noosa Brewing Co.",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Noosaville",
+      "postcode": "4566",
+      "info": {
+        "name": "努沙头（Heads of Noosa Brewing Co.）",
+        "desc": "Heads of Noosa Brewing Co.在努萨维尔（Noosaville）Rene Street，阳光海岸（Sunshine Coast）努沙工业区。生产与龙头吧同址，可看酿造、点试饮桨与餐食。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Rene Street工业园。龙头以拉格系列与季节款为主，周五有酒厂参观时段。",
+          "subRegion": "阳光海岸（Sunshine Coast）·努萨维尔（Noosaville）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "努沙地区独立精酿，以现场酿造与工业区龙头吧接待访客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；团体与酒厂参观宜先联系或预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "85 Rene Street, Noosaville QLD 4566"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：1300 143 237"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四、周六至周日11:00–17:30，周五11:00–20:30（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "小巨人",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Young Giants Brewing Co.",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Marcoola",
+      "postcode": "4564",
+      "info": {
+        "name": "小巨人（Young Giants Brewing Co.）",
+        "desc": "Young Giants Brewing Co.在马库拉（Marcoola）Runway Drive，阳光海岸机场一带。现场酿造与龙头吧同址，轮换约十二个龙头，周末常有餐车。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Runway Drive仓储区。龙头从拉格到IPA轮换，强调本地独立酿造。",
+          "subRegion": "阳光海岸（Sunshine Coast）·马库拉（Marcoola）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "阳光海岸机场旁较新的独立精酿接待点，以现场酿造与家庭友好龙头吧为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Unit 6/13 Runway Drive, Marcoola QLD 4564"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：operations@younggiantsbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四15:00–20:00，周五12:00起至较晚，周六11:00起至较晚，周日12:00–19:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "伙计",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Your Mates Brewing Co.",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Warana",
+      "postcode": "4575",
+      "info": {
+        "name": "伙计（Your Mates Brewing Co.）",
+        "desc": "Your Mates Brewing Co.在瓦拉纳（Warana）Technology Drive，阳光海岸中部工业区。生产与YM Bar & Kitchen同址，可点鲜啤与餐食。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与餐吧在Technology Drive。龙头与厨房同楼，另有Cooroy分点不单立。",
+          "subRegion": "阳光海岸（Sunshine Coast）·瓦拉纳（Warana）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "阳光海岸独立精酿品牌，以Warana生产主场与餐吧接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；大团体宜先联系。Cooroy的Crackerjack为另址接待，本条只录Warana生产主场。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "41 Technology Drive, Warana QLD 4575"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 7 5329 4733"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四11:00–21:00，周五至周六11:00–23:00，周日11:00–20:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "海腿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sea Legs Brewing Co.",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Kangaroo Point",
+      "postcode": "4169",
+      "info": {
+        "name": "海腿（Sea Legs Brewing Co.）",
+        "desc": "Sea Legs Brewing Co.在袋鼠角（Kangaroo Point）Main Street，故事桥（Story Bridge）桥下。现场酿造与龙头吧同址，可点鲜啤与餐食。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在桥下滨水街段。龙头与厨房面向桥下步道访客。",
+          "subRegion": "布里斯班（Brisbane）·袋鼠角（Kangaroo Point）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班河边独立精酿，以桥下生产龙头与餐吧为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；订位可通过门店渠道。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "89 Main Street, Kangaroo Point QLD 4169"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 480 178 695"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周日至周四12:00–21:00，周五至周六12:00–23:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "陆海",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Land & Sea Brewery",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Noosaville",
+      "postcode": "4566",
+      "info": {
+        "name": "陆海（Land & Sea Brewery）",
+        "desc": "Land & Sea Brewery在努萨维尔（Noosaville）Venture Drive，亦称The Noosa Beer Company生产主场。现场酿造与餐吧同址，可试本地鲜啤；同址另有蒸馏品牌不并入本条。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Venture Drive工业园。龙头与厨房同址，假期常扩至每日开放。",
+          "subRegion": "阳光海岸（Sunshine Coast）·努萨维尔（Noosaville）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "努沙地区较早的独立精酿接待点，以现场酿造与工业区餐吧为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周二至周日可走入；昆州学校假期常扩至每日。酒厂参观与团体宜先预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "19 Venture Drive, Noosaville QLD 4566"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 7 5455 6128"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周日12:00起至较晚；学校假期可扩至每日约11:30起（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "讲台",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Soapbox Beer",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Fortitude Valley",
+      "postcode": "4006",
+      "info": {
+        "name": "讲台（Soapbox Beer）",
+        "desc": "Soapbox Beer在坚忍谷（Fortitude Valley）Gipps Street。开放式酿造与BrewBar同厅，可看酿造过程并点鲜啤与餐食。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Gipps Street同一开放空间。强调本地手酿与现场龙头。",
+          "subRegion": "布里斯班（Brisbane）·坚忍谷（Fortitude Valley）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "坚忍谷较早的独立精酿接待点，以厅内可见酿造与BrewBar为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周六可走入；团体与活动宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "89-101 Gipps Street, Fortitude Valley QLD 4006"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 492 807 862"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四12:00–22:00，周五至周六12:00–24:00（AEST，澳大利亚东部标准时间）；周日与周一至周二休息。假期或有调整，以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "汤城酿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Townsville Brewing Co.",
+      "region": "昆士兰州·汤斯维尔（Townsville）",
+      "town": "Townsville City",
+      "postcode": "4810",
+      "info": {
+        "name": "汤城酿（Townsville Brewing Co.）",
+        "desc": "Townsville Brewing Co.在汤斯维尔（Townsville）Flinders Street市中心。现场酿造与Brewpub同址，可隔窗看生产线并点鲜啤与餐食。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Flinders Street历史街区。龙头与厨房面向市中心访客。",
+          "subRegion": "汤斯维尔（Townsville）·市中心",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "汤斯维尔市中心长期营业的独立精酿酒厂餐吧。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周一至周六可走入；八人以上宜邮件预订。官网钟点未列周日，正文偶提周日场次，以当日公示为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "252 Flinders Street, Townsville QLD 4810"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 7 4724 2999"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四12:00–21:00，周五至周六12:00–22:00（AEST，澳大利亚东部标准时间）；周日以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "谷花",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Valley Hops Brewing",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Fortitude Valley",
+      "postcode": "4006",
+      "info": {
+        "name": "谷花（Valley Hops Brewing）",
+        "desc": "Valley Hops Brewing在坚忍谷（Fortitude Valley）Ann Street。五楼屋顶为酿造与龙头主场，楼下Beer Garden同址售本厂鲜啤；本条录屋顶生产接待。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产在Ann Street五楼屋顶酿造间，楼下花园吧同址售鲜啤。龙头以本地拉格与淡色艾尔为主。",
+          "subRegion": "布里斯班（Brisbane）·坚忍谷（Fortitude Valley）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "坚忍谷屋顶独立精酿，以现场酿造与屋顶/花园吧接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日屋顶与花园吧可走入；大团体宜先预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "641 Ann Street (Rooftop Level 5), Fortitude Valley QLD 4006"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 7 3114 7447"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "屋顶周三至周日11:30起至较晚（AEST，澳大利亚东部标准时间）；花园吧周三至周六11:30起、周日10:00–20:00。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "大岩",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Big Rock Brewing",
+      "region": "昆士兰州·洛坎普顿（Rockhampton）",
+      "town": "Rockhampton City",
+      "postcode": "4700",
+      "info": {
+        "name": "大岩（Big Rock Brewing）",
+        "desc": "Big Rock Brewing在洛坎普顿（Rockhampton）Quay Street滨河段。现场酿造与龙头吧同址，可点本地鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Quay Street。龙头服务中昆士兰滨河访客。",
+          "subRegion": "洛坎普顿（Rockhampton）·市中心",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "中昆士兰洛坎普顿独立精酿接待点，以现场酿造与滨河龙头吧为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "304 Quay Street, Rockhampton City QLD 4700"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 429 340 598"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三16:00–21:00，周四至周六12:00–22:00，周日12:00–20:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "欢腾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Revel Brewing Co.",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Morningside",
+      "postcode": "4170",
+      "info": {
+        "name": "欢腾（Revel Brewing Co.）",
+        "desc": "Revel Brewing Co.生产主场在莫宁赛德（Morningside）Colmslie Road的Rivermakers园区，现以The Roadhouse & Brewery名义接待。现场酿造与龙头同址，可点本厂鲜啤与餐食。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Rivermakers园区。龙头与厨房同址，对外常标The Roadhouse。",
+          "subRegion": "布里斯班（Brisbane）·莫宁赛德（Morningside）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班东区独立精酿，以Rivermakers生产主场餐吧接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；订位可通过园区/门店渠道。Bulimba等另址不单立。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "82 Colmslie Road, Morningside QLD 4170"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 7 3262 0075"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周五约11:00起至较晚，周六约11:00–21:00，周日约11:00–20:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "徒步",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hiker Brewing Co.",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Salisbury",
+      "postcode": "4107",
+      "info": {
+        "name": "徒步（Hiker Brewing Co.）",
+        "desc": "Hiker Brewing Co.生产主场在索尔兹伯里（Salisbury）Pentex Street。约10百升酿造系统与罐装同址，龙头吧可看酿造并点本厂鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Pentex Street工业址。另有东布里斯班（East Brisbane）分店无生产，不单立。",
+          "subRegion": "布里斯班（Brisbane）·索尔兹伯里（Salisbury）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班南区独立精酿，以索尔兹伯里生产仓龙头接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；团体宜先联系。东布里斯班另址不单立。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "81 Pentex Street, Salisbury QLD 4107"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0421 486 054"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周三12:00–18:00，周四12:00–19:00，周五至周六12:00起至较晚，周日12:00–19:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "拳师",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Boxer Brewing Co.",
+      "region": "昆士兰州·坦伯林山（Tamborine Mountain）",
+      "town": "Tamborine Mountain",
+      "postcode": "4272",
+      "info": {
+        "name": "拳师（Boxer Brewing Co.）",
+        "desc": "Boxer Brewing Co.在坦伯林山（Tamborine Mountain）Main Western Road，与女巫瀑布酒庄（Witches Falls Winery）同址分营。酿造与龙头体育吧The Kennel同址，每日开放。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Main Western Road。与同址酒庄分营，酒款不交叉点单。",
+          "subRegion": "坦伯林山（Tamborine Mountain）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "坦伯林山独立精酿，由女巫瀑布酒庄主理人创办，以山地水源与现场酿造接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；与同址酒庄分营，品酒不在龙头吧交叉服务。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "79 Main Western Road, Tamborine Mountain QLD 4272"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5545 2609"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四、周日10:00–17:00，周五至周六10:00–19:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "渴酋",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Thirsty Chiefs Brewing Company",
+      "region": "昆士兰州·莫顿湾（Moreton Bay）",
+      "town": "North Lakes",
+      "postcode": "4509",
+      "info": {
+        "name": "渴酋（Thirsty Chiefs Brewing Company）",
+        "desc": "Thirsty Chiefs Brewing Company在北湖（North Lakes）Wills Street。现场酿造啤酒与苹果酒，龙头吧与工业酿造同址，可点本厂鲜啤并灌装客用桶。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在北湖工业单元。啤酒、苹果酒与姜汁啤同厂。",
+          "subRegion": "莫顿湾（Moreton Bay）·北湖（North Lakes）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "莫顿湾北区独立精酿，以北湖生产仓龙头与客用酿造体验接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周二至周六可走入；周日时段以当日公示或电话确认为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带；可灌装客用桶。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "4/4 Wills Street, North Lakes QLD 4509"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3880 6600"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二10:00–17:00，周三约10:00–18:00，周四10:00起至较晚，周五至周六10:00–24:00（AEST，澳大利亚东部标准时间）；周一休息；周日以公示或电话为准。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "嬉酒花",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hip Hops Brewers",
+      "region": "昆士兰州·莫顿湾（Moreton Bay）",
+      "town": "Brendale",
+      "postcode": "4500",
+      "info": {
+        "name": "嬉酒花（Hip Hops Brewers）",
+        "desc": "Hip Hops Brewers在布伦代尔（Brendale）South Pine Road的The Sheds园区。生产与龙头同址，可点试饮桨、参观酿造并用餐。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在The Sheds。现场可安排团体试饮与酒厂参观（宜先约）。",
+          "subRegion": "莫顿湾（Moreton Bay）·布伦代尔（Brendale）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "莫顿湾独立精酿，以布伦代尔园区生产龙头接待访客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；团体试饮与参观宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮桨与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "264 South Pine Road, Brendale QLD 4500"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3448 9339"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四11:00–20:00，周五至周六11:00–22:00，周日11:00–18:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "十趾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "10 Toes Brewing",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Buderim",
+      "postcode": "4556",
+      "info": {
+        "name": "十趾（10 Toes Brewing）",
+        "desc": "10 Toes Brewing生产主场在北布德里姆（North Buderim）Pittards Road。大型酿造系统与龙头同址，可点本厂鲜啤与餐食；亚历山德拉岬（Alexandra Headland）Sugar Road为另址龙头，不单立。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Pittards Road。Sugar Road另址为小规模龙头，不单立。",
+          "subRegion": "阳光海岸（Sunshine Coast）·布德里姆（Buderim）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "阳光海岸独立精酿，以布德里姆生产主场龙头接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；布德里姆可订位。Sugar Road另址不单立。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Shop 16, 1-5 Pittards Road, Buderim QLD 4556"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5373 5003"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四12:00起至较晚，周五至周六11:00起至较晚，周日11:00–18:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "港湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Scarborough Harbour Brewing Co.",
+      "region": "昆士兰州·莫顿湾（Moreton Bay）",
+      "town": "Scarborough",
+      "postcode": "4020",
+      "info": {
+        "name": "港湾（Scarborough Harbour Brewing Co.）",
+        "desc": "Scarborough Harbour Brewing Co.在斯卡伯勒（Scarborough）Bird O'Passage Parade码头。酿造、装桶与罐装在引擎室（Engine Room）同址，滨水龙头可点本厂鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在斯卡伯勒码头滨水址。引擎室承担酿造与罐装。",
+          "subRegion": "莫顿湾（Moreton Bay）·斯卡伯勒（Scarborough）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "雷德克利夫半岛滨水独立精酿，以码头生产龙头接待访客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周末现场音乐等活动宜先查公示。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "21 Bird O'Passage Parade, Scarborough QLD 4020"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：1800 727 104"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四12:00–21:00，周五12:00起至较晚，周六11:00起至较晚，周日11:00–20:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "马特索",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Matso's Sunshine Coast",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Eumundi",
+      "postcode": "4562",
+      "info": {
+        "name": "马特索（Matso's Sunshine Coast）",
+        "desc": "Matso's Sunshine Coast在尤蒙迪（Eumundi）Memorial Drive。姜汁啤与芒果啤等在现场酿造，与餐吧、啤酒花园同址，每日开放。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在尤蒙迪。东岸主场；西澳布鲁姆（Broome）原址不在本州条目。",
+          "subRegion": "阳光海岸（Sunshine Coast）·尤蒙迪（Eumundi）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "阳光海岸东岸酿造餐吧，以现场酿造姜汁啤系列与每日开放的滨内陆龙头接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；可订位。厨房约自11:00起。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "85 Memorial Drive, Eumundi QLD 4562"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5319 1290"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约10:00起至较晚（AEST，澳大利亚东部标准时间）；厨房约11:00–20:00。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "绯红雀",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Crimson Finch Brewery",
+      "region": "昆士兰州·耶普恩（Yeppoon）",
+      "town": "Yeppoon",
+      "postcode": "4703",
+      "info": {
+        "name": "绯红雀（Crimson Finch Brewery）",
+        "desc": "Crimson Finch Brewery在耶普恩（Yeppoon）Anzac Parade。小型生产与龙头同址，可点本厂鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在耶普恩滨海商业单元。",
+          "subRegion": "耶普恩（Yeppoon）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "中昆士兰海岸独立精酿，以耶普恩街头生产龙头接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周一、周三至周日可走入；周二休息。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Shop 5, 32 Anzac Parade, Yeppoon QLD 4703"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0408 700 698"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一16:00–22:00，周三至周四15:30–19:30，周五至周日12:00–20:00（AEST，澳大利亚东部标准时间）；周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "珊瑚海",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Coral Sea Brewing Co.",
+      "region": "昆士兰州·凯恩斯（Cairns）",
+      "town": "Cairns City",
+      "postcode": "4870",
+      "info": {
+        "name": "珊瑚海（Coral Sea Brewing Co.）",
+        "desc": "Coral Sea Brewing Co.在凯恩斯市中心（Cairns City）Bank Lane巷弄。微酿与小龙头同址，可点热带艾尔与拉格系列并参观酿造区。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Bank Lane小龙头。以Tropic系列为主。",
+          "subRegion": "凯恩斯（Cairns）·市中心",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "远北昆士兰独立微酿，以市中心巷弄生产龙头接待访客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；团体与参观宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售瓶与外带；区域零售有罐装。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Bank Lane, Cairns City QLD 4870"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 401 745 531"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四16:00–24:00，周五至周日12:00–24:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "巴克斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bacchus Brewing Co.",
+      "region": "昆士兰州·卡帕拉巴（Capalaba）",
+      "town": "Capalaba",
+      "postcode": "4157",
+      "info": {
+        "name": "巴克斯（Bacchus Brewing Co.）",
+        "desc": "Bacchus Brewing Co.在卡帕拉巴（Capalaba）Christine Place。约1200升酿造系统与酒吧同址，约二十个龙头可点本厂与定制批次，白天可看酿造。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Christine Place。亦为巴兰丁庄园（Ballandean Estate）授权酒窖门之一。",
+          "subRegion": "卡帕拉巴（Capalaba）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "红地（Redlands）独立精酿，以定制小批与酒厂酒吧接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日可走入；周一至周三仅预约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台与网店售罐；运费以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2 Christine Place, Capalaba QLD 4157"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3823 2828"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四12:00–16:00，周五12:00–21:00，周六12:00–20:00，周日12:00–16:00（AEST，澳大利亚东部标准时间）；周一至周三休息（预约除外）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "男爵",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "The Brew Baron Beer Co.",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "West End",
+      "postcode": "4101",
+      "info": {
+        "name": "男爵（The Brew Baron Beer Co.）",
+        "desc": "The Brew Baron Beer Co.在西区（West End）Montague Road，前身为Parched Brewing同址。酿造与酒吧同场，可点本厂鲜啤与外带。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Montague Road；入口亦可经Rogers Street。",
+          "subRegion": "布里斯班（Brisbane）·西区（West End）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "西区独立精酿，由新业主在原Parched场地续营，以厂内龙头接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一至周二休息。团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售罐与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "391 Montague Road, West End QLD 4101"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3724 9276"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周六12:00–22:00，周日12:00–21:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "哈德森",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hudson Brewing",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Wynnum",
+      "postcode": "4178",
+      "info": {
+        "name": "哈德森（Hudson Brewing）",
+        "desc": "Hudson Brewing在温纳姆（Wynnum）Gibbs Street工业带。家庭经营独立精酿，酿造与龙头吧同址，可点本厂鲜啤与季节小批。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Gibbs Street；面向布里斯班湾区近郊。",
+          "subRegion": "布里斯班（Brisbane）·温纳姆（Wynnum）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "湾区独立精酿，由本地家庭创办，以温纳姆生产龙头接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日可走入；周一至周三休息。客少或提前打烊，以当日公示为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台与网店售罐；运费以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "28 Gibbs Street, Wynnum QLD 4178"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电邮：bookings@hudsonbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四16:00–20:00，周五15:00–21:00，周六12:00–21:00，周日14:00–20:00（AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "小山",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Tiny Mountain Brewery",
+      "region": "昆士兰州·汤斯维尔（Townsville）",
+      "town": "South Townsville",
+      "postcode": "4810",
+      "info": {
+        "name": "小山（Tiny Mountain Brewery）",
+        "desc": "Tiny Mountain Brewery在南汤斯维尔（South Townsville）Palmer Street。约30百升三器酿造系统与酒厂酒吧同址，现场酿造北昆士兰风格啤酒。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Palmer Street；可预约酒厂参观。",
+          "subRegion": "汤斯维尔（Townsville）·南汤斯维尔（South Townsville）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "汤斯维尔独立精酿，以Palmer Street生产酒厂酒吧接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；约十五人内可网约，更大团体宜先联系。参观另约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售罐与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "20 Palmer Street, South Townsville QLD 4810"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4454 1767"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周二16:00起至较晚，周三至周日11:00起至较晚（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "红狗",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Red Dog Brewery",
+      "region": "昆士兰州·麦凯（Mackay）",
+      "town": "Rural View",
+      "postcode": "4740",
+      "info": {
+        "name": "红狗（Red Dog Brewery）",
+        "desc": "Red Dog Brewery在乡村景（Rural View）Carl Street（Porters Home Centre）。全谷物商业酿造与酒吧同址，可在厂内点本厂鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产主场在Rural View Carl Street。滨河另址龙头不单立为本条生产门。",
+          "subRegion": "麦凯（Mackay）·乡村景（Rural View）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "麦凯独立精酿，以乡村景生产仓龙头接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一至周二休息。参观宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "16 Carl Street, Rural View QLD 4740"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0457 827 878"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四、周日12:00–20:30，周五至周六12:00–22:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "黑旗",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Blackflag Brewing",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Coolum Beach",
+      "postcode": "4573",
+      "info": {
+        "name": "黑旗（Blackflag Brewing）",
+        "desc": "Blackflag Brewing生产主场The Compound在库勒姆海滩（Coolum Beach）Lomandra Place。酿造与楼上吧、啤酒花园同址，可俯瞰酿造并点本厂鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "零售",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Lomandra Place。穆鲁拉巴（Mooloolaba）另址不单立。",
+          "subRegion": "阳光海岸（Sunshine Coast）·库勒姆海滩（Coolum Beach）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "阳光海岸独立精酿，以库勒姆生产园龙头接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一至周二休息。桌位可先电话或电邮。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带；周末常有餐车。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售箱与灌装；运费以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "10 Lomandra Place, Coolum Beach QLD 4573"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5478 2521"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四12:00–21:00，周五至周六12:00–23:00，周日12:00–21:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "末人",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Last Man Standing Brewery",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Milton",
+      "postcode": "4064",
+      "info": {
+        "name": "末人（Last Man Standing Brewery）",
+        "desc": "Last Man Standing Brewery（LMS Brewing）在米尔顿（Milton）Castlemaine Street，对开Suncorp Stadium。酿造、酒吧与餐厅同址，可点本厂拉格与其他龙头。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Castlemaine Street酒厂酒吧。",
+          "subRegion": "布里斯班（Brisbane）·米尔顿（Milton）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班独立精酿，以米尔顿酒厂酒吧接待为主，主打本厂拉格。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一至周二休息。赛事日宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台与零售点售罐；运费以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "67 Castlemaine Street, Milton QLD 4064"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4357 8666"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四11:00–22:00，周五至周六11:00–23:00，周日11:00–16:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "四兄弟",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "4 Brothers Brewing",
+      "region": "昆士兰州·图文巴（Toowoomba）",
+      "town": "Toowoomba City",
+      "postcode": "4350",
+      "info": {
+        "name": "四兄弟（4 Brothers Brewing）",
+        "desc": "4 Brothers Brewing的The Brewhouse在图文巴（Toowoomba）Margaret Street。小型独立酿造与酒吧餐厅同址，可点本厂鲜啤与外带灌装。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Margaret Street市中心酒厂酒吧。",
+          "subRegion": "图文巴（Toowoomba）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "图文巴独立精酿，以市中心Brewhouse生产接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一至周二休息。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售外带与灌装。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "183 Margaret Street, Toowoomba QLD 4350"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0488 528 049"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四15:00–22:00，周五至周六12:00–22:00，周日12:00–17:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "尤蒙迪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Eumundi Brewery",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Eumundi",
+      "postcode": "4562",
+      "info": {
+        "name": "尤蒙迪（Eumundi Brewery）",
+        "desc": "Eumundi Brewery设于尤蒙迪（Eumundi）帝国酒店（Imperial Hotel）内，Etheridge Street。酿造区与酒店酒吧同楼，可从厅内看到酿造并点本厂鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "午餐",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在帝国酒店内。与同镇Matso's Sunshine Coast分营，不交叉。",
+          "subRegion": "阳光海岸（Sunshine Coast）·尤蒙迪（Eumundi）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "尤蒙迪历史品牌在帝国酒店内由昆士兰家族续营，以酒店内酿造接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；参观档以公示为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂鲜啤与酒店餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1 Etheridge Street, Eumundi QLD 4562（Imperial Hotel内）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5442 8811"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00起至较晚（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "阿拉莫",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Alamo Beer Company",
+      "region": "昆士兰州·莫顿湾（Moreton Bay）",
+      "town": "Brendale",
+      "postcode": "4500",
+      "info": {
+        "name": "阿拉莫（Alamo Beer Company）",
+        "desc": "Alamo Beer Company在布伦代尔（Brendale）Kremzow Road。厂内约15hL三器酿造与龙头同址，可点本厂鲜啤与外带。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "家庭友好"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Kremzow Road工业区；发酵罐旁可就座。",
+          "subRegion": "莫顿湾（Moreton Bay）·布伦代尔（Brendale）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "品牌源自得克萨斯州传统拉格；现于布伦代尔独立酿造，厂内龙头接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周六可走入；周日与周一至周二休息。团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售罐与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2/62 Kremzow Road, Brendale QLD 4500"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0431 943 709"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三12:00–20:00，周四至周六12:00–21:00（AEST，澳大利亚东部标准时间）；周日与周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "燃料",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Fuel Brewing Co.",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Bulimba",
+      "postcode": "4171",
+      "info": {
+        "name": "燃料（Fuel Brewing Co.）",
+        "desc": "Fuel Brewing Co.在布林巴（Bulimba）Oxford Street。现场再启酿造，与木火披萨同场，可点本厂鲜啤与餐饮。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "酿造与酒吧在Oxford Street；本厂啤酒与披萨同址供应。",
+          "subRegion": "布里斯班（Brisbane）·布林巴（Bulimba）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布林巴独立精酿兼披萨店；曾暂停后已在同址恢复酿造，以厂内龙头与餐饮接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；团体与活动宜先联系或查阅预订页。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与披萨餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售罐与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "41 Oxford Street, Bulimba QLD 4171"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3899 5470"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四16:00–20:30，周五至周六12:00–21:00，周日12:00–20:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "卡克斯顿街",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Caxton Street Brewing Co.",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Petrie Terrace",
+      "postcode": "4000",
+      "info": {
+        "name": "卡克斯顿街（Caxton Street Brewing Co.）",
+        "desc": "Caxton Street Brewing Co.在皮特里台地（Petrie Terrace）Caxton Street一带。厂内有生产罐与酒吧同场，可点本厂鲜啤与餐饮。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Petrie Terrace 52号；酿造区亦可作活动空间。",
+          "subRegion": "布里斯班（Brisbane）·皮特里台地（Petrie Terrace）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班内城微酿酒吧，以本厂拉格与艾尔为主，厂内龙头与活动接待并行。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；大型团体与包场宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售酒与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "52 Petrie Terrace, Brisbane QLD 4000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3506 3656"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周二11:30–21:00，周三至周四11:30–22:00，周五至周六11:30–23:00，周日11:30–20:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "碳六",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Carbon Six Brewing",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Stapylton",
+      "postcode": "4207",
+      "info": {
+        "name": "碳六（Carbon Six Brewing）",
+        "desc": "Carbon Six Brewing在斯塔普尔顿（Stapylton）Eastern Service Road。小批量现场酿造与灌装，厂内龙头可点本厂鲜啤与外带。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Eastern Service Road Shed 8；罐装与冷藏同址。",
+          "subRegion": "黄金海岸（Gold Coast）·斯塔普尔顿（Stapylton）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "黄金海岸独立精酿，以小批量平衡风味啤酒为主；曾获昆州皇家展新酒厂奖。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周二至周六可走入取酒与品饮；周日与周一休息。团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带罐装。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售罐与外带；亦有网店配送。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Shed 8, 38 Eastern Service Road, Stapylton QLD 4207"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3544 6932"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周四11:30–15:30，周五10:30–17:30，周六12:00–18:00（AEST，澳大利亚东部标准时间）；周日与周一休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "未来魔法",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Future Magic Brewing Co.",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "East Brisbane",
+      "postcode": "4169",
+      "info": {
+        "name": "未来魔法（Future Magic Brewing Co.）",
+        "desc": "Future Magic Brewing Co.在东布里斯班（East Brisbane）Manilla Street。约10hL酿造系统与龙头同址，可点本厂鲜啤与自制披萨。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "家庭友好"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Manilla Street；酿造与厨房同场。",
+          "subRegion": "布里斯班（Brisbane）·东布里斯班（East Brisbane）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "东布里斯班独立精酿兼披萨店，以厂内鲜啤与社区接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一至周二休息。团体宜先订位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与披萨。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售罐与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "32 Manilla Street, East Brisbane QLD 4169"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3159 4954"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三16:00–20:00，周四至周六12:00–21:00，周日12:00–20:00（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "即打",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Tap That Brewery",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Burleigh Heads",
+      "postcode": "4220",
+      "info": {
+        "name": "即打（Tap That Brewery）",
+        "desc": "Tap That Brewery在伯利角（Burleigh Heads）Ern Harley Drive。厂内酿造与龙头同址，可点本厂鲜啤与外带。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "家庭友好"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Ern Harley Drive工业区；与伯利酿造集群相邻。",
+          "subRegion": "黄金海岸（Gold Coast）·伯利角（Burleigh Heads）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "黄金海岸独立精酿，以厂内龙头与游戏区接待为主，另有私订延长营业。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周一至周六可走入；周日休息。私订与团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与外带。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售酒与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1/10 Ern Harley Drive, Burleigh Heads QLD 4220"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0481 583 979"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四10:00–17:30，周五10:00–18:30，周六12:00–17:30（AEST，澳大利亚东部标准时间）；周日休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "斯特拉迪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Straddie Brewing Co.",
+      "region": "昆士兰州·北斯特拉德布罗克岛（North Stradbroke Island）",
+      "town": "Dunwich",
+      "postcode": "4183",
+      "info": {
+        "name": "斯特拉迪（Straddie Brewing Co.）",
+        "desc": "Straddie Brewing Co.在北斯特拉德布罗克岛（North Stradbroke Island）邓维奇（Dunwich）Junner Street。三层酿造、餐厅与屋顶酒吧同址，可点本厂鲜啤与餐饮。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Dunwich Junner Street；用岛上砂滤水酿造，周五至周日有酿造参观。",
+          "subRegion": "北斯特拉德布罗克岛（North Stradbroke Island）·邓维奇（Dunwich）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "岛上独立精酿，以本地水与海岛风味啤酒为主，并设餐厅与屋顶酒吧。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周一可走入；周二至周三休息（学校假期或延长，以公示为准）。酿造参观与团体宜先预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮、品尝桨与餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售酒与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "5 Junner Street, Dunwich QLD 4183"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3469 6726"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一11:00–16:00，周四11:00–20:30，周五至周六11:00至较晚，周日11:00–19:30（AEST，澳大利亚东部标准时间）；周二至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "弓箭手",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Archer Brewing",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Wilston",
+      "postcode": "4051",
+      "info": {
+        "name": "弓箭手（Archer Brewing）",
+        "desc": "Archer Brewing在威尔顿（Wilston）Newmarket Road。独立酿造与酒吧同址，可点本厂啤酒、苹果酒与餐饮。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Newmarket Road；以澳产原料啤酒与苹果酒为主。",
+          "subRegion": "布里斯班（Brisbane）·威尔顿（Wilston）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班北郊独立精酿，以厂内龙头与厨房接待为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一至周二休息。团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮与餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台售酒与外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1/278 Newmarket Road, Wilston QLD 4051"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0426 976 007"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四16:00至较晚，周五至周日12:00至较晚（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "沃德",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ward's Brewery",
+      "region": "昆士兰州·格拉德斯通（Gladstone）",
+      "town": "Gladstone Central",
+      "postcode": "4680",
+      "info": {
+        "name": "沃德（Ward's Brewery）",
+        "desc": "Ward's Brewery在格拉德斯通中央（Gladstone Central）Auckland Street。百年前汽水厂改建的酿造酒吧，本厂鲜啤与厨房同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Auckland Street旧厂；高天花酿造酒吧与厨房同场。",
+          "subRegion": "格拉德斯通（Gladstone）·格拉德斯通中央（Gladstone Central）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "沿用本地Ward's汽水厂记忆，于格拉德斯通开酿造酒吧；近年在墨尔本皇家与昆州啤酒赛获奖。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周二至周六可走入；周日与周一休息。团体与活动宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "131 Auckland Street, Gladstone Central QLD 4680"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0447 363 388"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周六11:00至较晚（AEST，澳大利亚东部标准时间）；周日与周一休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "疯苏西",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Psycho Suzie's Brewing",
+      "region": "昆士兰州·南唐斯（Southern Downs）",
+      "town": "Warwick",
+      "postcode": "4370",
+      "info": {
+        "name": "疯苏西（Psycho Suzie's Brewing）",
+        "desc": "Psycho Suzie's Brewing在沃里克（Warwick）Fitzroy Street。现场酿造与龙头同址，可点本厂鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Fitzroy Street镇中心；酿造与酒吧同场。",
+          "subRegion": "南唐斯（Southern Downs）·沃里克（Warwick）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "沃里克本地精酿酒吧，强调现场酿造与本厂龙头接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周六可走入；周日与周一至周二休息。团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头试饮。厨房状态以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "79 Fitzroy Street, Warwick QLD 4370"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4661 8267"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周六11:00–20:30（AEST，澳大利亚东部标准时间）；周日与周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "努萨内陆",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Noosa Hinterland Brewing Co.",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Cooran",
+      "postcode": "4569",
+      "info": {
+        "name": "努萨内陆（Noosa Hinterland Brewing Co.）",
+        "desc": "Noosa Hinterland Brewing Co.在库兰（Cooran）King Street。旧细木工场改建的微酿龙头，发酵罐在吧台后，可点本厂鲜啤与轻食。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "家庭友好"
+        ],
+        "terroir": {
+          "summary": "生产与接待在King Street遗产木工场；发酵罐旁可就座。",
+          "subRegion": "阳光海岸（Sunshine Coast）·库兰（Cooran）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "家庭经营的库兰微酿；周中酿造、周四至周日对外开放，Six Mile Session Ale曾获昆州赛金奖。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日自正午开放；周一至周三为酿造日、不对外开放。团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与轻食。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "28 King Street, Cooran QLD 4569"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0458 228 341"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四12:00–20:00，周五至周六12:00–21:00，周日12:00–20:00（AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "公地",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Common Ground Brewing",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Milton",
+      "postcode": "4064",
+      "info": {
+        "name": "公地（Common Ground Brewing）",
+        "desc": "Common Ground Brewing在米尔顿（Milton）Railway Terrace的Milton Common综合体内。约600升系统现场酿造，龙头与餐饮同场。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入",
+          "家庭友好"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Railway Terrace的Milton Common；现场小批量酿造并向同址酒吧供酒。",
+          "subRegion": "布里斯班（Brisbane）·米尔顿（Milton）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "Milton Common自有酿造品牌，强调社区协作与小批量本厂酒；同址另有蒸馏线，本条记啤酒生产接待门。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周二至周日可走入；周一休息。大型团体宜先联系Milton Common。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂与协作鲜啤、餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "35 Railway Terrace, Milton QLD 4064"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3368 1608"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二12:00–21:00，周三至周四12:00–22:00，周五至周六12:00–24:00，周日12:00–18:00（AEST，澳大利亚东部标准时间）；周一休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "莫法特厂",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Moffat Beach Brewing Co. Production House",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Caloundra West",
+      "postcode": "4551",
+      "info": {
+        "name": "莫法特厂（Moffat Beach Brewing Co. Production House）",
+        "desc": "Moffat Beach Brewing Co. Production House在西卡隆德拉（Caloundra West）Caloundra Road。主生产厂与龙头同址，约20个旋转龙头，可点本厂鲜啤与现场烟熏餐。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "主生产与接待在Caloundra Road；海景分店不录本条，仅记生产厂龙头。",
+          "subRegion": "阳光海岸（Sunshine Coast）·西卡隆德拉（Caloundra West）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "莫法特滩品牌于约2020年开设西卡隆德拉生产厂龙头，扩大酿造与旋转龙头接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日自正午开放；周一至周二休息。团体宜先邮件联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点旋转龙头与现场罐装外带、烟熏餐。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "厂内可罐装外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "51 Caloundra Road, Caloundra West QLD 4551"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5491 4023"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日12:00至较晚（AEST，澳大利亚东部标准时间）；周一至周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "南二十七",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "27 South Brewing",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Coorparoo",
+      "postcode": "4151",
+      "info": {
+        "name": "南二十七（27 South Brewing）",
+        "desc": "27 South Brewing在库帕鲁（Coorparoo）Milsom Street。自有不锈钢系统的生产龙头，可点本厂鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Milsom Street厂房；酿造与龙头同址。",
+          "subRegion": "布里斯班（Brisbane）·库帕鲁（Coorparoo）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "由流动接待转固定厂房，于库帕鲁开设自有酿造与龙头。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日可走入；周一至周三休息。团体宜先邮件联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "3/44 Milsom Street, Coorparoo QLD 4151"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：hello@27southbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四15:00至较晚，周五至周日12:00至较晚（AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "路地猫",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Roji Cat Beer Bar",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Miami",
+      "postcode": "4220",
+      "info": {
+        "name": "路地猫（Roji Cat Beer Bar）",
+        "desc": "Roji Cat Beer Bar在迈阿密（Miami）Lemana Lane。巷弄式酿造酒吧，本厂啤酒与日式小食、清酒同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Lemana Lane巷弄；酿造、龙头与卡拉OK同场。",
+          "subRegion": "黄金海岸（Gold Coast）·迈阿密（Miami）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "由酿酒师Satoshi Tamura主持的黄金海岸日式巷弄酿造酒吧，主打米拉格与轮换特酿。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一与周二休息。团体与卡拉OK房宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头、清酒与餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "47 Lemana Lane, Miami QLD 4220"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0457 924 498"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三16:00–21:00，周四与周五16:00–22:00，周六与周日12:00–22:00（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "白谎",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "White Lies Brewing",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Sumner",
+      "postcode": "4074",
+      "info": {
+        "name": "白谎（White Lies Brewing）",
+        "desc": "White Lies Brewing在萨默（Sumner）Spine Street。工业园内酿造酒吧，本厂鲜啤与桶旁座位同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Spine Street工业单元；发酵与龙头同场，周末常有餐车。",
+          "subRegion": "布里斯班（Brisbane）·萨默（Sumner）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "布里斯班西郊独立精酿，Sumner Park厂内酿造并接待；另有Seventeen Mile Rocks分店不单立本条。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一与周二休息。团体宜先联系。Seventeen Mile Rocks分店钟点可能不同，以当日公示为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头试饮。厨房与餐车状态以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2/32 Spine Street, Sumner QLD 4074"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0493 289 130"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三与周四16:00–22:00，周五与周六12:00–午夜，周日12:00–20:00（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "铜猴",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Brass Monkey Brew House",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Severnlea",
+      "postcode": "4380",
+      "info": {
+        "name": "铜猴（Brass Monkey Brew House）",
+        "desc": "Brass Monkey Brew House在塞文利亚（Severnlea）Donges Road。花岗岩带微型酿造屋，本厂啤酒、姜啤与苹果酒同址接待。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "家庭友好"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Donges Road农区；纳米酿造与品鉴同场。",
+          "subRegion": "花岗岩带（Granite Belt）·塞文利亚（Severnlea）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "斯坦索普以南塞文利亚的微型酿造屋，面向走入访客供应本厂啤酒与地产风味饮品。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周一可走入；周二与周三休息。路况与团体宜先致电确认。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂啤酒、姜啤与苹果酒。餐饮多在周五至周日午间，以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "106 Donges Road, Severnlea QLD 4380"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0488 967 401"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周一10:00–18:00（AEST，澳大利亚东部标准时间）；周二与周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "沸锅",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Boiling Pot Brewing Co.",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Noosaville",
+      "postcode": "4566",
+      "info": {
+        "name": "沸锅（Boiling Pot Brewing Co.）",
+        "desc": "Boiling Pot Brewing Co.在努萨维尔（Noosaville）Eumundi Noosa Road。吧台后同址酿造，本厂鲜啤与欧式披萨厨房同场。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Eumundi Noosa Road；酿造在吧台后方，庭院可就座。",
+          "subRegion": "阳光海岸（Sunshine Coast）·努萨维尔（Noosaville）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "努萨维尔本地酿造酒吧，强调现场酿造与分享式餐饮；主打易饮与季节特酿。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日可走入；周一至周三休息。高峰宜先订位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与餐饮。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台与网店可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "130A Eumundi Noosa Road, Noosaville QLD 4566"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5449 8360"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四与周五17:00–22:00，周六与周日12:00–22:00（AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "巨蜥",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Perentie Brewing Co",
+      "region": "昆士兰州·洛根（Logan）",
+      "town": "Eagleby",
+      "postcode": "4207",
+      "info": {
+        "name": "巨蜥（Perentie Brewing Co）",
+        "desc": "Perentie Brewing Co在伊格尔比（Eagleby）Distillery Road。位于Distillery Road Market内的酿造龙头吧，本厂鲜啤同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "家庭友好"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Distillery Road市集园区；酿造与龙头同场。",
+          "subRegion": "洛根（Logan）·伊格尔比（Eagleby）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "洛根河畔市集内的独立精酿，强调本厂鲜啤与放松就座。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日可走入；周一至周三休息。团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头试饮。餐饮与市集摊位以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "124 Distillery Road, Eagleby QLD 4207"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3373 0222"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四11:00–21:00，周五与周六11:00–22:00，周日11:00–20:00（AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "巴迪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Buddy Brewing",
+      "region": "昆士兰州·莫顿湾（Moreton Bay）",
+      "town": "Burpengary",
+      "postcode": "4505",
+      "info": {
+        "name": "巴迪（Buddy Brewing）",
+        "desc": "Buddy Brewing在伯彭加里（Burpengary）Station Road。家庭经营的微酿酒吧，本厂鲜啤与食品车、现场音乐同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "家庭友好"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Station Road；小批量酿造，龙头与户外座位同场。",
+          "subRegion": "莫顿湾（Moreton Bay）·伯彭加里（Burpengary）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "莫顿湾家庭微酿，受阳光海岸龙头启发开业；主打无防腐剂本厂酒与社区接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一与周二休息。团体与活动宜先电话联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头；食品车与现场演出日程以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "178 Station Road, Burpengary QLD 4505"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0419 280 090"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三16:00–22:00，周四至周六10:00至较晚，周日10:00–22:00（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "海德里克巷",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Headricks Lane",
+      "region": "昆士兰州·罗克汉普顿（Rockhampton）",
+      "town": "Rockhampton",
+      "postcode": "4700",
+      "info": {
+        "name": "海德里克巷（Headricks Lane）",
+        "desc": "Headricks Lane在罗克汉普顿（Rockhampton）East Street。1880年代遗产楼内的酿造、巷弄餐厅与活动空间同址，可点本厂鲜啤。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在East Street遗产建筑；三公顷级小型酿造系统向同址酒吧供酒。",
+          "subRegion": "罗克汉普顿（Rockhampton）·市中心",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "牛肉之都罗克汉普顿的综合接待点，自有小系统酿造可饮用的昆州风味啤酒，并配季节菜单。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周二至周六自17:00开放；周日与周一休息。可走入或预订；晚间着装要求以当日公示为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头、鸡尾酒与巷弄餐厅餐。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "外带与礼品卡以现场询问为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "189 East Street, Rockhampton QLD 4700"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4801 8086"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周六自17:00至较晚（AEST，澳大利亚东部标准时间）；周日与周一休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "三八四北",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "384 North Micro Brewing",
+      "region": "昆士兰州·班达伯格（Bundaberg）",
+      "town": "Svensson Heights",
+      "postcode": "4670",
+      "info": {
+        "name": "三八四北（384 North Micro Brewing）",
+        "desc": "384 North Micro Brewing在斯文森高地（Svensson Heights）Brickworks Circuit。班达伯格微酿厂龙头，约十余至十八款本厂啤酒可点，并可罐装与小桶外带。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Brickworks Circuit工业园；酿造与龙头同址。",
+          "subRegion": "班达伯格（Bundaberg）·斯文森高地（Svensson Heights）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "班达伯格本地微酿，强调厂内多龙头接待与即日罐装外带。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；周日与周中至17:00，周五与周六至19:00左右。团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点厂内龙头试饮。费以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可售500毫升罐与小桶灌装外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2/13 Brickworks Circuit, Svensson Heights QLD 4670"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0413 811 316"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周日至周四12:00–17:00，周五与周六12:00–19:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "铜头",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Copperhead Restaurant Brewery",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Cooroy",
+      "postcode": "4563",
+      "info": {
+        "name": "铜头（Copperhead Restaurant Brewery）",
+        "desc": "Copperhead Restaurant Brewery在库罗伊（Cooroy）Kauri Street。酿造餐厅形态，本厂小批量鲜啤仅堂食供应，与全菜单厨房同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Kauri Street；约七款常规加实验批次，不外发批发。",
+          "subRegion": "阳光海岸（Sunshine Coast）·库罗伊（Cooroy）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "库罗伊酿造餐厅，强调纯净未过滤小批量与餐酒同场；Firetail等系列在此出酒。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日自11:30开放午晚餐；周一与周二休息。宜电话预订。停车场在后方，可经Pearl Street汽车旅馆车道进入。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与餐厅餐。啤酒不外发批发；费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "以堂食为主；外带政策以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "52 Kauri Street, Cooroy QLD 4563"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5442 6975"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日自11:30至较晚（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "骨偶",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bone Idol Brewery",
+      "region": "昆士兰州·图文巴（Toowoomba）",
+      "town": "North Toowoomba",
+      "postcode": "4350",
+      "info": {
+        "name": "骨偶（Bone Idol Brewery）",
+        "desc": "Bone Idol Brewery在北图文巴（North Toowoomba）Ruthven Street的The Plate餐厅内。现场小批量酿造，与餐厅、露台同址接待。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "餐饮",
+          "走入"
+        ],
+        "terroir": {
+          "summary": "生产与主接待在224 Ruthven Street的The Plate；市中心424 Ruthven的Bone Idol Bar为扩展酒吧、不单立本条。",
+          "subRegion": "图文巴（Toowoomba）·北图文巴（North Toowoomba）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "图文巴自有小系统酿造，强调少添加与德式方法；餐厅与酿造同址后另开市中心酒吧扩展接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入或订位；周一与周二休息。团体宜先电话联系The Plate。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂啤酒与餐厅餐。费与菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "外带以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐饮"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Shop 1/224 Ruthven Street, North Toowoomba QLD 4350"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4637 1010"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日午餐约12:00–14:30、晚餐约17:30至较晚（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "手推车",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Billycart Brewing Co.",
+      "region": "昆士兰州·阿瑟顿台地（Atherton Tablelands）",
+      "town": "Atherton",
+      "postcode": "4883",
+      "info": {
+        "name": "手推车（Billycart Brewing Co.）",
+        "desc": "Billycart Brewing Co.在阿瑟顿（Atherton）Tolga Road。本地独立微酿，厂内龙头与外带罐同址，日常有食品车。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "家庭友好"
+        ],
+        "terroir": {
+          "summary": "生产与接待在Tolga Road；约千升级批次，啤酒与无酒精饮、苹果酒、姜啤同场。",
+          "subRegion": "阿瑟顿台地（Atherton Tablelands）·阿瑟顿（Atherton）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "北昆士兰阿瑟顿独立酿造，强调新鲜小批量与本地接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日可走入；周一至周三休息。团体与活动宜先邮件或电话联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头；当日食品车以现场公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带罐。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "65 Tolga Road, Atherton QLD 4883"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0475 900 747"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四12:00–20:00，周五与周六12:00–21:00，周日12:00–20:00（AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "玛姬岛",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Maggie Island Brewery",
+      "region": "昆士兰州·磁岛（Magnetic Island）",
+      "town": "Picnic Bay",
+      "postcode": "4819",
+      "info": {
+        "name": "玛姬岛（Maggie Island Brewery）",
+        "desc": "Maggie Island Brewery在磁岛（Magnetic Island）皮克尼克湾（Picnic Bay）The Esplanade的Seasalt Arcade内。纳米酿造现场出酒，可与同廊餐饮同桌。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "宠物友好"
+        ],
+        "terroir": {
+          "summary": "纳米酿造与龙头在Arcade内同址；可外带邻店餐食入座。",
+          "subRegion": "磁岛（Magnetic Island）·皮克尼克湾（Picnic Bay）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "磁岛本地纳米酿造，强调岛风啤酒与Arcade多业态接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入。高峰与团体宜先电话联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂啤酒；酒单与鸡尾酒以当日公示为准。可携带同廊餐饮入座。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Shop 8, 9 The Esplanade, Picnic Bay QLD 4819"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0455 152 849"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一12:00–19:00，周二至周四12:00–21:00，周五与周六12:00–22:00，周日12:00–21:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "花岗岩带",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Granite Belt Brewery",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Stanthorpe",
+      "postcode": "4380",
+      "info": {
+        "name": "花岗岩带（Granite Belt Brewery）",
+        "desc": "Granite Belt Brewery在斯坦索普（Stanthorpe）Glenlyon Drive。自2012年起酿造啤酒与苹果酒，酒吧每日开放品鉴。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "苹果酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造与酒吧在Glenlyon Drive度假区同址；本厂酒与客座独立酒同售。",
+          "subRegion": "花岗岩带（Granite Belt）·斯坦索普（Stanthorpe）",
+          "style": "精酿啤酒、苹果酒"
+        },
+        "story": {
+          "summary": "斯坦索普本地酿造，长期以酒吧品鉴与餐厅接待服务酒乡访客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "酒吧每日可走入。餐厅周五至周一供应午餐与晚餐，周末宜先订位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂品鉴桨（仅本厂酒）；酒吧亦有本地葡萄酒与烈酒。费以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "146 Glenlyon Drive, Stanthorpe QLD 4380"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4681 1370"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "酒吧每日自10:00；周二至周四至17:00，周五至周一至21:00（AEST，澳大利亚东部标准时间）。餐厅周五至周一午餐自11:30、晚餐自17:30；周二至周四仅轻食约12:00–16:00。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "坩埚酿造",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Cauldron Brewing",
+      "region": "昆士兰州·哈维湾（Hervey Bay）",
+      "town": "Pialba",
+      "postcode": "4655",
+      "info": {
+        "name": "坩埚酿造（Cauldron Brewing）",
+        "desc": "Cauldron Brewing在皮亚尔巴（Pialba）Old Maryborough Road。哈维湾本地精酿厂，本厂鲜啤与厨房同址（与昆士兰州内同名蒸馏门无关）。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "餐厅",
+          "宠物友好"
+        ],
+        "terroir": {
+          "summary": "厂内酿造与龙头在Old Maryborough Road同址；午餐与部分晚餐时段有厨房。",
+          "subRegion": "哈维湾（Hervey Bay）·皮亚尔巴（Pialba）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "弗雷泽海岸本地酿造餐吧，强调现场鲜啤与厨房同场。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周二至周日可走入；周一休息。团体宜先电话联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头；厨房午餐周二至周日约12:00–15:00，晚餐周三至周六约17:00–20:00。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1 Old Maryborough Road, Pialba QLD 4655"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0408 587 759"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二11:00–15:00，周三与周四11:00–20:30，周五与周六11:00–21:30，周日11:00–18:00（AEST，澳大利亚东部标准时间）；周一休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "钟与牛",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Clock & Bull Brewhouse",
+      "region": "昆士兰州·图文巴（Toowoomba）",
+      "town": "Cabarlah",
+      "postcode": "4352",
+      "info": {
+        "name": "钟与牛（Clock & Bull Brewhouse）",
+        "desc": "Clock & Bull Brewhouse在卡巴拉（Cabarlah）New England Highway。吧后现场酿造，咖啡厅与全天餐厅同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造在吧后可视罐；早餐至晚餐与季节龙头同场。",
+          "subRegion": "图文巴（Toowoomba）·卡巴拉（Cabarlah）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "图文巴以北公路旁酿造餐吧，强调本厂酒与全天厨房。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日全天可走入；周二偏早场咖啡与轻食；周一休息。周末与大桌宜先订位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与品鉴桨；全菜单约午餐与晚餐时段，下午供应前菜与披萨。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "9917 New England Highway, Cabarlah QLD 4352"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4696 6288"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二07:30–14:30，周三至周日07:30–22:00（AEST，澳大利亚东部标准时间）；周一休息。联系页偶写06:30开档，以现场公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "查理溪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Charleys Creek Brewery",
+      "region": "昆士兰州·西唐斯（Western Downs）",
+      "town": "Chinchilla",
+      "postcode": "4413",
+      "info": {
+        "name": "查理溪（Charleys Creek Brewery）",
+        "desc": "Charleys Creek Brewery在钦奇拉（Chinchilla）Braithwaite Street营地内。本厂精酿啤酒为主，同址亦有自蒸馏伏特加与金酒，接待与营地接待台合一。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造与酒吧在营地入口同址；强调太阳能与节水的净零酿造宣传。",
+          "subRegion": "西唐斯（Western Downs）·钦奇拉（Chinchilla）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "钦奇拉家庭营地内酿造，啤酒为主并兼小批量蒸馏，服务过路与留宿访客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；钟点或有变动。和牛晚餐等套餐须按官网提前预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂啤酒；菜单与蒸馏酒以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1 Braithwaite Street, Chinchilla QLD 4413"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0437 149 610"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四13:00–20:30，周五与周六12:00–00:00，周日12:00–22:00（AEST，澳大利亚东部标准时间）；钟点或有变动。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布纳",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Boonah Brewing Co.",
+      "region": "昆士兰州·风景区（Scenic Rim）",
+      "town": "Boonah",
+      "postcode": "4310",
+      "info": {
+        "name": "布纳（Boonah Brewing Co.）",
+        "desc": "Boonah Brewing Co.在布纳（Boonah）High Street的Commercial Hotel Boonah院内。约千升级厂内酿造，啤酒花园可看见酿造区，与酒店餐吧同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造与啤酒花园在酒店后院同址；用水取自附近Tarome家庭农场泉水，酒糟回农场喂牛。",
+          "subRegion": "风景区（Scenic Rim）·布纳（Boonah）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "Ghanem集团在百年酒店改建中加入本厂酿造，约2025年5月起对外出酒。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入酒店酒吧与啤酒花园。大桌与活动宜先电话或邮件联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头；餐吧有酒馆经典与披萨等。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "酒店瓶店同址可购外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "39 High Street, Boonah QLD 4310（Commercial Hotel Boonah）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5463 1024"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "酒吧：周一10:00–18:00，周二至周四10:00–21:00，周五10:00–21:00，周六10:00–22:00，周日11:00–20:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "库勒姆",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Coolum Beer Co.",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Coolum Beach",
+      "postcode": "4573",
+      "info": {
+        "name": "库勒姆（Coolum Beer Co.）",
+        "desc": "Coolum Beer Co.在库勒姆滩（Coolum Beach）Junction Drive工业区。现场酿造约十余款本厂酒，家庭友好龙头吧与户外区同址（与同镇Blackflag生产门不同址）。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "家庭友好",
+          "宠物友好"
+        ],
+        "terroir": {
+          "summary": "厂内酿造与主吧、户外座在Junction Drive同址；食品用阳光海岸内地食材。",
+          "subRegion": "阳光海岸（Sunshine Coast）·库勒姆滩（Coolum Beach）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "库勒姆家庭向本地精酿接待，强调海岸社区与现场鲜啤。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一与周二休息。私人活动与团体宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与品鉴；厨房约12:00–19:30。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1/2 Junction Drive, Coolum Beach QLD 4573"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0493 845 771"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三与周四11:30–20:00，周五与周六11:30–21:00，周日11:30–20:00（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "SOPO",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "SOPO Brewing Co.",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Southport",
+      "postcode": "4215",
+      "info": {
+        "name": "SOPO（SOPO Brewing Co.）",
+        "desc": "SOPO Brewing Co.在南港（Southport）Scarborough Street商业区。现场四只约600升罐酿造啤酒与苹果酒，吧与小酒馆同址（勿与同街南港RSL的SOPO俱乐部混淆）。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "苹果酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "微酿与吧在Scarborough Street同址；本厂酒与部分客座同台。",
+          "subRegion": "黄金海岸（Gold Coast）·南港（Southport）",
+          "style": "精酿啤酒、苹果酒"
+        },
+        "story": {
+          "summary": "南港中央商务区现代微酿餐吧，强调本厂酒与邻里酒馆菜单。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入。高峰与大桌宜先电话联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与品鉴；小酒馆有汉堡、披萨与酒馆主菜。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "146 Scarborough Street, Southport QLD 4215"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5591 6399"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周六10:00–00:00，周日11:00–22:00（AEST/AEDT，澳大利亚东部时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "双批",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Doublebatch Brewing Co.",
+      "region": "昆士兰州·使命海滩（Mission Beach）",
+      "town": "Mission Beach",
+      "postcode": "4852",
+      "info": {
+        "name": "双批（Doublebatch Brewing Co.）",
+        "desc": "Doublebatch Brewing Co.在使命海滩（Mission Beach）Donkin Lane的The Garage Bar & Brewhouse内。本厂微酿与龙头、披萨厨房同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "餐厅",
+          "宠物友好"
+        ],
+        "terroir": {
+          "summary": "现场酿造挂名Doublebatch，接待门为The Garage；本厂酒与客座龙头同售。",
+          "subRegion": "使命海滩（Mission Beach）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "使命海滩车库风餐吧内本厂微酿，强调鲜啤、披萨与周末现场音乐。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一与周二休息。高峰宜先电话联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂与客座龙头；菜单有分餐与柴火披萨。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带（含六联装等）。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "41 Donkin Lane, Mission Beach QLD 4852（The Garage Bar & Brewhouse）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4088 6280"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日15:00–22:30（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "肯尼尔沃思",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Kenilworth Hotel & Brewery",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Kenilworth",
+      "postcode": "4574",
+      "info": {
+        "name": "肯尼尔沃思（Kenilworth Hotel & Brewery）",
+        "desc": "Kenilworth Hotel & Brewery在肯尼尔沃思（Kenilworth）Elizabeth Street。Art Deco酒店内现场传统法酿造，龙头与酒馆同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造与酒店吧在Elizabeth Street同址；头酿Steve Conway主持多风格本厂酒。",
+          "subRegion": "阳光海岸（Sunshine Coast）·肯尼尔沃思（Kenilworth）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "1939年建Art Deco酒店兼本厂酿造，服务 hinterland 过路与本地访客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "酒店每日可走入。团体与功能宜先电话联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与品鉴桨；酒馆有正餐。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "18 Elizabeth Street, Kenilworth QLD 4574"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5446 0206"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约10:00起营业，闭店多在晚间（第三方列表周日或较早）；以现场公示为准（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "生态",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Eco Brewing Co.",
+      "region": "昆士兰州·阳光海岸（Sunshine Coast）",
+      "town": "Boreen Point",
+      "postcode": "4565",
+      "info": {
+        "name": "生态（Eco Brewing Co.）",
+        "desc": "Eco Brewing Co.在布林角（Boreen Point）Lake Flat Road的CootharaBAR院内。现场微酿，用水取自沙丘含水层，啤酒与吧餐同址。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "厂内酿造与CootharaBAR吧在Lake Flat Road同址；强调无防腐剂添加剂的鲜啤。",
+          "subRegion": "阳光海岸（Sunshine Coast）·布林角（Boreen Point）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "库萨拉湖畔餐吧附设微酿，用本地含水层水酿造多风格本厂酒。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日有吧与餐饮时段可走入；餐位常满，官网写订位必要。团体宜先电话。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头（Pale、Lager、XPA、Session、IPA等）；吧与厨房时段以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "204 Lake Flat Road, Boreen Point QLD 4565（CootharaBAR）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5447 1333"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五吧约自08:00起至约20:00，周六与周日约自07:00起至约20:30（AEST，澳大利亚东部标准时间）；闭店或随客流调整。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "升华",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sublime Farm & Brewery",
+      "region": "昆士兰州·金皮地区（Gympie Region）",
+      "town": "Kia Ora",
+      "postcode": "4570",
+      "info": {
+        "name": "升华（Sublime Farm & Brewery）",
+        "desc": "Sublime Farm & Brewery在金皮（Gympie）以北约十五分钟的基奥拉（Kia Ora）Priddy Road果园农场。院内小批量酿造本厂啤酒与苹果酒，吧、披萨与露天座位同址，并可营地过夜。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "苹果酒",
+          "走入",
+          "餐厅",
+          "住宿"
+        ],
+        "terroir": {
+          "summary": "酿造与接待在果园农场同址；本厂啤酒与干苹果酒同台，现场有花园与营地。",
+          "subRegion": "金皮地区（Gympie Region）·基奥拉（Kia Ora）",
+          "style": "精酿啤酒 / 苹果酒"
+        },
+        "story": {
+          "summary": "团队在原Silky Oak茶园与相邻莱姆园基础上改建，约2022年起以Sublime Farm & Brewery对外对外接待，兼现场音乐与营地。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入吧档；周一与周二休息。餐位与营地宜先预订；大型演出常为票务场。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂啤酒与苹果酒；披萨与分享餐多在周五至周日供应。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "吧台可购外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "苹果酒",
+          "餐厅",
+          "住宿"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "33 Priddy Road, Kia Ora QLD 4570"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 5486 5535"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三与周四14:00–18:00，周五与周六11:00–晚间，周日11:00–18:00（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "扁蜥",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Flat Lizard Brewing",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Stafford",
+      "postcode": "4053",
+      "info": {
+        "name": "扁蜥（Flat Lizard Brewing）",
+        "desc": "Flat Lizard Brewing在斯塔福德（Stafford）Harvton Street工业死胡同仓库。前厅可见酿造罐，中厅吧台约十一龙头啤酒与一款苹果酒，宠物友好、偏工业走入。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "苹果酒",
+          "走入",
+          "宠物友好"
+        ],
+        "terroir": {
+          "summary": "厂内酿造与吧在Harvton Street同址；食品车多在周五至周日到场。",
+          "subRegion": "布里斯班（Brisbane）·斯塔福德（Stafford）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "斯塔福德工业区仓库微酿，面向北布里斯班郊区走入接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日可走入；周一至周三休息。团体与活动宜先电话联系。死胡同停车位有限。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与苹果酒；食品车约周五至周日。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "苹果酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "18A Harvton Street, Stafford QLD 4053"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0438 335 388"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四16:00–20:00，周五与周六12:00–22:00，周日12:00–20:00（AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "菲克",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "FICK Brewing Company",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Northgate",
+      "postcode": "4013",
+      "info": {
+        "name": "菲克（FICK Brewing Company）",
+        "desc": "FICK Brewing Company在诺斯盖特（Northgate）Old Toombul Road仓库。约12百升级厂与多只发酵罐同址，比利时与欧陆风格啤酒为主，附欧式街头餐与露天座。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造在后院棚屋与吧、厨房同址；比利时酵母与多风格并行，餐配啤酒。",
+          "subRegion": "布里斯班（Brisbane）·诺斯盖特（Northgate）",
+          "style": "精酿啤酒（比利时/欧陆向）"
+        },
+        "story": {
+          "summary": "卢森堡夫妇Nadresha与Fabrizio在本地购下仓库，约2019年11月对外开业；店名取自故乡Henri Funck厂牌残字重排。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日可走入；周一至周三休息。大桌宜先联系或预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与欧式小食（如火焰薄饼等）。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可网购点击自取与柜台外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "108 Old Toombul Road, Northgate QLD 4013"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0452 544 747；邮箱：theteam@fickbeer.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四15:00–21:00，周五与周六12:00–22:00，周日12:00–20:00（AEST，澳大利亚东部标准时间）；周一至周三休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "白谎二号",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "White Lies Brewing 2",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Seventeen Mile Rocks",
+      "postcode": "4073",
+      "info": {
+        "name": "白谎二号（White Lies Brewing 2）",
+        "desc": "White Lies Brewing 2在十七英里石（Seventeen Mile Rocks）Benronalds Street。约25百升级厂与约300百升发酵容量同址，双啤酒花园与吧接待（与Sumner酒窖门不同址；生产主门在此）。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "走入",
+          "蒸馏"
+        ],
+        "terroir": {
+          "summary": "主酿造与接待在Benronalds Street同址；本厂啤酒与Ginesis金酒等蒸馏线同台。",
+          "subRegion": "布里斯班（Brisbane）·十七英里石（Seventeen Mile Rocks）",
+          "style": "精酿啤酒 / 兼蒸馏"
+        },
+        "story": {
+          "summary": "品牌自Pullenvale起家，经Sumner扩建后，约2021年将主酿造迁此；2023年10月对外开放White Lies II接待门。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入；周一与周二休息。大桌与活动宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂啤酒与部分蒸馏产品。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "柜台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "30 Benronalds Street, Seventeen Mile Rocks QLD 4073"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0493 289 130"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三与周四16:00–22:00，周五与周六12:00–24:00，周日12:00–20:00（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "两拓",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Two Fathoms Brewing",
+      "region": "昆士兰州·圣灵群岛（Whitsundays）",
+      "town": "Cannonvale",
+      "postcode": "4802",
+      "info": {
+        "name": "两拓（Two Fathoms Brewing）",
+        "desc": "Two Fathoms Brewing在空气滩（Airlie Beach）旁坎农维尔（Cannonvale）Commerce Close工业区。厂内小批量酿造本厂啤酒与苹果酒，吧与厨同址，龙头啤酒离罐数步。",
+        "tags": [
+          "品鉴室",
+          "啤酒",
+          "苹果酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造与接待在Commerce Close同址；沿岸风格核心款与季节酒同台，并有本厂苹果酒。",
+          "subRegion": "圣灵群岛（Whitsundays）·坎农维尔（Cannonvale）",
+          "style": "精酿啤酒 / 苹果酒"
+        },
+        "story": {
+          "summary": "主酿师Liam创办；约2026年1月起以Two Fathoms Brewing对外在坎农维尔对外接待，面向圣灵群岛本地与游客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日可走入吧档；周一与周二休息。酿造参观与团体宜先联系。餐位旺季宜先预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头啤酒与苹果酒；厨有分享餐、汉堡与披萨等。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "吧台可售外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "啤酒",
+          "苹果酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2 Commerce Close, Cannonvale QLD 4802"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0497 006 794"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周六12:00–21:00，周日12:00–19:00（AEST，澳大利亚东部标准时间）；周一与周二休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "萨顿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sutton's Juice Factory Cidery & Cafe",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Thulimbah",
+      "postcode": "4376",
+      "info": {
+        "name": "萨顿（Sutton's Juice Factory Cidery & Cafe）",
+        "desc": "Sutton's Juice Factory Cidery & Cafe在斯坦索普（Stanthorpe）以北约十分钟的图林巴（Thulimbah）Halloran Drive苹果园。园内压榨果汁并小批量酿造本厂苹果酒，果汁厂、酒窖门与农家咖啡馆同址。",
+        "tags": [
+          "品鉴室",
+          "苹果酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造与接待在花岗岩带苹果园同址；本厂干型与静置苹果酒用园内与邻园鲜苹果自然发酵。",
+          "subRegion": "花岗岩带（Granite Belt）·图林巴（Thulimbah）",
+          "style": "苹果酒"
+        },
+        "story": {
+          "summary": "David与Ros约1994年购入果园；由农夫市集起步，逐步把包装棚扩为果汁厂、苹果酒窖门与咖啡馆，产品以园内与花岗岩带苹果为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日日间可走入果汁厂与咖啡馆；圣诞、节礼日与斯坦索普展假休息。团体品鉴与餐位宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可询本厂苹果酒与鲜榨果汁试饮；咖啡馆供轻食。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "店内可购本厂苹果酒、果汁与果制品外带。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "苹果酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "10 Halloran Drive, Thulimbah QLD 4376"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4685 2464"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日09:30–16:30（AEST，澳大利亚东部标准时间）；圣诞、节礼日与斯坦索普展假休息。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "四松兰德",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "4 Pines at Landers Pocket",
+      "region": "昆士兰州·布里斯班（Brisbane）",
+      "town": "Brisbane Airport",
+      "postcode": "4008",
+      "info": {
+        "name": "四松兰德（4 Pines at Landers Pocket）",
+        "desc": "4 Pines at Landers Pocket在布里斯班机场（Brisbane Airport）The Circuit，距市中心约十五分钟车程。厂内酿造本厂啤酒，与Never Never蒸馏角、餐吧、迷你高尔夫与练习场同属兰德斯波基特（Landers Pocket）娱乐区。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造与约32个龙头在The Circuit同址；核心款与现场限定同台，多数供本场消耗。",
+          "subRegion": "布里斯班（Brisbane）·机场（Airport）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "约2025年11月随Landers Pocket一期开业；为四松在昆州的厂内酿造主场，与Asahi体系下的Never Never同址接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入餐吧与龙头；大型活动、包场与Play Bay宜先网上或电话预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本厂龙头与限定；餐吧有餐食，同址有迷你高尔夫与练习场。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "吧台可询外带。以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "行为良好的犬可在户外露台与野餐区牵绳进入；酿造、吧与餐厅室内不可携犬。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2/40 The Circuit, Brisbane Airport QLD 4008"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 3087 7800；邮箱：info@landerspocket.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五11:00–晚间；周六与周日10:00–晚间（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "四松库兰",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "4 Pines x Boardriders Coolangatta",
+      "region": "昆士兰州·黄金海岸（Gold Coast）",
+      "town": "Coolangatta",
+      "postcode": "4225",
+      "info": {
+        "name": "四松库兰（4 Pines x Boardriders Coolangatta）",
+        "desc": "4 Pines x Boardriders Coolangatta在库兰加塔（Coolangatta）Marine Parade海滨The Strand。场内1200升Smart Brew小系统酿造本店限定，与早餐、午餐与晚餐餐吧同址。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "走入",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "酿造与接待在Marine Parade同址；约6个核心龙头外另有2个窖门龙头供应本店Smart Brew小批量。",
+          "subRegion": "黄金海岸（Gold Coast）·库兰加塔（Coolangatta）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "四松与Boardriders合作的海滨小酿造餐吧；官方称为四松第四家酿造点，面向黄金海岸南端冲浪区访客。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日可走入；团体与活动宜先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点核心龙头与本店Smart Brew限定；供应早午餐与晚餐。以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可询外带与外送。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "啤酒",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "28/72 Marine Parade, Coolangatta QLD 4225"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0429 575 097；邮箱：coolangatta@4pinesbeer.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日07:00–21:00（AEST，澳大利亚东部标准时间）。以当日公示为准"
+          }
+        ]
+      }
+    }
+  ]
+}

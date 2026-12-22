@@ -81,7 +81,8 @@ const syncCurrentRegionData = async () => {
     await syncApiPanelWineries(regionPath)
     return
   }
-  const loadedRegion = await loadItemRegion(regionPath)
+  // JSON 模式下大州数据是分片的（sharded），需要加载全部子导航分片
+  const loadedRegion = await loadItemRegion(regionPath, { hydrateAll: true })
   if (regionPath !== currentRegionPath.value) return
   if (loadedRegion) {
     currentRegionData.value = loadedRegion

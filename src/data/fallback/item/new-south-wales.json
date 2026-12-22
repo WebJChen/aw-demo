@@ -1,0 +1,25 @@
+{
+  "id": 2,
+  "navName": "新南威尔士州",
+  "capital": "悉尼",
+  "available": true,
+  "path": "new-south-wales",
+  "sharded": true,
+  "subNavList": [
+    {
+      "subNavName": "葡萄酒酒庄",
+      "subNavPath": "wineries",
+      "isShow": true
+    },
+    {
+      "subNavName": "洋酒酒庄",
+      "subNavPath": "Spirits",
+      "isShow": true
+    },
+    {
+      "subNavName": "其它酒类酒庄",
+      "subNavPath": "other-spirits",
+      "isShow": true
+    }
+  ]
+}

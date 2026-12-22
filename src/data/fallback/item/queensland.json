@@ -1,0 +1,25 @@
+{
+  "id": 6,
+  "navName": "昆士兰州",
+  "capital": "布里斯班",
+  "available": true,
+  "path": "queensland",
+  "sharded": true,
+  "subNavList": [
+    {
+      "subNavName": "葡萄酒酒庄",
+      "subNavPath": "wineries",
+      "isShow": true
+    },
+    {
+      "subNavName": "洋酒酒庄",
+      "subNavPath": "spirit",
+      "isShow": true
+    },
+    {
+      "subNavName": "其它酒类酒庄",
+      "subNavPath": "other-spirits",
+      "isShow": true
+    }
+  ]
+}

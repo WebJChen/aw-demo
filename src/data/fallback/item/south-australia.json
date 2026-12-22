@@ -1,0 +1,25 @@
+{
+  "id": 3,
+  "navName": "南澳大利亚州",
+  "capital": "阿德雷德",
+  "available": true,
+  "path": "south-australia",
+  "sharded": true,
+  "subNavList": [
+    {
+      "subNavName": "葡萄酒酒庄",
+      "subNavPath": "wineries",
+      "isShow": true
+    },
+    {
+      "subNavName": "洋酒酒庄",
+      "subNavPath": "spirits",
+      "isShow": true
+    },
+    {
+      "subNavName": "其它酒类酒庄",
+      "subNavPath": "other-spirits",
+      "isShow": true
+    }
+  ]
+}

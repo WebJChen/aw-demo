@@ -246,7 +246,8 @@ export async function loadWineryDetailContext(regionPath, subNavPath, itemKeyRaw
 
   if (!Number.isInteger(itemIndex) || itemIndex < 0) return null
 
-  const region = await loadItemRegion(rp)
+  // JSON 模式下大州数据是分片的（sharded），需带 subNavPath 才会加载该子导航的条目
+  const region = await loadItemRegion(rp, { subNavPath: sp })
   if (!region) return null
 
   const subNav = (region.subNavList || []).find((nav) => nav.subNavPath === sp)

@@ -1,0 +1,3411 @@
+{
+  "subNavPath": "wineries",
+  "subNavName": "葡萄酒酒庄",
+  "isShow": true,
+  "itemData": [
+    {
+      "title": "女巫瀑",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Witches Falls Winery",
+      "region": "昆士兰州·坦伯林山（Tamborine Mountain）",
+      "town": "Tamborine Mountain",
+      "postcode": "4272",
+      "info": {
+        "name": "女巫瀑（Witches Falls Winery）",
+        "desc": "Witches Falls Winery在坦伯林山（Tamborine Mountain）Main Western Road，黄金海岸腹地（Gold Coast Hinterland）。Jon与Kim Heslop2003年自猎人谷（Hunter Valley）迁来，2004年首个年份。品鉴室以户外为主，须先订。另有同址Club 79会员，覆盖Boxer Brewing Co.与Eighth Day Cider。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "79 Main Western Rd, Tamborine Mountain QLD 4272"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 5545 2609；品鉴室：cellardoor@witchesfalls.com.au；综合：hello@witchesfalls.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四10:00am–5:00pm；周五、周六10:00am–7:00pm；周日10:00am–5:00pm；耶稣受难日与圣诞节关闭；澳新军团日13:00起（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "携犬",
+          "网店",
+          "酒类会员"
+        ],
+        "terroir": {
+          "summary": "门店在Main Western Road。果多来自花岗岩带（Granite Belt）；该带园海拔约800–1020米、凉爽、花岗岩土。网店有Wild Ferment、Artisan、Prophecy、老藤Shiraz与加强酒，另有苹果酒与味美思。本园在种Pecorino。",
+          "subRegion": "坦伯林山（Tamborine Mountain）",
+          "grapes": [
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Pinot Noir",
+            "Chardonnay",
+            "Semillon",
+            "Sauvignon Blanc",
+            "Grenache",
+            "Merlot",
+            "Fiano",
+            "Vermentino",
+            "Pecorino"
+          ],
+          "style": "红、白、桃红、加强酒、苹果酒"
+        },
+        "story": {
+          "summary": "酿酒师Jon Heslop。酒在现场酿。店名取自坦伯林山国家公园（Tamborine Mountain National Park）的Witches Falls。持牌Mountain Beverage Group旗下Club 79。酒准96356。",
+          "timeline": [
+            {
+              "year": "2003",
+              "title": "迁入",
+              "desc": "Heslop夫妇迁至坦伯林山。"
+            },
+            {
+              "year": "2004",
+              "title": "首个年份",
+              "desc": "开始以Witches Falls出酒。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "须先订，保座约90分钟（周日约120分钟）。可走入，视空位。网上最多12人，13人及以上须电话。儿童与不饮酒者计入人数。婴儿车、狗须在预订里说明，狗须牵绳。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有预选酒桨，另有苹果酒桨。非必须，也可只买杯或瓶。无厂内导览。"
+          },
+          {
+            "label": "用餐",
+            "text": "无餐厅。有奶酪、酸辣酱与饼干。不接受自带食物（生日蛋糕自备餐具除外）。订座结束后可换野餐垫续留。"
+          },
+          {
+            "label": "天气",
+            "text": "以户外为主，下雨座位少，可能改遮雨处或来电改期。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "有网店与到店自取。满额免运以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "携犬",
+          "网店",
+          "酒类会员"
+        ]
+      }
+    },
+    {
+      "title": "邦尤根",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bunjurgen Estate Vineyard",
+      "region": "昆士兰州·风景环区（Scenic Rim）",
+      "town": "Bunjurgen",
+      "info": {
+        "name": "邦尤根（Bunjurgen Estate Vineyard）",
+        "desc": "Bunjurgen Estate Vineyard在邦尤根（Bunjurgen）Brent Road，风景环区（Scenic Rim）。三块园、两千余株。自产红白、桃红与波特。品鉴免费。可带家人与狗。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "121 Brent Road, Bunjurgen"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "0417 638 736"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周日及公休日10:00am–5:00pm；周一至周四关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "门店在Brent Road。现场有蓝花楹下品鉴桌，以及六开间棚内柜台。冷柜有桃红、Verjuice、起泡Verjuice、白波特与樱桃波特。",
+          "style": "红、白、桃红、波特、Verjuice"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "个人与小团可不订。大团与巴士须先电话0417 638 736。"
+          },
+          {
+            "label": "品鉴",
+            "text": "对外免费品酒。以当场为准。"
+          },
+          {
+            "label": "场地",
+            "text": "可停园内。有无障碍卫生间。棚内有1929年钢琴，可弹。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "携犬"
+        ]
+      }
+    },
+    {
+      "title": "西罗梅",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sirromet",
+      "region": "昆士兰州·芒特科顿（Mount Cotton）",
+      "town": "Mount Cotton",
+      "postcode": "4165",
+      "info": {
+        "name": "西罗梅（Sirromet）",
+        "desc": "Sirromet在芒特科顿（Mount Cotton）Mount Cotton Road。Morris家族2000年开办。果多来自花岗岩带（Granite Belt）。同址有品鉴室、Cellar Door Café、Tuscan Terrace、Lawn Bar，以及Sanctuary住宿。不接受自带饮食，园内不接待家养宠物。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "850-938 Mount Cotton Rd, Mount Cotton QLD 4165"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 3206 2999"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:00am–5:00pm（周末至5:30pm）；品鉴至平日16:00、周末16:30（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "晚餐",
+          "住宿",
+          "婚礼场地",
+          "网店",
+          "酒类会员"
+        ],
+        "terroir": {
+          "summary": "门店在Mount Cotton Road。网店有Seven Scenes、granit（意大利品种）、Signature、Le Sauvage（野生酵母）、Family Collection与Private Collection。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "style": "红、白、起泡"
+        },
+        "story": {
+          "summary": "创办人Terry与Lurleen Morris。granit系列由董事Nadine Delahunty推动。",
+          "timeline": [
+            {
+              "year": "2000",
+              "title": "开办",
+              "desc": "Morris家族创办Sirromet。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "餐厅与部分体验须先订。有导览、品鉴桨、调配课，另有普通话导览。"
+          },
+          {
+            "label": "用餐",
+            "text": "Café每日8:00am–3:00pm；厨房周六至周二11:00am–3:00pm。Tuscan Terrace约周三至周日11:00am–2:30pm与17:30–20:30。以订桌页为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "Sanctuary有帐篷屋、Cottage与Merlot House等。以预订页为准。"
+          },
+          {
+            "label": "限制",
+            "text": "不接受自带饮食。为保护园内野生动物，不接待家养宠物。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "有网店与会员。满额免运以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "晚餐",
+          "住宿",
+          "婚礼场地",
+          "网店",
+          "酒类会员"
+        ]
+      }
+    },
+    {
+      "title": "巴兰迪恩",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ballandean Estate",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "巴兰迪恩（Ballandean Estate）",
+        "desc": "Ballandean Estate在巴兰迪恩（Ballandean）Sundown Road，花岗岩带（Granite Belt），海拔约850米。Puglisi家族经营，现由Leeanne Puglisi-Gangemi与Robyn Puglisi-Henderson主理。品鉴室每日开放。Barrelroom酒廊周三到周日有拼盘。耶稣受难日与圣诞节关闭。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "354 Sundown Road, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 4684 1226"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日9:00am–5:00pm；Barrelroom周三至周日11:00am–3:00pm；耶稣受难日与圣诞节关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "网店"
+        ],
+        "terroir": {
+          "summary": "门店在Sundown Road。凉爽、高海拔花岗岩土。酒单有Saperavi、Cabernet Franc等，另有Strange Bird品种。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "climate": "凉爽高海拔",
+          "grapes": [
+            "Shiraz",
+            "Saperavi",
+            "Cabernet Franc"
+          ],
+          "style": "红、白、加强酒"
+        },
+        "story": {
+          "summary": "第四代Puglisi。酿酒师Boxi Zhen。可寄澳洲各地。"
+        },
+        "awards": [
+          {
+            "title": "Queensland Winery of the Year（连续第三年）",
+            "issuer": "Queensland Wine Awards",
+            "year": "2026"
+          },
+          {
+            "title": "Winemaker of the Year（Boxi Zhen）",
+            "issuer": "Queensland Wine Awards",
+            "year": "2026"
+          },
+          {
+            "title": "Samuel Bassett Award（Robyn Puglisi-Henderson）",
+            "issuer": "Queensland Wine Awards",
+            "year": "2026"
+          }
+        ],
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "Barrelroom可走入，周末与大团建议先订。团品与招牌拼盘可电话。"
+          },
+          {
+            "label": "用餐",
+            "text": "酒廊有奶酪拼盘与招牌拼盘。价以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可寄澳洲各地。以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "网店"
+        ]
+      }
+    },
+    {
+      "title": "赫里蒂",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Heritage Estate Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Cottonvale",
+      "postcode": "4375",
+      "info": {
+        "name": "赫里蒂（Heritage Estate Wines）",
+        "desc": "Heritage Estate Wines在科顿韦尔（Cottonvale）Granite Belt Drive，花岗岩带（Granite Belt）。持牌Granite Belt Wines Pty Ltd。品鉴室每日开放。可订午餐、品鉴晚餐与住宿（Cottage c1864及园内木屋）。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "747 Granite Belt Drive, Cottonvale QLD 4375"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 4685 2197 / hello@heritageestate.wine"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00am–4:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "晚餐",
+          "住宿",
+          "网店"
+        ],
+        "terroir": {
+          "summary": "门店在Granite Belt Drive。网店现有Marsanne、Tempranillo Reserve等，另有利口酒。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "style": "红、白、利口酒"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "午餐Vine Dine Journey、黑领带酿酒师晚餐与周末住宿须先订。"
+          },
+          {
+            "label": "住宿",
+            "text": "有约1864年Cottage及Sunrise/Sunset园内木屋。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "有网店。东海岸半打免运以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "晚餐",
+          "住宿",
+          "网店"
+        ]
+      }
+    },
+    {
+      "title": "库鲁姆巴",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Kooroomba Vineyard and Lavender Farm",
+      "region": "昆士兰州·风景环区（Scenic Rim）",
+      "town": "Mount Alford",
+      "postcode": "4310",
+      "info": {
+        "name": "库鲁姆巴（Kooroomba Vineyard and Lavender Farm）",
+        "desc": "Kooroomba Vineyard and Lavender Farm在芒特奥尔福德（Mount Alford）FM. Bells Road，风景环区（Scenic Rim）。同址有品鉴室、餐厅、露台、薰衣草礼品店与住宿。薰衣草约6–8月盛开。周一、周二不对公众。婚礼日可能关闭。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "168 FM. Bells Road, Mount Alford QLD 4310"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "07 4439 8064 / enquiries@kooroomba.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周五10:00am–3:00pm；周六、周日10:00am–4:00pm；周一、周二不对公众；婚礼日可能关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "住宿",
+          "婚礼场地",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "门店在FM. Bells Road。可看风景环区山脊。礼品店有Scenic Rim Lavender产品。不网售礼品。",
+          "style": "葡萄酒"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴室可不订。餐厅须订，仅室内供正餐。出发前建议确认当日是否因婚礼关闭。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可选三款或全系列。当场买瓶可折。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "露台可走入、可带狗。平日全天早茶至14:00；周日有外带小食。餐厅平日11:30起、最晚坐1:30；周末最晚坐14:00。狗不可入餐厅（工作犬除外）。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "住宿",
+          "婚礼场地",
+          "携犬"
+        ]
+      }
+    },
+    {
+      "title": "野狗溪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Dingo Creek Vineyard",
+      "region": "昆士兰州·特拉维斯顿（Traveston）",
+      "town": "Traveston",
+      "postcode": "4570",
+      "info": {
+        "name": "野狗溪（Dingo Creek Vineyard）",
+        "desc": "Dingo Creek Vineyard在特拉维斯顿（Traveston）Tandur Traveston Road，玛丽谷（Mary Valley）与库卢拉努萨海岸（Cooloola Noosa Coast）之间。26英亩。品鉴室周五到周日开放。建议先订。听话的狗可带，须写进预订。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "园在特拉维斯顿26英亩。1997年首种。现种Cabernet Sauvignon、Merlot、Sauvignon Blanc与Chardonnay。",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Merlot",
+            "Sauvignon Blanc",
+            "Chardonnay"
+          ]
+        },
+        "story": {
+          "summary": "1997年首种。有Club Dingo。",
+          "timeline": [
+            {
+              "year": "1997",
+              "title": "首种",
+              "desc": "园内首批葡萄下种。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "建议先订。可走入，座位有限。其余日子可约私人品鉴或活动。"
+          },
+          {
+            "label": "品鉴",
+            "text": "互动品鉴周五到周日11:00–16:00。可选6款，杯可带走。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "品鉴室有季节本地餐。以当日菜单为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "听话的狗可带，须写进预订。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "酒类会员"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "265 Tandur Traveston Road, Traveston QLD 4570"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0438 851 731"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五到周日11:00–17:00；品鉴至16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "雷文斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ravenscroft Vineyard",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Stanthorpe",
+      "postcode": "4380",
+      "info": {
+        "name": "雷文斯（Ravenscroft Vineyard）",
+        "desc": "Ravenscroft Vineyard在斯坦索普（Stanthorpe）Spring Creek Road，花岗岩带（Granite Belt）。Caitlin与Nick Roberts经营。品鉴室周五到周日开放，其余时间须预约。奶酪拼盘须提前联系。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "274 Spring Creek Road, Stanthorpe QLD 4380"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "Caitlin 0403 357 596 / Nick 0431 930 675 / gday@ravenscroftvineyard.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周日10:30am–4:30pm；其余时间须预约（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园在Spring Creek Road，海拔约950米。花岗岩土。小批量装瓶。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "climate": "凉爽"
+        },
+        "story": {
+          "summary": "经营者Caitlin与Nick Roberts。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴室时段外须先约。奶酪拼盘须提前联系。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "家族经营"
+        ]
+      }
+    },
+    {
+      "title": "河沙",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Riversands Wines",
+      "region": "昆士兰州·圣乔治（St George）",
+      "town": "St George",
+      "postcode": "4487",
+      "info": {
+        "name": "河沙（Riversands Wines）",
+        "desc": "Riversands Wines在圣乔治（St George）Whytes Road，巴洛讷河（Balonne）岸。有品鉴室与花园咖啡馆。可订园内巴士导览（棉花地、葡萄园、城镇史）。可停房车。可带宠物。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "66 Whytes Road, St George QLD 4487"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "07 4625 3643 / 订酒免费电话 1800 357 622"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "4–10月每日9:00am–5:00pm；11–3月周一至周六9:00am–5:00pm、周日9:00am–2:00pm；圣诞节、节礼日与元旦公共假日关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "携犬",
+          "团体"
+        ],
+        "terroir": {
+          "summary": "园在Whytes Road、巴洛讷河岸。灌溉种植。首页点名Sauvignon Blanc、Chardonnay、Vermentino、Shiraz、Merlot、Saperavi、Ruby Cabernet、White Muscat与Black Muscat。",
+          "grapes": [
+            "Sauvignon Blanc",
+            "Chardonnay",
+            "Vermentino",
+            "Shiraz",
+            "Merlot",
+            "Saperavi",
+            "Ruby Cabernet",
+            "Muscat"
+          ],
+          "style": "红、白"
+        },
+        "visitGuide": [
+          {
+            "label": "品鉴",
+            "text": "品鉴室写明可免费试酒。"
+          },
+          {
+            "label": "用餐",
+            "text": "花园咖啡馆有简餐。耶稣受难日与澳新军团日咖啡馆开放。菜单以当日公示为准。"
+          },
+          {
+            "label": "团体",
+            "text": "有空调巴士导览：棉花地与葡萄园、圣乔治史迹（约5小时，含Harmony Centre与Beardmore Dam）。"
+          },
+          {
+            "label": "携犬",
+            "text": "欢迎带宠物。可停大型房车与房车屋。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "携犬",
+          "团体"
+        ]
+      }
+    },
+    {
+      "title": "卡嫩谷",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "O'Reilly's Canungra Valley Vineyards",
+      "region": "昆士兰州·风景环区（Scenic Rim）",
+      "town": "Canungra",
+      "postcode": "4275",
+      "info": {
+        "name": "卡嫩谷（O'Reilly's Canungra Valley Vineyards）",
+        "desc": "O'Reilly's Canungra Valley Vineyards在卡嫩格拉（Canungra）Lamington National Park Road。同址有历史宅Killowen、咖啡馆与溪边桌。耶稣受难日与圣诞节关闭。同品牌雨林度假村不在此门牌。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "852 Lamington National Park Rd, Canungra QLD 4275"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 5543 4011 / info@canungravineyards.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00am–4:00pm；耶稣受难日与圣诞节关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "婚礼场地",
+          "酒类会员"
+        ],
+        "terroir": {
+          "summary": "门店在Lamington National Park Road。网店有百年纪念Chardonnay、Pinot Noir与起泡Grüner Veltliner Marsanne。",
+          "style": "红、白、起泡"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "咖啡馆午餐每日10:30am–2:30pm，可不订桌。野餐篮与溪边长桌须先网上订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点葡萄酒桨。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "园内多处可坐。菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "有酒类会员。运费以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "婚礼场地",
+          "酒类会员"
+        ]
+      }
+    },
+    {
+      "title": "弯路",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bent Road Winery & Distillery",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "弯路（Bent Road Winery & Distillery）",
+        "desc": "Bent Road Winery & Distillery在巴兰迪恩（Ballandean）Giannini Lane，花岗岩带（Granite Belt）。现业主约2000年买下。园约40公顷，沿Severn River一段。同址有品鉴室、蒸馏器与Bent Road School of Wine & Spirits。酒标有La Petite Mort、Wilhelm Scream与Bent Road烈酒。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "15 Giannini Lane, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "0412 444 899 / cellardoor@bentroad.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五2:00pm–7:30pm；周六10:30am–4:30pm；周日10:30am–2:00pm；其余时间可预约（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "蒸馏厂",
+          "课程"
+        ],
+        "terroir": {
+          "summary": "园在Giannini Lane，海拔约750米以上。La Petite Mort有延长浸皮。蒸馏现有金酒、植物伏特加与甘蔗烈酒。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "climate": "凉爽大陆性",
+          "style": "葡萄酒、金酒"
+        },
+        "story": {
+          "summary": "现业主约2000年购入。蒸馏器为Knapp-Lewer 500升混合壶式，Bill Lark设计。",
+          "timeline": [
+            {
+              "year": "2000",
+              "title": "购入",
+              "desc": "现业主买下巴兰迪恩产业。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "公示钟点外可约。学校有工作坊、导览品鉴与大师课。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品葡萄酒与烈酒。价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "蒸馏厂",
+          "课程"
+        ]
+      }
+    },
+    {
+      "title": "托宾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Tobin Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "托宾（Tobin Wines）",
+        "desc": "Tobin Wines在巴兰迪恩（Ballandean），花岗岩带（Granite Belt）。品鉴室可走入。酒款按人名分块，限量。最后一轮品鉴在关门前30分钟。",
+        "tags": [
+          "品鉴室",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园在巴兰迪恩Ricca Road。酒单现列Verdelho、Sauvignon Blanc、Tempranillo、Shiraz、Semillon、Chardonnay、Merlot、Cabernet与Rosé。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "grapes": [
+            "Verdelho",
+            "Sauvignon Blanc",
+            "Tempranillo",
+            "Shiraz",
+            "Semillon",
+            "Chardonnay",
+            "Merlot",
+            "Cabernet Sauvignon"
+          ]
+        },
+        "story": {
+          "summary": "酒款以人名命名。须六瓶起订，可混装。运费分昆州与跨州，以结算页为准。"
+        },
+        "awards": [
+          {
+            "title": "Trophy（Isabella Semillon）",
+            "issuer": "Queensland Wine Awards",
+            "year": "2025"
+          }
+        ],
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入或先订品鉴、参观。最后一轮品鉴在关门前30分钟。圣诞节与耶稣受难日关闭。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有品鉴室。酒单以当日可售为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "电话或邮件订。须六瓶起订，可混装。运费以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "34 Ricca Road, Ballandean QLD 4382, Australia"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(07) 4684 1235；邮箱：hello@tobinwines.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周日到周三10:00–16:00；周四到周六10:00–17:00；澳新军团日13:00–17:00；圣诞节与耶稣受难日关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "萨维纳",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Savina Lane Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Severnlea",
+      "postcode": "4380",
+      "info": {
+        "name": "萨维纳（Savina Lane Wines）",
+        "desc": "Savina Lane Wines在塞文利（Severnlea）Savina Lane，花岗岩带（Granite Belt）。Brad与Cheryl Hutchings经营。自有园、手采。品鉴室周四到周日开放。建议预约，非必须。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "61 Savina Lane, Severnlea QLD 4380"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "0419 723 755 / contact@savinalanewines.com.au / savinalane@bigpond.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日10:00am–4:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园在Savina Lane。品种有Fiano、Manseng、Viognier、Montepulciano、Tempranillo、Graciano，另有约70年藤的Syrah/Shiraz。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "grapes": [
+            "Fiano",
+            "Manseng",
+            "Viognier",
+            "Montepulciano",
+            "Tempranillo",
+            "Graciano",
+            "Shiraz"
+          ]
+        },
+        "story": {
+          "summary": "经营者Brad与Cheryl Hutchings。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "建议预约，非必须。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有Curious Wine Tasting Encounter（约90分钟）与Wine Decoded（约两小时，仅周四、周五、周日，最少四人）。价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "家族经营"
+        ]
+      }
+    },
+    {
+      "title": "隐溪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hidden Creek Winery",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "隐溪（Hidden Creek Winery）",
+        "desc": "Hidden Creek Winery在巴兰迪恩（Ballandean）Eukey Road，花岗岩带（Granite Belt），海拔约900米以上。自有园，地中海风格小批量。园内有两间小屋。可携守规矩的犬。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2271 Eukey Road, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 4684 1383 / cellardoor@hiddencreek.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日11:00am–3:00pm；亦可预约（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "住宿",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "园在Eukey Road高地花岗岩。酿酒由葡萄酒大师Andrew Corrigan主导。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "climate": "夏热冬寒",
+          "style": "地中海风格"
+        },
+        "story": {
+          "summary": "酿酒由Andrew Corrigan（Master of Wine）主导。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入或发邮件预约。树下品鉴与冷切拼盘以当日安排为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "园内有两间小屋。"
+          },
+          {
+            "label": "携犬",
+            "text": "守规矩的犬可同行。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "住宿",
+          "携犬"
+        ]
+      }
+    },
+    {
+      "title": "尘丘",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Dusty Hill Vineyard",
+      "region": "昆士兰州·南伯内特（South Burnett）",
+      "town": "Moffatdale",
+      "postcode": "4605",
+      "info": {
+        "name": "尘丘（Dusty Hill Vineyard）",
+        "desc": "Dusty Hill Vineyard在莫法特代尔（Moffatdale）Waterview Drive，南伯内特（South Burnett）巴兰巴谷（Barambah Valley），可看巴兰巴湖（Lake Barambah）。同址有品鉴室、Prendergast's Irish Tavern、住宿与婚礼场地。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "80 Waterview Drive, Moffatdale QLD 4605"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 4168 4700 / 4info@dustyhill.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周六11:00am至较晚；周日11:00am–4:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "晚餐",
+          "住宿",
+          "婚礼场地"
+        ],
+        "terroir": {
+          "summary": "园在Waterview Drive、巴兰巴湖一侧。",
+          "subRegion": "南伯内特（South Burnett）"
+        },
+        "visitGuide": [
+          {
+            "label": "用餐",
+            "text": "同址有爱尔兰酒馆餐厅。菜单以当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "有精品住宿。以预订页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "晚餐",
+          "住宿",
+          "婚礼场地"
+        ]
+      }
+    },
+    {
+      "title": "扭胶",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Twisted Gum Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "扭胶（Twisted Gum Wines）",
+        "desc": "Twisted Gum Wines在巴兰迪恩（Ballandean）Eukey Road，花岗岩带（Granite Belt）。园约3公顷，海拔约900米，再生农法、手剪手采。品鉴室在约1920年代昆士兰屋。同产业约40公顷内有Twisted Gum Cottage。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2253 Eukey Rd, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 4684 1282 / info@twistedgum.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周末10:00am–4:00pm；其余时间可预约（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "住宿",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园在Eukey Road山脊。首页点名凉爽气候红、脆白与Pink Moscato。产量通常低于每公顷4吨。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "climate": "凉爽",
+          "style": "红、白、Moscato"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周末可走入，其余时间可约。"
+          },
+          {
+            "label": "住宿",
+            "text": "有Twisted Gum Cottage。活动价以当日约定为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "住宿",
+          "家族经营"
+        ]
+      }
+    },
+    {
+      "title": "克洛弗利",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Clovely Estate",
+      "region": "昆士兰州·南伯内特（South Burnett）",
+      "town": "Moffatdale",
+      "postcode": "4605",
+      "info": {
+        "name": "克洛弗利（Clovely Estate）",
+        "desc": "Clovely Estate品鉴室在莫法特代尔（Moffatdale），南伯内特（South Burnett）。同址有葡萄园与橄榄园。可品酒、品蒸馏酒，厨房有柴火披萨与拼盘。可携犬。酒厂在默根（Murgon）Macalister Street，不对公众开放。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "住宿"
+        ],
+        "terroir": {
+          "summary": "园在南伯内特莫法特代尔。网店与产区页列Shiraz、Semillon、Barbera等；另有冷压橄榄油。完整酒单待网店页再核。",
+          "subRegion": "南伯内特（South Burnett）",
+          "grapes": [
+            "Shiraz",
+            "Semillon",
+            "Barbera"
+          ]
+        },
+        "story": {
+          "summary": "酒准195748。总部信箱PO Box 438, Murgon QLD 4605。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "建议订位。周四至周日致电(07) 4168 4788。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品葡萄酒与蒸馏酒。价格以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "厨房11:00起，柴火披萨或拼盘。可携儿童与犬，草坪可坐。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "住宿"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "91 Steinhardts Road, Moffatdale QLD 4605"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "品鉴室：(07) 4168 4788（+61 7 4168 4788）；邮箱：winery@clovely.com.au；总部：0421 924 903"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日10:00–17:00，厨房11:00起；耶稣受难日与圣诞节关闭"
+          }
+        ]
+      }
+    },
+    {
+      "title": "卡斯利山",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Casley Mount Hutton Winery",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Greenlands",
+      "postcode": "4380",
+      "info": {
+        "name": "卡斯利山（Casley Mount Hutton Winery）",
+        "desc": "Casley Mount Hutton Winery在格林兰兹（Greenlands），花岗岩带（Granite Belt），距斯坦索普（Stanthorpe）西侧Texas Road一带。1996年植藤，1999年建酒厂，2001年8月开品鉴室。casleywines.com本次打不开。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "产区协会写园内有Cabernet Sauvignon、Shiraz、Merlot、Chardonnay、Viognier、Sauvignon Blanc、Chenin Blanc、Semillon。独立官网本次未打开。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Shiraz",
+            "Merlot",
+            "Chardonnay",
+            "Viognier",
+            "Sauvignon Blanc",
+            "Chenin Blanc",
+            "Semillon"
+          ]
+        },
+        "story": {
+          "year": "1996",
+          "summary": "Grant与Sonya Casley经营。酒标图形为Mount Hutton地标，含埃及安卡（Ankh）。名录邮箱cucellardoor@gmail.com。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "94 Mount Hutton Road, Greenlands QLD 4380。"
+          },
+          {
+            "label": "预约",
+            "text": "出发前致电0427 099 981确认是否接待。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有品鉴室。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "94 Mount Hutton Road, Greenlands QLD 4380"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0427 099 981（+61 427 099 981）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "可致电确认当日是否开放及具体时段"
+          }
+        ]
+      }
+    },
+    {
+      "title": "交响丘",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Symphony Hill Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "交响丘（Symphony Hill Wines）",
+        "desc": "Symphony Hill Wines在巴兰迪恩（Ballandean）Eukey Road，花岗岩带（Granite Belt）。品鉴室每日开放。可参观酒厂与桶房。有酒类会员。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2017 Eukey Road, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 46 841 388 / info@symphonyhill.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00am–4:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "酒类会员"
+        ],
+        "terroir": {
+          "summary": "园在Eukey Road。到访页点名Lagrein、Albariño、Gewürztraminer、Petit Verdot。另有陶罐Nero d'Avola、Reserve Shiraz与Reserve Cabernet Sauvignon。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "grapes": [
+            "Lagrein",
+            "Albariño",
+            "Gewürztraminer",
+            "Petit Verdot",
+            "Nero d'Avola",
+            "Shiraz",
+            "Cabernet Sauvignon"
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可参观酒厂与桶房。以当日接待为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "有酒类会员，约每三个月发货。运费与折扣以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒类会员"
+        ]
+      }
+    },
+    {
+      "title": "衡心",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Balancing Heart Vineyard",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Wyberba",
+      "postcode": "4382",
+      "info": {
+        "name": "衡心（Balancing Heart Vineyard）",
+        "desc": "Balancing Heart Vineyard在怀伯巴（Wyberba）Old Wallangarra Road，花岗岩带（Granite Belt），邮件经巴兰迪恩（Ballandean）。同址有品鉴室。学校假期每日供午餐与晚餐。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "221 Old Wallangarra Road, Wyberba via Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "1300 000 221 / cellardoor@balancingheart.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四10:00am–4:00pm；周五、周六10:00am至较晚；周日10:00am至日落；学校假期每日供午餐与晚餐（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "晚餐",
+          "酒类会员"
+        ],
+        "terroir": {
+          "summary": "园在Old Wallangarra Road。首页现列有机Vermentino、Pinot Grigio与Pinot Gris。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "grapes": [
+            "Vermentino",
+            "Pinot Grigio",
+            "Pinot Gris"
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "用餐",
+            "text": "学校假期每日有午餐与晚餐。菜单以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "有Hearts & Minds会员。权益以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "晚餐",
+          "酒类会员"
+        ]
+      }
+    },
+    {
+      "title": "金塔路",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Pyramids Road Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Wyberba",
+      "postcode": "4382",
+      "info": {
+        "name": "金塔路（Pyramids Road Wines）",
+        "desc": "Pyramids Road Wines在怀伯巴（Wyberba）Wyberba Lane，花岗岩带（Granite Belt）南段、吉拉温（Girraween）山麓。Warren与Sue经营二十余年。品鉴室在历史建筑内，可隔窗看酿造。每日开放。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "25 Wyberba Lane off Pyramids Rd, Wyberba QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "0432 849 212"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00am–4:30pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园在Wyberba Lane。网店点名Bernie's Blend、Verdelho、Musc Rosé与Mourvèdre。整箱免运以结算页为准。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "climate": "凉爽",
+          "grapes": [
+            "Verdelho",
+            "Mourvèdre"
+          ],
+          "style": "红、白、桃红"
+        },
+        "story": {
+          "summary": "Warren酿酒，Sue接待。夫妻经营二十余年。"
+        },
+        "visitGuide": [
+          {
+            "label": "品鉴",
+            "text": "可由酿酒师讲解。桶中未完成酒样以当日是否提供为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可网订。整箱免运以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "家族经营"
+        ]
+      }
+    },
+    {
+      "title": "焰丘",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Flame Hill Vineyard",
+      "region": "昆士兰州·阳光海岸腹地（Sunshine Coast Hinterland）",
+      "town": "Montville",
+      "postcode": "4560",
+      "info": {
+        "name": "焰丘（Flame Hill Vineyard）",
+        "desc": "Flame Hill Vineyard有两处对公众品鉴室：蒙维尔（Montville）Western Avenue，阳光海岸腹地；弗莱彻（Fletcher）New England Highway的Severn River园，花岗岩带（Granite Belt）。另有Kurrajong园。庄园种植、手采。蒙维尔有露台午餐。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "249 Western Avenue, Montville QLD 4560"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "+61 (07) 5478 5920 / vineyard@flamehill.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "蒙维尔品鉴室周三至周日10:30am–5:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐"
+        ],
+        "terroir": {
+          "summary": "蒙维尔园在Western Avenue。花岗岩带还有Severn River园（27850 New England Highway, Fletcher QLD 4381）与Kurrajong园。",
+          "style": "庄园种植"
+        },
+        "visitGuide": [
+          {
+            "label": "用餐",
+            "text": "蒙维尔露台午餐周三至周日11:30am–3:00pm。"
+          },
+          {
+            "label": "预约",
+            "text": "Severn River品鉴室周五、周六11:00am–5:30pm。与蒙维尔同电话同邮箱。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐"
+        ]
+      }
+    },
+    {
+      "title": "科米诺",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Kominos Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Glen Aplin",
+      "postcode": "4381",
+      "info": {
+        "name": "科米诺（Kominos Wines）",
+        "desc": "Kominos Wines在格伦阿普林（Glen Aplin）New England Highway，花岗岩带（Granite Belt）。Tony与Mary Comino自种自酿自装。约1976年开办。品鉴室每日开放。Kefi希腊主题晚会2026年10月3日。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "27145 New England Hwy, Glen Aplin QLD 4381"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 4683 4311 / info@kominoswines.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五11:00am–4:30pm；周六11:00am–5:00pm；周日11:00am–4:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园在New England Highway。Kefi页点名Verdelho、Viognier与Shiraz。约30英亩。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "grapes": [
+            "Verdelho",
+            "Viognier",
+            "Shiraz"
+          ]
+        },
+        "story": {
+          "summary": "经营者Tony与Mary Comino。",
+          "timeline": [
+            {
+              "year": "1976",
+              "title": "开办",
+              "desc": "家族约1976年开园。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入。Kefi晚会日期以当年公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "家族经营"
+        ]
+      }
+    },
+    {
+      "title": "扭胶",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Twisted Gum Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "扭胶（Twisted Gum Wines）",
+        "desc": "Twisted Gum Wines在巴兰迪恩（Ballandean）Eukey Road，花岗岩带（Granite Belt）。园约3公顷，海拔约900米，再生农法、手剪手采。品鉴室在约1920年代昆士兰屋。同产业约40公顷内有Twisted Gum Cottage。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2253 Eukey Rd, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "(07) 4684 1282 / info@twistedgum.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周末10:00am–4:00pm；其余时间可预约（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "住宿",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园在Eukey Road山脊。首页点名凉爽气候红、脆白与Pink Moscato。产量通常低于每公顷4吨。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "climate": "凉爽",
+          "style": "红、白、Moscato"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周末可走入，其余时间可约。"
+          },
+          {
+            "label": "住宿",
+            "text": "有Twisted Gum Cottage。活动价以当日约定为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "住宿",
+          "家族经营"
+        ]
+      }
+    },
+    {
+      "title": "梅森",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Mason Winery",
+      "region": "昆士兰州·坦伯林山（Tamborine Mountain）",
+      "town": "Tamborine Mountain",
+      "postcode": "4272",
+      "info": {
+        "name": "梅森（Mason Winery）",
+        "desc": "Mason Winery在坦伯林山（Tamborine Mountain）Hartley Road。同址有品鉴室、餐厅与住宿。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "32 Hartley Rd, Tamborine Mountain QLD 4272"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "07 5545 2000 / info@masonwinery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00am–4:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "住宿"
+        ],
+        "terroir": {
+          "summary": "门店在Hartley Road。酒款以当日酒单为准。",
+          "style": "葡萄酒"
+        },
+        "visitGuide": [
+          {
+            "label": "用餐",
+            "text": "有餐厅。菜单以当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "园内有住宿。以预订页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "住宿"
+        ]
+      }
+    },
+    {
+      "title": "新校",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Nuova Scuola Wines",
+      "region": "昆士兰州·南伯内特（South Burnett）",
+      "town": "Redgate",
+      "postcode": "4605",
+      "info": {
+        "name": "新校（Nuova Scuola Wines）",
+        "desc": "Nuova Scuola Wines在雷德盖特（Redgate）Tipperary Road，南伯内特（South Burnett）巴兰巴谷（Barambah Valley）。Stefano与Sarah经营。品鉴室仅预约。旺季与大型酒节可能无法接待。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "167 Tipperary Rd, Redgate QLD 4605"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "品鉴室0410 940 859 / 酒厂0408 850 595 / wine@nuovascuola.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "仅预约；预约窗约每周10:00am–5:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "酒类会员",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园在Tipperary Road。首页点名起泡Verdelho、Viognier、Rosé、Tempranillo、Nebbiolo与Sangiovese，另有加强Verdelho。",
+          "subRegion": "南伯内特（South Burnett）",
+          "grapes": [
+            "Verdelho",
+            "Viognier",
+            "Tempranillo",
+            "Nebbiolo",
+            "Sangiovese"
+          ],
+          "style": "起泡、红、白、桃红、加强酒"
+        },
+        "story": {
+          "summary": "经营者Stefano与Sarah。先买当地果，后购自有园。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "须先订。可网上约至开始前约两小时。12–1月采收期与大型酒节名额有限。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有对酿酒师的私人品鉴，及周末含园内导览、品鉴与拼盘的套餐。价以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "有酒类会员。以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒类会员",
+          "家族经营"
+        ]
+      }
+    },
+    {
+      "title": "金林",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Golden Grove Estate",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "金林（Golden Grove Estate）",
+        "desc": "Golden Grove Estate在巴兰迪恩（Ballandean）Sundown Road，花岗岩带（Granite Belt）。Costanzo家族自1946年植藤，现由第三代Raymond Costanzo酿酒。庄园自种自酿。品鉴室周三不开放。同址有1950年代Marnita Farmhouse住宿。可携儿童与犬。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "337 Sundown Rd, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "0493 369 617 / info@goldengroveestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "除周三外每日10:00am–4:00pm，周六至5:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "住宿",
+          "酒类会员",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "园在Sundown Road。有Strange Bird非主流品种系列。",
+          "subRegion": "花岗岩带（Granite Belt）",
+          "climate": "凉爽",
+          "style": "庄园种植"
+        },
+        "story": {
+          "summary": "第三代酿酒师Raymond Costanzo。",
+          "timeline": [
+            {
+              "year": "1946",
+              "title": "植藤",
+              "desc": "Costanzo家族开始种葡萄。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "六人及以上建议先电话或邮件。品鉴费购酒可折，价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "有拼盘。价以当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "Marnita Farmhouse为1950年代原宅翻新。"
+          },
+          {
+            "label": "携犬",
+            "text": "欢迎带孩子与犬。户外可坐。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "住宿",
+          "酒类会员",
+          "携犬"
+        ]
+      }
+    },
+    {
+      "title": "内森山",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Mount Nathan Winery",
+      "region": "昆士兰州·黄金海岸腹地（Gold Coast Hinterland）",
+      "town": "Mount Nathan",
+      "postcode": "4211",
+      "info": {
+        "name": "内森山（Mount Nathan Winery）",
+        "desc": "Mount Nathan Winery在芒特内森（Mount Nathan）Clagiraba Road，黄金海岸腹地。家族经营。有品鉴室、功能厅，可喂羊与美洲驼。可把照片印在小瓶加强酒上。耶稣受难日与圣诞节关闭。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "220 Clagiraba Road, Mount Nathan QLD 4211"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "+61 7 5533 7780 / info@mtnathanwinery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00am–5:00pm；澳新军团日1:00pm–5:00pm；耶稣受难日与圣诞节关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "婚礼场地",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "门店在Clagiraba Road。酒款含蜂蜜加强酒、桶陈加强酒与常规酒。",
+          "style": "葡萄酒、加强酒"
+        },
+        "story": {
+          "summary": "家族叙述自1850年代移民澳洲后从事酿酒。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴与大团建议先订。功能厅分约10人、20人、60人三间。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可订印照片小瓶。价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "婚礼场地",
+          "家族经营"
+        ]
+      }
+    },
+    {
+      "title": "艾伯特河",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Albert River Wines",
+      "region": "昆士兰州·风景环区（Scenic Rim）",
+      "town": "Tamborine",
+      "postcode": "4270",
+      "info": {
+        "name": "艾伯特河（Albert River Wines）",
+        "desc": "Albert River Wines在坦伯林（Tamborine）Mundoolun Connection Road，风景环区（Scenic Rim）。Auchenflower House内有品鉴室与Auchenflower Restaurant。Tamborine House办婚礼与活动。酒仅在本场出售。犬须事先约定。",
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "869 Mundoolun Connection Road, Tamborine QLD 4270"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "07 5543 6622 / restaurant@albertriverwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室周一、周二10:00am–2:30pm；周三至周日10:00am–4:00pm（AEST，澳大利亚东部标准时间）"
+          }
+        ],
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "婚礼场地"
+        ],
+        "terroir": {
+          "summary": "果来自坦伯林自有园及昆州合同园。酒单有起泡、Semillon Sauvignon、Chardonnay、Viognier、Merlot、Shiraz、Cabernet Sauvignon与Red Belly Black Port。",
+          "style": "起泡、红、白、加强酒"
+        },
+        "visitGuide": [
+          {
+            "label": "用餐",
+            "text": "午餐周三至周日11:30起，最晚点餐14:30。周日若天气允许，凉亭有现场乐12:00–15:00。"
+          },
+          {
+            "label": "品鉴",
+            "text": "周一周二可杯售、瓶售、品鉴与拼盘；周三至周日有结构化品鉴、拼盘、奶酪盘与午餐。价以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "四足同伴仅事先约定可带。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "可寄澳洲各地。运费以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "婚礼场地"
+        ]
+      }
+    },
+    {
+      "title": "岭磨",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ridgemill Estate",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Broadwater",
+      "postcode": "4380",
+      "info": {
+        "name": "岭磨（Ridgemill Estate）",
+        "desc": "Ridgemill Estate在布罗德沃特（Broadwater），斯坦索普（Stanthorpe）以南约五分钟车程。塞文河谷（Severn River Valley）本园；品鉴室与住宿同址。",
+        "tags": [
+          "品鉴室",
+          "住宿",
+          "简餐",
+          "家庭经营"
+        ],
+        "terroir": {
+          "summary": "花岗岩带高海拔本园。酒款含Tempranillo等Strangebird品种，以及Chardonnay、Shiraz、Merlot等。",
+          "subRegion": "花岗岩带（Granite Belt）·布罗德沃特（Broadwater）",
+          "grapes": [
+            "Tempranillo",
+            "Chardonnay",
+            "Shiraz",
+            "Merlot",
+            "Verdelho",
+            "Viognier",
+            "Sangiovese",
+            "Nebbiolo"
+          ]
+        },
+        "story": {
+          "summary": "花岗岩带精品园；本园有区内较早的Tempranillo株。",
+          "timeline": [
+            {
+              "year": "1990s",
+              "title": "建园",
+              "desc": "在斯坦索普以南布罗德沃特开园并建品鉴接待。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入可品；旺季（约3–10月）建议预约。电话07 4683 5211（+61 7 4683 5211）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "约45分钟；品鉴费每人约10澳元，购酒可抵。价格以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "品鉴室有本地拼盘与野餐篮（野餐篮一般须提前约48小时）。"
+          },
+          {
+            "label": "住宿",
+            "text": "园内有舱屋/住宿，细节以致电或官网公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "住宿",
+          "零售",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "218 Donges Road, Broadwater QLD 4380"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 4683 5211（+61 7 4683 5211）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周六10:00–17:00；周日10:00–15:00；公共假日可能调整，可致电确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "香农",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Robert Channon Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Stanthorpe",
+      "postcode": "4380",
+      "info": {
+        "name": "香农（Robert Channon Wines）",
+        "desc": "Robert Channon Wines在斯坦索普（Stanthorpe）郊外Bradley Lane，阿米恩斯（Amiens）一侧。本园酿造；品鉴室可俯瞰谷地与Singing Lake。",
+        "tags": [
+          "品鉴室",
+          "本园酿造",
+          "家庭经营",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "花岗岩带高海拔本园。主打Verdelho，另有Chardonnay、Pinot Gris、Pinot Noir、Shiraz、Cabernet Sauvignon等。",
+          "subRegion": "花岗岩带（Granite Belt）·斯坦索普（Stanthorpe）",
+          "grapes": [
+            "Verdelho",
+            "Chardonnay",
+            "Pinot Gris",
+            "Pinot Noir",
+            "Shiraz",
+            "Cabernet Sauvignon"
+          ]
+        },
+        "story": {
+          "summary": "Robert Channon本园经营；以Verdelho著称，品鉴常由业主/酿酒人带领。",
+          "timeline": [
+            {
+              "year": "1990s",
+              "title": "本园经营",
+              "desc": "在阿米恩斯一侧建园并开设公开品鉴。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周五至周二公开接待；座位品鉴，可走入。电话07 4683 3260（+61 7 4683 3260）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "常为约六款精选；业主/酿酒人讲解。野餐篮可现场或预点；可自带野餐。价格以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "犬友好；有草坪与户外遮阴座位。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "32 Bradley Lane, Stanthorpe QLD 4380"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 4683 3260（+61 7 4683 3260）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一、周二、周五11:00–16:00；周六、周日10:00–17:00；周三、周四休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "弄臣丘",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Jester Hill Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Glen Aplin",
+      "postcode": "4380",
+      "info": {
+        "name": "弄臣丘（Jester Hill Wines）",
+        "desc": "Jester Hill Wines在格伦阿普林（Glen Aplin），292 Mt Stirling Road。家族经营；品鉴室每日开放，庭院与户外空间适合带孩与犬。",
+        "tags": [
+          "品鉴室",
+          "家庭经营",
+          "携犬",
+          "亲子"
+        ],
+        "terroir": {
+          "summary": "花岗岩带大陆性气候本园。品种含Shiraz、Cabernet Sauvignon、Merlot、Petit Verdot、Sangiovese、Chardonnay、Roussanne、Sauvignon Blanc、Verdelho等。",
+          "subRegion": "花岗岩带（Granite Belt）·格伦阿普林（Glen Aplin）",
+          "grapes": [
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Merlot",
+            "Petit Verdot",
+            "Sangiovese",
+            "Chardonnay",
+            "Roussanne",
+            "Verdelho"
+          ]
+        },
+        "story": {
+          "summary": "1993年首植；2010年末Michael与Ann Bourke接手，家族经营至今。",
+          "timeline": [
+            {
+              "year": "1993",
+              "title": "首植",
+              "desc": "格伦阿普林开园种植。"
+            },
+            {
+              "year": "2010",
+              "title": "易主",
+              "desc": "Bourke夫妇购入并继续家族经营。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴建议预约；园/酒厂导览须预约。电话07 4683 4380（+61 7 4683 4380）；邮箱cu@jesterhillwines.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴费每人约10澳元，购酒可抵。价格以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "犬友好；园内有犬，如需可先致电确认。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "292 Mt Stirling Road, Glen Aplin QLD 4380"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 4683 4380（+61 7 4683 4380）；邮箱：cu@jesterhillwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "岩脊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Granite Ridge Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "岩脊（Granite Ridge Wines）",
+        "desc": "Granite Ridge Wines在巴兰迪恩（Ballandean），157 Sundown Road。小批量手作；品鉴室与园内小屋同址。",
+        "tags": [
+          "品鉴室",
+          "住宿",
+          "小批量"
+        ],
+        "terroir": {
+          "summary": "花岗岩带本园。Strangebird酒款含Petit Verdot、Tempranillo、Verdelho等。",
+          "subRegion": "花岗岩带（Granite Belt）·巴兰迪恩（Ballandean）",
+          "grapes": [
+            "Petit Verdot",
+            "Tempranillo",
+            "Verdelho",
+            "Merlot"
+          ]
+        },
+        "story": {
+          "summary": "Dennis与Juliane Ferguson经营；前身为Denlana Ferguson Estate，约1995年前后建园。",
+          "timeline": [
+            {
+              "year": "1995",
+              "title": "建园",
+              "desc": "Ferguson家族在巴兰迪恩Sundown Road一带建园。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周二至周六公开；可致电确认当日接待。电话07 4684 1263（+61 7 4684 1263）；邮箱info@graniteridgewines.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "本园小批量与Strangebird系列可品。价格以当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "园内有小屋可住，细节以致电或官网公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "住宿",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "157 Sundown Road, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 4684 1263（+61 7 4684 1263）；邮箱：info@graniteridgewines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周六10:00–17:00；周日、周一休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "巧童",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Clever Kid Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "巧童（Clever Kid Wines）",
+        "desc": "Clever Kid Wines（原Just Red Wines）在巴兰迪恩（Ballandean），2370 Eukey Road。小批量；品鉴室犬友好，园内有小屋。",
+        "tags": [
+          "品鉴室",
+          "住宿",
+          "携犬",
+          "小批量"
+        ],
+        "terroir": {
+          "summary": "花岗岩带冷凉气候与花岗岩土。以红葡萄酒为主，并拓展白与桃红。",
+          "subRegion": "花岗岩带（Granite Belt）·巴兰迪恩（Ballandean）",
+          "grapes": [
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Merlot"
+          ]
+        },
+        "story": {
+          "summary": "原名Just Red Wines，现用Clever Kid Wines；Nathan与Luke等经营品鉴与住宿。",
+          "timeline": [
+            {
+              "year": "2000s",
+              "title": "开业",
+              "desc": "巴兰迪恩Eukey Road开设品鉴与葡萄园接待。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周日公开接待。电话0423 781 631 / 0421 346 400；邮箱cellar@justred.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "引导品鉴；小批量与特色品种。价格以当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "园内有葡萄园小屋。"
+          },
+          {
+            "label": "携犬",
+            "text": "品鉴室犬友好。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "住宿",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2370 Eukey Road, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0423 781 631（+61 423 781 631）；0421 346 400（+61 421 346 400）；邮箱：cellar@justred.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日10:00–16:00；公共假日一般10:00–14:00；耶稣受难日、澳新军团日与圣诞节休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "邦加瓦拉",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bungawarra Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "邦加瓦拉（Bungawarra Wines）",
+        "desc": "Bungawarra Wines在巴兰迪恩（Ballandean），181 Bents Road。小园手作；部分老藤逾百年。品鉴可在露台看园，可自带野餐。",
+        "tags": [
+          "品鉴室",
+          "家庭经营",
+          "本园酿造"
+        ],
+        "terroir": {
+          "summary": "花岗岩带本园。品种含Shiraz、Cabernet Sauvignon、Malbec、Chardonnay、Semillon、Gewürztraminer等，另有老Muscat。",
+          "subRegion": "花岗岩带（Granite Belt）·巴兰迪恩（Ballandean）",
+          "grapes": [
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Malbec",
+            "Chardonnay",
+            "Semillon",
+            "Gewürztraminer",
+            "Muscat"
+          ]
+        },
+        "story": {
+          "summary": "1993年起由Jeff Harden接手，自园至瓶一手完成；常在品鉴室接待。",
+          "timeline": [
+            {
+              "year": "1993",
+              "title": "接手",
+              "desc": "Jeff Harden接手经营并继续本园酿造。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入欢迎；大型旅游团须提前预约。电话0492 938 975（+61 492 938 975）；邮箱info@bungawarrawines.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "本园酒可品；可自带野餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "181 Bents Road, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0492 938 975（+61 492 938 975）；邮箱：info@bungawarrawines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "约每日10:00–16:00（Visit页未逐日列明，可致电确认当日是否开放）（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "班卡脊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Banca Ridge Winery at Varias",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Stanthorpe",
+      "postcode": "4380",
+      "info": {
+        "name": "班卡脊（Banca Ridge Winery at Varias）",
+        "desc": "Banca Ridge品鉴室设在斯坦索普（Stanthorpe）Varias，22 Caves Road。接待点与Varias同址；周二至周六公开。",
+        "tags": [
+          "品鉴室",
+          "共用门店"
+        ],
+        "terroir": {
+          "summary": "花岗岩带酒款。白有Albariño、Chardonnay、Fiano、Marsanne、Viognier、Pinot Gris等；红有Merlot、Tempranillo、Petit Verdot、Shiraz等。",
+          "subRegion": "花岗岩带（Granite Belt）·斯坦索普（Stanthorpe）",
+          "grapes": [
+            "Albariño",
+            "Chardonnay",
+            "Fiano",
+            "Tempranillo",
+            "Merlot",
+            "Petit Verdot",
+            "Viognier",
+            "Shiraz"
+          ]
+        },
+        "story": {
+          "summary": "源自斯坦索普州立中学/昆士兰葡萄酒旅游学院项目园，后以Banca Ridge品牌在Varias设品鉴。",
+          "timeline": [
+            {
+              "year": "2001",
+              "title": "学院园起步",
+              "desc": "作为教学/商业校办酒庄起步，后迁至Varias接待。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴在Varias；电话07 4685 5050（+61 7 4685 5050）；邮箱admin@varias.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品Banca Ridge系列。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "22 Caves Road, Stanthorpe QLD 4380（Varias）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 4685 5050（+61 7 4685 5050）；邮箱：admin@varias.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周五11:00–17:00；周六10:00–17:00；周日、周一休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "海景",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ocean View Estates",
+      "region": "昆士兰州·大布里斯班（Greater Brisbane）",
+      "town": "Ocean View",
+      "postcode": "4521",
+      "info": {
+        "name": "海景（Ocean View Estates）",
+        "desc": "Ocean View Estates在Ocean View，2557 Mount Mee Road，芒特米（Mount Mee）山麓。本园与餐厅、住宿同址；距布里斯班约四十五分钟车程。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "住宿",
+          "家庭经营"
+        ],
+        "terroir": {
+          "summary": "本园含Viognier、Chardonnay、Shiraz、Ruby Cabernet；部分Verdelho与Merlot来自南伯内特（South Burnett）。",
+          "subRegion": "大布里斯班（Greater Brisbane）·Ocean View",
+          "grapes": [
+            "Viognier",
+            "Chardonnay",
+            "Shiraz",
+            "Ruby Cabernet",
+            "Verdelho",
+            "Merlot"
+          ]
+        },
+        "story": {
+          "summary": "约1998年首植，2002年首个年份；家族经营餐厅与葡萄园接待。",
+          "timeline": [
+            {
+              "year": "1998",
+              "title": "首植",
+              "desc": "在Mount Mee Road开园种植。"
+            },
+            {
+              "year": "2002",
+              "title": "首个年份",
+              "desc": "推出本园酒款并扩展接待。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日公开；餐厅与活动建议预约。电话07 3425 3900（+61 7 3425 3900）；邮箱info@oceanviewestates.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "本园与南伯内特来果酒款可品。价格以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "现场餐厅；时段随星期变化，以当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "园内有葡萄园小屋。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "住宿",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2557 Mount Mee Road, Ocean View QLD 4521"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 3425 3900（+61 7 3425 3900）；邮箱：info@oceanviewestates.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三11:30–15:30；周四至周六11:30–21:00；周日11:30–17:00；周一、周二休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "温古鲁",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Woongooroo Estate",
+      "region": "昆士兰州·萨默塞特（Somerset）",
+      "town": "Mount Archer",
+      "postcode": "4515",
+      "info": {
+        "name": "温古鲁（Woongooroo Estate）",
+        "desc": "Woongooroo Estate在芒特阿彻（Mount Archer），35 Doyles Road，基尔科伊（Kilcoy）一带。周三至周日品鉴；可配本地奶酪。",
+        "tags": [
+          "品鉴室",
+          "家庭经营",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "萨默塞特河谷较早开园之一；酒款与本地奶酪搭配体验见Visit。",
+          "subRegion": "萨默塞特（Somerset）·芒特阿彻（Mount Archer）",
+          "grapes": [
+            "Chardonnay",
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Verdelho"
+          ]
+        },
+        "story": {
+          "summary": "Phil与Gail Close经营；萨默塞特河谷较早接待游客的品鉴点之一。",
+          "timeline": [
+            {
+              "year": "2000s",
+              "title": "开园接待",
+              "desc": "在Doyles Road开设品鉴与咖啡/简餐。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周三至周日公开；其他时间可预约。电话07 5496 3529（+61 7 5496 3529）；手机0408 064 134（+61 408 064 134）；邮箱hello@woongoorooestate.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有酒与奶酪配对体验（人数门槛与价格以当日公示为准）。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "35 Doyles Road, Mount Archer QLD 4515"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 5496 3529（+61 7 5496 3529）；0408 064 134（+61 408 064 134）；邮箱：hello@woongoorooestate.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日09:00–16:00；圣诞节与耶稣受难日休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "雪松溪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Cedar Creek Estate",
+      "region": "昆士兰州·坦伯林山（Tamborine Mountain）",
+      "town": "North Tamborine",
+      "postcode": "4272",
+      "info": {
+        "name": "雪松溪（Cedar Creek Estate）",
+        "desc": "Cedar Creek Estate在北坦伯林（North Tamborine），104 Hartley Road。本园品鉴每日开放；同址还有Queensland Wine Centre展售其他昆州酒。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "terroir": {
+          "summary": "坦伯林山本园与外来果。酒款含Verdelho、Semillon Sauvignon Blanc、Shiraz、Cabernet Merlot、Moscato、桃红、起泡与加强酒等。",
+          "subRegion": "坦伯林山（Tamborine Mountain）·北坦伯林（North Tamborine）",
+          "grapes": [
+            "Verdelho",
+            "Chambourcin",
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Merlot",
+            "Semillon",
+            "Sauvignon Blanc"
+          ]
+        },
+        "story": {
+          "summary": "约2000年由John Penglis等在坦伯林山建园；现为昆州酒展示中心所在地之一。",
+          "timeline": [
+            {
+              "year": "2000",
+              "title": "建园",
+              "desc": "在Hartley Road开设葡萄园与品鉴接待。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴可在线预约。电话07 5545 1666（+61 7 5545 1666）；邮箱info@cedarcreekestatewinery.com.au。Gallery Walk另有店面点，钟点不同，本条以本园Hartley Road为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "本园与Queensland Wine Centre展售酒可品。价格以当日公示为准。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "网购满一定瓶数运费优惠；不送快递柜/邮箱，以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售",
+          "酒类会员"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "104 Hartley Road, North Tamborine QLD 4272"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 5545 1666（+61 7 5545 1666）；邮箱：info@cedarcreekestatewinery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五10:00–15:00；周六、周日10:00–16:00；圣诞节与耶稣受难日休息；澳新军团日13:00起（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "城堡谷",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Castle Glen Australia",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Thulimbah",
+      "postcode": "4376",
+      "info": {
+        "name": "城堡谷（Castle Glen Australia）",
+        "desc": "Castle Glen Australia在图林巴（Thulimbah），3184 Amiens Road。城堡造型品鉴楼；本园葡萄酒之外也有果酒、加强酒与利口酒。",
+        "tags": [
+          "品鉴室",
+          "本园酿造",
+          "零售"
+        ],
+        "terroir": {
+          "summary": "花岗岩带本园葡萄；亦产果酒与加强酒。具体品种以当日酒单为准。",
+          "subRegion": "花岗岩带（Granite Belt）·图林巴（Thulimbah）",
+          "grapes": [
+            "Chardonnay",
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Merlot"
+          ]
+        },
+        "story": {
+          "summary": "Cedric Millar主理酿造；强调本园果、少添加。",
+          "timeline": [
+            {
+              "year": "1990s",
+              "title": "建园接待",
+              "desc": "在Amiens Road建城堡造型接待与本园酿造。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "每日公开。电话07 4683 2363（+61 7 4683 2363）；邮箱info@castleglenaustralia.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "本园葡萄酒、果酒与利口酒可品。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "3184 Amiens Road, Thulimbah QLD 4376"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 4683 2363（+61 7 4683 2363）；邮箱：info@castleglenaustralia.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:00；澳新军团日13:00起；耶稣受难日、圣诞节与节礼日休息（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "库平",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Krupinski Vineyard & Estate",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Glen Aplin",
+      "postcode": "4381",
+      "info": {
+        "name": "库平（Krupinski Vineyard & Estate）",
+        "desc": "Krupinski Vineyard & Estate在格伦阿普林（Glen Aplin）Mount Stirling Road，花岗岩带（Granite Belt）丘陵。原Art of Krupinski；现以本园葡萄与桶室品鉴为主，品鉴室兼简餐（周末）。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "家庭经营",
+          "桶室"
+        ],
+        "terroir": {
+          "summary": "格伦阿普林本园；酒款偏区域风味，含Syrah、Merlot等。酿酒师Ian Dopson负责。",
+          "subRegion": "花岗岩带（Granite Belt）·格伦阿普林（Glen Aplin）",
+          "grapes": [
+            "Syrah",
+            "Merlot"
+          ]
+        },
+        "story": {
+          "summary": "波兰裔家庭建园；近年更名并强化本园酿造与品鉴接待。",
+          "timeline": [
+            {
+              "year": "2010s–2020s",
+              "title": "建园与更名",
+              "desc": "以Art of Krupinski起步，后以Krupinski Vineyard & Estate运营品鉴室。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入可品；团体与桶室大师班建议预约。邮箱hello@krupinskivineyardandestate.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "周四、周五以品鉴/饮品为主；周六、周日可配餐。桶室大师班另约。"
+          },
+          {
+            "label": "用餐",
+            "text": "周末有简餐（含波兰风味如pierogi）；厨房周六约15:30、周日约15:00收档。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "364 Mount Stirling Rd, Glen Aplin QLD 4381"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0404 374 706（+61 404 374 706）；邮箱：hello@krupinskivineyardandestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四、周五10:00–16:00（品鉴）；周六10:00–16:30；周日11:00–16:00；公共假日可能调整，可致电或发邮件确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "流星",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Meteora Vineyard",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "流星（Meteora Vineyard）",
+        "desc": "Meteora Vineyard在巴兰丁（Ballandean）Rees Road，花岗岩带（Granite Belt）。本园单园酒；品鉴室、餐厅与区内首座地下酒窖（Wine Cave）同址。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "酒窖",
+          "本园"
+        ],
+        "terroir": {
+          "summary": "高海拔花岗岩土本园；地中海与另类品种较多，亦有Shiraz、Chardonnay等。酿酒师Andy Williams。",
+          "subRegion": "花岗岩带（Granite Belt）·巴兰丁（Ballandean）",
+          "grapes": [
+            "Shiraz",
+            "Chardonnay",
+            "Aglianico",
+            "Lagrein",
+            "Vermentino",
+            "Viognier",
+            "Fiano",
+            "Albariño",
+            "Barbera",
+            "Montepulciano",
+            "Saperavi",
+            "Semillon",
+            "Sauvignon Blanc",
+            "Cabernet Sauvignon",
+            "Durif",
+            "Nebbiolo",
+            "Merlot"
+          ]
+        },
+        "story": {
+          "summary": "Andrew与Karen创办；现代品鉴楼与开凿花岗岩的地下酒窖为接待重点。",
+          "timeline": [
+            {
+              "year": "2020s",
+              "title": "建园与开放",
+              "desc": "在巴兰丁建本园、酿造与接待，并开辟地下酒窖。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入可品；餐厅与大型团体建议预约。电话0407 385 831（+61 407 385 831）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有引导品鉴，覆盖本园单园与当季酒款；细节以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "同址餐厅；时段与菜单以当日公示为准。"
+          },
+          {
+            "label": "酒窖",
+            "text": "地下Wine Cave可另行了解参观安排，以致电或现场说明为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售",
+          "酒窖参观"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "87 Rees Road, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0407 385 831（+61 407 385 831）；邮箱：info@meteoravineyard.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日11:00–20:00；公共假日可能调整，可致电确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "莫法特脊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Moffatdale Ridge Wines",
+      "region": "昆士兰州·南伯内特（South Burnett）",
+      "town": "Moffatdale",
+      "postcode": "4605",
+      "info": {
+        "name": "莫法特脊（Moffatdale Ridge Wines）",
+        "desc": "Moffatdale Ridge Wines在莫法特代尔（Moffatdale）Barambah Road，南伯内特（South Burnett），穆尔贡（Murgon）东南约十公里。Kinsella家庭本园；品鉴室与D’vine餐厅同址。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "家庭经营",
+          "利口酒"
+        ],
+        "terroir": {
+          "summary": "南伯内特本园；品种含Verdelho、Semillon、Fiano、Cabernet Sauvignon、Merlot、Nero d’Avola、Shiraz。亦产加强酒与利口酒。",
+          "subRegion": "南伯内特（South Burnett）·莫法特代尔（Moffatdale）",
+          "grapes": [
+            "Verdelho",
+            "Semillon",
+            "Fiano",
+            "Cabernet Sauvignon",
+            "Merlot",
+            "Nero d’Avola",
+            "Shiraz"
+          ]
+        },
+        "story": {
+          "summary": "Kinsella家庭自1993年购地；1996年种藤，2001年商业出酒，2003年开品鉴与餐厅，2015年新酿造楼。",
+          "timeline": [
+            {
+              "year": "1993",
+              "title": "购地",
+              "desc": "Jason与Susan Kinsella购得约360英亩产业。"
+            },
+            {
+              "year": "1996",
+              "title": "种藤",
+              "desc": "首批葡萄藤定植。"
+            },
+            {
+              "year": "2001",
+              "title": "出酒",
+              "desc": "首批商业酒款。"
+            },
+            {
+              "year": "2003",
+              "title": "品鉴与餐厅",
+              "desc": "开放品鉴室与餐厅接待。"
+            },
+            {
+              "year": "2015",
+              "title": "酿造楼",
+              "desc": "新建酿造设施，加工回到本园。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入可品；用餐与团体建议预约。电话07 4168 4797（+61 7 4168 4797）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可试干白/干红、加强酒与利口酒；价格以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "同址D’vine餐厅，菜单偏区域食材；细节以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "681 Barambah Road, Moffatdale QLD 4605"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 4168 4797（+61 7 4168 4797）；邮箱：wine@moffatdaleridge.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "约每日10:00–16:00（第三方旅游与地图一致；官网未逐日列表），公共假日可能调整，可致电确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "观景",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "View Wine",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "观景（View Wine）",
+        "desc": "View Wine在巴兰丁（Ballandean）Zambelli Road的Sancerre Estate本园。Brad与Stacey经营；品鉴可在户外平台看谷地与Girraween方向景色。同址另有住宿。",
+        "tags": [
+          "品鉴室",
+          "本园",
+          "住宿",
+          "家庭经营"
+        ],
+        "terroir": {
+          "summary": "Sancerre Estate本园六品种：Alvarinho、Gros Manseng、Semillon、Sauvignon Blanc，以及路对面Shiraz、Merlot。",
+          "subRegion": "花岗岩带（Granite Belt）·巴兰丁（Ballandean）",
+          "grapes": [
+            "Alvarinho",
+            "Gros Manseng",
+            "Semillon",
+            "Sauvignon Blanc",
+            "Shiraz",
+            "Merlot"
+          ]
+        },
+        "story": {
+          "summary": "因法国产区名Sancerre不可作酒标，改用View Wine；酒款全部本园。",
+          "timeline": [
+            {
+              "year": "2010s–2020s",
+              "title": "本园与酒标",
+              "desc": "在巴兰丁Sancerre Estate种藤并推出View Wine。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入一般可品；大团与长周末建议预约。电话0428 777 166（+61 428 777 166）或0416 208 165（+61 416 208 165）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "主人主持品鉴；另有Grape to Glass等体验，档期以当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "同址Sancerre Estate有住宿；住客可另约本园酒品鉴。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "住宿",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "60 Zambelli Road, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0428 777 166（+61 428 777 166）；0416 208 165（+61 416 208 165）；邮箱：drink@viewwine.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周六约11:00–16:00；周日约10:00–14:00；冬季可能加开周三周四（官网表述不一，以当日公示或致电为准）（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "威士忌谷",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Whiskey Gully Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Severnlea",
+      "postcode": "4380",
+      "info": {
+        "name": "威士忌谷（Whiskey Gully Wines）",
+        "desc": "Whiskey Gully Wines在塞文利（Severnlea）Turner Road，可看塞文河谷（Severn River Valley）。品鉴多在老宅廊或室内；John Arlidge主持。",
+        "tags": [
+          "品鉴室",
+          "家庭经营",
+          "本园"
+        ],
+        "terroir": {
+          "summary": "约2.5公顷本园；品种含Shiraz、Cabernet Sauvignon、Chardonnay、Colombard、Malbec、Black Muscat。酿造常由Rod MacPherson合同完成。",
+          "subRegion": "花岗岩带（Granite Belt）·塞文利（Severnlea）",
+          "grapes": [
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Chardonnay",
+            "Colombard",
+            "Malbec",
+            "Black Muscat"
+          ]
+        },
+        "story": {
+          "summary": "John与Denice Arlidge自1997年种藤；酒标名常带议会/政治玩笑。",
+          "timeline": [
+            {
+              "year": "1997",
+              "title": "种藤",
+              "desc": "首批Shiraz、Cabernet Sauvignon、Chardonnay定植。"
+            },
+            {
+              "year": "1999–2012",
+              "title": "扩种",
+              "desc": "增加Colombard、Malbec与Black Muscat等。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入可品；团体建议先联系。电话0406 870 453（+61 406 870 453）或07 4683 5100（+61 7 4683 5100）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "多在廊或室内引导品鉴；酒款含Colombard与红混酿等。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "25 Turner Road, Severnlea QLD 4380"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0406 870 453（+61 406 870 453）；07 4683 5100（+61 7 4683 5100）；邮箱：john@whiskeygullywines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周二约10:00–16:00/17:00（来源钟点略有出入）；周三、周四休；可致电确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "文森特",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Dear Vincent Wines",
+      "region": "昆士兰州·花岗岩带（Granite Belt）",
+      "town": "Ballandean",
+      "postcode": "4382",
+      "info": {
+        "name": "文森特（Dear Vincent Wines）",
+        "desc": "Dear Vincent Wines在巴兰丁（Ballandean）St Judes Lane的St Judes Vineyard本园。Adam Penberthy家庭经营；品鉴室常有驻场餐车。",
+        "tags": [
+          "品鉴室",
+          "家庭经营",
+          "本园",
+          "餐车"
+        ],
+        "terroir": {
+          "summary": "St Judes本园；酒款含Pinot Gris、Shiraz Viognier、Viognier、Field Blend Pet Nat等，偏轻干预。园内有较老的Shiraz株。",
+          "subRegion": "花岗岩带（Granite Belt）·巴兰丁（Ballandean）",
+          "grapes": [
+            "Pinot Gris",
+            "Shiraz",
+            "Viognier",
+            "Nebbiolo",
+            "Chardonnay"
+          ]
+        },
+        "story": {
+          "summary": "2021年购园后修复老藤；家庭生活与品鉴接待同址。",
+          "timeline": [
+            {
+              "year": "2021",
+              "title": "购园",
+              "desc": "Adam家庭购入St Judes Vineyard并开始修复与出酒。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "8人以下一般无需预约；8人及以上须约。电话0422 057 333（+61 422 057 333）。非开放日可另约，或到巴兰丁酒吧打听Adam是否在。"
+          },
+          {
+            "label": "品鉴",
+            "text": "开放时段11:00–16:00；亦有皮卡尾箱日落品鉴等定制体验，须另订。"
+          },
+          {
+            "label": "用餐",
+            "text": "驻场餐车约每季度轮换；当前以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "64 St Judes Lane, Ballandean QLD 4382"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0422 057 333（+61 422 057 333）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "旺季（约4–8月冬季）每日11:00–16:00；其余月份周五至周日11:00–16:00；亦可预约；公共假日可能调整（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "铁皮树脊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ironbark Ridge Vineyard",
+      "region": "昆士兰州·伊普斯威奇周边（Ipswich）",
+      "town": "Purga",
+      "postcode": "4306",
+      "info": {
+        "name": "铁皮树脊（Ironbark Ridge Vineyard）",
+        "desc": "Ironbark Ridge Vineyard在珀加（Purga）Middle Road，伊普斯威奇（Ipswich）西南约40分钟车程可到布里斯班（Brisbane）。品鉴室设在约1900年代初矿工小屋改建的历史建筑内，周边有山景。",
+        "tags": [
+          "品鉴室",
+          "家庭经营",
+          "历史建筑",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "珀加本园约2.5公顷，品种较多；酒款含红、白与加强酒。合同酿造。",
+          "subRegion": "伊普斯威奇周边（Ipswich）·珀加（Purga）",
+          "grapes": [
+            "Shiraz",
+            "Chardonnay",
+            "Verdelho",
+            "Dolcetto",
+            "Grenache",
+            "Nebbiolo",
+            "Marsanne",
+            "Roussanne",
+            "Viognier"
+          ],
+          "style": "区域多品种；含红、白与加强酒。"
+        },
+        "story": {
+          "summary": "1984年前后建园；以历史矿工小屋作品鉴室，接待个人与团体。联系人Barry Hoffensetz。",
+          "timeline": [
+            {
+              "year": "1984",
+              "title": "建园",
+              "desc": "在珀加种植多品种葡萄园并开设品鉴接待。"
+            },
+            {
+              "year": "1900s（建筑）",
+              "title": "矿工小屋",
+              "desc": "品鉴室使用约20世纪初矿工小屋改建空间。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入可品；团体、午餐与私人活动建议预约。官网本轮不可达，出发前请致电确认当日是否开放。"
+          },
+          {
+            "label": "品鉴",
+            "text": "历史品鉴室提供本园酒款试饮与零售；可配咖啡、蛋糕与橄榄拼盘。"
+          },
+          {
+            "label": "用餐",
+            "text": "有简餐/午餐选项，预订为宜。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售",
+          "简餐",
+          "团体接待"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "478 Middle Road, Purga QLD 4306"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 5464 6787（+61 7 5464 6787）；邮箱：ironbarkridge@bigpond.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周日及公共假日约10:00–17:00；周一休息。官网本轮不可读，钟点据旅游站与酒志核对，可致电确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "香农谷",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Shannonvale Tropical Fruit Winery",
+      "region": "昆士兰州·热带北昆（Tropical North Queensland）",
+      "town": "Mossman",
+      "postcode": "4873",
+      "info": {
+        "name": "香农谷（Shannonvale Tropical Fruit Winery）",
+        "desc": "Shannonvale Tropical Fruit Winery在莫斯曼（Mossman）Shannonvale Road，丹特里（Daintree）一侧。本园有机热带水果酿造果酒，品鉴室设于雨林与Jade Vine之下。",
+        "tags": [
+          "品鉴室",
+          "果酒",
+          "家庭经营",
+          "有机"
+        ],
+        "terroir": {
+          "summary": "莫斯曼本园热带水果；干型果酒，常见姜（Ginger）、嘉宝果（Jaboticaba）等单果酒款。酿酒师Trudy Woodall。",
+          "subRegion": "热带北昆（Tropical North Queensland）·莫斯曼（Mossman）",
+          "grapes": [
+            "Ginger",
+            "Jaboticaba"
+          ],
+          "climate": "热带北昆湿季/干季分明；本园有机种植。",
+          "style": "单果热带果酒；干型为主，可配餐或单独饮用。"
+        },
+        "story": {
+          "summary": "Woodall家庭经营；Trudy酿酒，Tony与其子Laza参与。以本园热带水果而非葡萄为主。",
+          "timeline": [
+            {
+              "year": "家庭经营期",
+              "title": "热带果酒",
+              "desc": "在莫斯曼以本园有机水果酿造并开设品鉴接待。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "旅游站写可走入；旺季与Port on a Plate等行程建议先联系。官网本轮托管暂不可用，出发前请致电或发邮件确认。"
+          },
+          {
+            "label": "品鉴",
+            "text": "本园热带果酒试饮与零售；可网购全年配送。"
+          },
+          {
+            "label": "季节",
+            "text": "钟点分季：约6月1日至1月26日每日开放；约1月27日至5月31日每周约六天（周三休息）。以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售",
+          "网购"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "417 Shannonvale Road, Mossman QLD 4873"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：07 4098 4000（+61 7 4098 4000）；邮箱：orders@shannonvalewine.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "约6月1日–1月26日：每日10:00–16:30；约1月27日–5月31日：每周约六天10:00–16:30（周三休息）。官网本轮托管暂不可用，据丹特里美食径核对，可致电确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    }
+  ]
+}

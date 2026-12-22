@@ -1,0 +1,25 @@
+{
+  "id": 4,
+  "navName": "西澳大利亚州",
+  "capital": "珀斯",
+  "available": true,
+  "path": "western-australia",
+  "sharded": true,
+  "subNavList": [
+    {
+      "subNavName": "葡萄酒酒庄",
+      "subNavPath": "wineries",
+      "isShow": true
+    },
+    {
+      "subNavName": "洋酒酒庄",
+      "subNavPath": "spirits",
+      "isShow": true
+    },
+    {
+      "subNavName": "其它酒类酒庄",
+      "subNavPath": "other-spirits",
+      "isShow": true
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "subNavPath": "other-spirits",
+  "subNavName": "其它酒类酒庄",
+  "isShow": true,
+  "itemData": [
+    {
+      "title": "荒地",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Badlands Brewery",
+      "region": "新南威尔士州·奥兰治（Orange）",
+      "town": "Orange",
+      "postcode": "2800",
+      "info": {
+        "name": "荒地（Badlands Brewery）",
+        "desc": "Badlands Brewery吧台在奥兰治（Orange）Summer Street，酿造在同址。可按杯或桨品，可外带。有热食、现场音乐、飞镖与桌游。儿童可进。可订酿造参观。",
+        "tags": [
+          "酒吧",
+          "简餐",
+          "酿造"
+        ],
+        "terroir": {
+          "summary": "门店在Summer Street。现场约15款啤酒，另有约12款本地葡萄酒。完整酒单以当日酒板为准。",
+          "style": "精酿啤酒、本地葡萄酒"
+        },
+        "story": {
+          "summary": "酿造与吧台同址。可包场。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入。酿造参观须先订。周日、周一、周二晚可包场，最低消费以当日回复为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可按杯或桨。外带钟点与吧台不同，以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "有热食。以当日菜单为准。"
+          },
+          {
+            "label": "团体",
+            "text": "可办活动。询吧台。"
+          }
+        ],
+        "services": [
+          "酒吧",
+          "简餐",
+          "酿造"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "153 Summer St, Orange NSW 2800"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0421 455 325 / 0411 025 437；邮箱：taproom@badlandsbrewery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "吧台周三、周四16:00–22:00；周五、周六12:00至打烊；周日14:00–20:00；周一、周二关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "疯帽匠",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Mad Hatter Bev Co",
+      "region": "新南威尔士州·奥兰治（Orange）",
+      "town": "Orange",
+      "postcode": "2800",
+      "info": {
+        "name": "疯帽匠（Mad Hatter Bev Co）",
+        "desc": "Mad Hatter Drink Lab在奥兰治（Orange）Lords Place城区。2016年底开始做日常餐酒，现为咖啡、酒吧与小批量酒饮工坊，不是园中门店。",
+        "tags": [
+          "城市门店",
+          "咖啡",
+          "酒吧"
+        ],
+        "terroir": {
+          "summary": "网店有Chardonnay、Cabernet Sauvignon、Rosé、Pinot Gris、Shiraz、Prosecco及苹果酒、拉格等。",
+          "subRegion": "奥兰治（Orange）",
+          "grapes": [
+            "Chardonnay",
+            "Cabernet Sauvignon",
+            "Pinot Gris",
+            "Shiraz"
+          ]
+        },
+        "story": {
+          "summary": "2016年末开标。Drink Lab在旧电器仓库。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "147 Lords Place, Orange NSW 2800。可带狗。儿童须看管，不在巷内玩耍。"
+          },
+          {
+            "label": "预约",
+            "text": "日常可走入。活动邮箱book@mad-hatter.com.au。电话0494 186 939，邮箱hello@mad-hatter.com.au。"
+          },
+          {
+            "label": "怎么坐",
+            "text": "室内外庭院。功能场另询。"
+          }
+        ],
+        "services": [
+          "城市门店",
+          "咖啡",
+          "酒吧"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "147 Lords Place, Orange NSW 2800"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0494 186 939（+61 494 186 939）；邮箱：hello@mad-hatter.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "咖啡：周一至周三6:00–11:30，周四周五6:00–14:00，周六7:00–12:00，周日8:00–12:00。酒：周四周五12:00–14:00，周四至周六16:00至较晚，周日12:00–18:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "小亩",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Small Acres Cyder",
+      "region": "新南威尔士州·奥兰治（Orange）",
+      "town": "Borenore",
+      "postcode": "2800",
+      "info": {
+        "name": "小亩（Small Acres Cyder）",
+        "desc": "Small Acres Cyder在博雷诺尔（Borenore）Akhurst Road，奥兰治（Orange）以西约10公里。家族苹果酒门店。可品苹果酒与无酒精款。有轻食。多数公休日开。亦可约私人场。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园在博雷诺尔。可品经典组、小批量年份组，以及奶酪配酒。儿童可走无酒精组。",
+          "style": "苹果酒、梨酒、无酒精苹果酒"
+        },
+        "story": {
+          "summary": "土地承认Wiradjuri Country。未写开办年。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "建议先订。亦可走入买瓶。6人及以上可订团体场。多数公休日开。私人场另约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有经典组、年份组与奶酪配酒。买酒可抵部分品鉴费，以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "有馅饼、菠菜卷与奶酪盘。周日偶有餐车。以当日菜单为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "12 Akhurst Rd, Borenore NSW 2800"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：02 6365 2286；邮箱：info@smallacrescyder.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五14:00–17:00；周六、周日11:00–16:00；多数公休日开（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "莽酿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Reckless Brewing Co.",
+      "region": "新南威尔士州·巴瑟斯特（Bathurst）",
+      "town": "Bathurst",
+      "info": {
+        "name": "莽酿（Reckless Brewing Co.）",
+        "desc": "Reckless Brewing Co.在巴瑟斯特（Bathurst）Piper Street。酿造、吧台与Roadhouse餐厅同址。儿童可进。24人及以上订桌须先电话。",
+        "tags": [
+          "酒吧",
+          "午餐",
+          "酿造"
+        ],
+        "terroir": {
+          "summary": "门店在Piper Street。现点名Hazy Pale、Bathurst Bullet、BX Lime、BX Lager、XPA、Red IPA与Stout。亦可点葡萄酒与烈酒。",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "友人合开。写全天然、不巴氏杀菌、不加防腐剂。批发另线0402 240 315。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入。24人及以上订桌须先电话。"
+          },
+          {
+            "label": "用餐",
+            "text": "Roadhouse有热食。厨房每日15:00–17:00休息。以当日菜单为准。"
+          }
+        ],
+        "services": [
+          "酒吧",
+          "午餐",
+          "酿造"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2a Piper Street, Bathurst NSW"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0497 913 635；吧台：venue@recklessbrewingco.com.au；总询：gday@recklessbrewingco.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三、周四12:00–21:00；周五、周六12:00–22:00；周日12:00–21:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "两半",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "2 Halfs Brewing & Distilling",
+      "region": "新南威尔士州·亚历山德里亚（Alexandria）",
+      "town": "Alexandria",
+      "postcode": "2015",
+      "info": {
+        "name": "两半（2 Halfs Brewing & Distilling）",
+        "desc": "2 Halfs Brewing & Distilling在亚历山德里亚（Alexandria）Stokes Avenue。家族经营，酿造与蒸馏同址。可喝现场啤酒、自蒸烈酒，厨房有披萨。可携犬。出发前核时。",
+        "tags": [
+          "酒吧",
+          "酿造",
+          "蒸馏",
+          "简餐",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "门店在Stokes Avenue。现有ALEX Pale Ale、Hazy Boi、Galaxy、First Off、Keller Helles、D'Blonde。另有自蒸烈酒。完整酒板以当日为准。",
+          "style": "中欧风格艾尔与拉格、新世界啤酒、金酒等烈酒"
+        },
+        "story": {
+          "summary": "Kirk与Dragana经营。Kirk家酿三十余年。店名故意拼作Halfs，指啤酒与蒸馏各一半。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入。周一到周三关闭。出发前核时。"
+          },
+          {
+            "label": "品鉴",
+            "text": "吧台现场打酒。外带钟点与吧台不同，以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "厨房有披萨。周四17:00–21:00；周五、周六13:00–21:00；周日12:00–17:00。以当日菜单为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "可携犬。"
+          }
+        ],
+        "services": [
+          "酒吧",
+          "酿造",
+          "蒸馏",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2 Stokes Avenue, Alexandria NSW 2015"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 2 8068 0915；邮箱：info@2halfs.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "吧台周四13:00–21:00；周五、周六13:00–22:00；周日12:00–18:00；周一到周三关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    }
+  ]
+}

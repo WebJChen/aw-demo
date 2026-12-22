@@ -753,7 +753,8 @@ const syncRegionData = async () => {
         await syncApiWineryCatalog()
         return
       }
-      const loaded = await loadItemRegion(path)
+      // JSON 模式下大州数据是分片的（sharded），列表页需要加载全部子导航分片
+      const loaded = await loadItemRegion(path, { hydrateAll: true })
       if (path !== regionPath.value) return
       currentRegionData.value = loaded || findRegionByPath(path) || null
     } catch (error) {

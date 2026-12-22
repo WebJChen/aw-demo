@@ -1,54 +1,144 @@
 {
   "version": 2,
-  "totalRows": 1839,
+  "totalRows": 2832,
   "shards": [
     {
       "regionPath": "canberra",
       "sourceType": "item",
       "file": "search/canberra-item.json",
-      "count": 10
+      "count": 16
     },
     {
       "regionPath": "new-south-wales",
+      "subNavPath": "wineries",
       "sourceType": "item",
-      "file": "search/new-south-wales-item.json",
-      "count": 47
+      "file": "search/new-south-wales/wineries-item.json",
+      "count": 156
+    },
+    {
+      "regionPath": "new-south-wales",
+      "subNavPath": "Spirits",
+      "sourceType": "item",
+      "file": "search/new-south-wales/Spirits-item.json",
+      "count": 11
+    },
+    {
+      "regionPath": "new-south-wales",
+      "subNavPath": "other-spirits",
+      "sourceType": "item",
+      "file": "search/new-south-wales/other-spirits-item.json",
+      "count": 5
     },
     {
       "regionPath": "northern-territory",
       "sourceType": "item",
       "file": "search/northern-territory-item.json",
-      "count": 7
+      "count": 6
     },
     {
       "regionPath": "queensland",
+      "subNavPath": "wineries",
       "sourceType": "item",
-      "file": "search/queensland-item.json",
-      "count": 66
+      "file": "search/queensland/wineries-item.json",
+      "count": 48
     },
     {
-      "regionPath": "south-australia",
+      "regionPath": "queensland",
+      "subNavPath": "spirit",
       "sourceType": "item",
-      "file": "search/south-australia-item.json",
-      "count": 38
+      "file": "search/queensland/spirit-item.json",
+      "count": 44
     },
     {
-      "regionPath": "tasmania",
+      "regionPath": "queensland",
+      "subNavPath": "other-spirits",
       "sourceType": "item",
-      "file": "search/tasmania-item.json",
-      "count": 149
-    },
-    {
-      "regionPath": "victoria",
-      "sourceType": "item",
-      "file": "search/victoria-item.json",
+      "file": "search/queensland/other-spirits-item.json",
       "count": 97
     },
     {
-      "regionPath": "western-australia",
+      "regionPath": "south-australia",
+      "subNavPath": "wineries",
       "sourceType": "item",
-      "file": "search/western-australia-item.json",
-      "count": 25
+      "file": "search/south-australia/wineries-item.json",
+      "count": 204
+    },
+    {
+      "regionPath": "south-australia",
+      "subNavPath": "spirits",
+      "sourceType": "item",
+      "file": "search/south-australia/spirits-item.json",
+      "count": 50
+    },
+    {
+      "regionPath": "south-australia",
+      "subNavPath": "other-spirits",
+      "sourceType": "item",
+      "file": "search/south-australia/other-spirits-item.json",
+      "count": 51
+    },
+    {
+      "regionPath": "tasmania",
+      "subNavPath": "wineries",
+      "sourceType": "item",
+      "file": "search/tasmania/wineries-item.json",
+      "count": 123
+    },
+    {
+      "regionPath": "tasmania",
+      "subNavPath": "Spirits",
+      "sourceType": "item",
+      "file": "search/tasmania/Spirits-item.json",
+      "count": 53
+    },
+    {
+      "regionPath": "tasmania",
+      "subNavPath": "other-spirits",
+      "sourceType": "item",
+      "file": "search/tasmania/other-spirits-item.json",
+      "count": 48
+    },
+    {
+      "regionPath": "victoria",
+      "subNavPath": "wineries",
+      "sourceType": "item",
+      "file": "search/victoria/wineries-item.json",
+      "count": 182
+    },
+    {
+      "regionPath": "victoria",
+      "subNavPath": "spirit",
+      "sourceType": "item",
+      "file": "search/victoria/spirit-item.json",
+      "count": 60
+    },
+    {
+      "regionPath": "victoria",
+      "subNavPath": "other-spirits",
+      "sourceType": "item",
+      "file": "search/victoria/other-spirits-item.json",
+      "count": 115
+    },
+    {
+      "regionPath": "western-australia",
+      "subNavPath": "wineries",
+      "sourceType": "item",
+      "file": "search/western-australia/wineries-item.json",
+      "count": 73
+    },
+    {
+      "regionPath": "western-australia",
+      "subNavPath": "spirits",
+      "sourceType": "item",
+      "file": "search/western-australia/spirits-item.json",
+      "count": 31
+    },
+    {
+      "regionPath": "western-australia",
+      "subNavPath": "other-spirits",
+      "sourceType": "item",
+      "file": "search/western-australia/other-spirits-item.json",
+      "count": 59
     },
     {
       "regionPath": "canberra",

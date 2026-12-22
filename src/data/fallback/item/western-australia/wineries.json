@@ -1,0 +1,5496 @@
+{
+  "subNavPath": "wineries",
+  "subNavName": "葡萄酒酒庄",
+  "isShow": true,
+  "itemData": [
+    {
+      "title": "航行者",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Voyager Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Margaret River",
+      "postcode": "6285",
+      "info": {
+        "name": "航行者（Voyager Estate）",
+        "desc": "Voyager Estate品酒室Wine Room在玛格丽特河（Margaret River）Stevens Road。可坐着品酒、点奶酪拼盘。餐厅周三到周日开午餐，须订位。导盲犬可进，订时须说明。",
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "有机"
+        ],
+        "terroir": {
+          "summary": "园在玛格丽特河。2023年起全园澳大利亚有机认证（ACO）。白葡萄有Chardonnay、Semillon、Sauvignon Blanc、Chenin Blanc、Sauvignon Gris、Viognier；红葡萄有Cabernet Sauvignon、Merlot、Petit Verdot、Shiraz、Tempranillo、Cabernet Franc、Malbec、Grenache。",
+          "subRegion": "玛格丽特河（Margaret River）",
+          "grapes": [
+            "Chardonnay",
+            "Semillon",
+            "Sauvignon Blanc",
+            "Chenin Blanc",
+            "Cabernet Sauvignon",
+            "Shiraz",
+            "Merlot"
+          ]
+        },
+        "story": {
+          "summary": "业主Alexandra Burt。有机转换2017年启动，2020年部分园与酒厂获证，2023年全园获证。公司注册地址另写Lot 1 Gnarawary Rd，对外接待在Stevens Road。",
+          "timeline": [
+            {
+              "year": "2017",
+              "title": "有机转换",
+              "desc": "开始三年有机认证。"
+            },
+            {
+              "year": "2023",
+              "title": "全园有机",
+              "desc": "全园获澳大利亚有机认证。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "Wine Room建议先订。餐厅必须订位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "Wine Room可坐着品，亦可在门廊或园里喝。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅午餐周三到周日12:00–17:00。Wine Room可点奶酪拼盘。以当日菜单为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "41 Stevens Rd, Margaret River WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9757 6354（+61 8 9757 6354）；Wine Room：wineroom@voyagerestate.com.au；餐厅：restaurant@voyagerestate.com.au；总询：concierge@voyagerestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "Wine Room每日10:00–17:00；餐厅周三到周日12:00–17:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "星贝拉",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Stella Bella Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）南部",
+      "town": "Margaret River",
+      "postcode": "6285",
+      "info": {
+        "name": "星贝拉（Stella Bella Wines）",
+        "desc": "Stella Bella Wines品鉴室在玛格丽特河（Margaret River）Rosa Brook Road。酿造在卡里达勒（Karridale），须预约。系列有Stella Bella、Luminosa、Suckfizzle、Skuttlebutt、Otro Vino。可带野餐、按杯喝酒。可携犬，须牵绳、不进园。",
+        "tags": [
+          "品鉴室",
+          "可携犬",
+          "小批酿造"
+        ],
+        "terroir": {
+          "summary": "园在玛格丽特河南部。Suckfizzle在产区最南。Rosa Brook Road园有1970年代Cabernet Sauvignon。Luminosa园1997年种。现点名Chardonnay、Cabernet Sauvignon、Semillon、Sauvignon Blanc、Sangiovese、Shiraz、Tempranillo、Merlot、Muscat Rose à Petits Grains。",
+          "subRegion": "玛格丽特河（Margaret River）南部",
+          "grapes": [
+            "Chardonnay",
+            "Cabernet Sauvignon",
+            "Semillon",
+            "Sauvignon Blanc",
+            "Sangiovese",
+            "Shiraz",
+            "Tempranillo",
+            "Merlot",
+            "Muscat Rose à Petits Grains"
+          ]
+        },
+        "story": {
+          "summary": "1996年Stuart Pym与Janice McDonald接手Suckfizzle园。1999年立Stella Bella牌。2009年Rosa Brook Road品鉴室开门。现首席酿酒师Jarrad Olsen、葡萄种植师James Hayward。",
+          "timeline": [
+            {
+              "year": "1996",
+              "title": "接手Suckfizzle",
+              "desc": "Stuart与Janice接手玛格丽特河最南的Suckfizzle园。"
+            },
+            {
+              "year": "1999",
+              "title": "Stella Bella立牌",
+              "desc": "店名意大利文意为美丽的星。"
+            },
+            {
+              "year": "2009",
+              "title": "品鉴室开门",
+              "desc": "搬入Rosa Brook Road。"
+            },
+            {
+              "year": "2025",
+              "title": "首席酿酒师交接",
+              "desc": "Jarrad Olsen任首席酿酒师。"
+            }
+          ]
+        },
+        "awards": [
+          {
+            "name": "2018 Luminosa Cabernet Sauvignon获Wine of the Year",
+            "issuer": "WA Good Food Guide Awards",
+            "year": "2021"
+          }
+        ],
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "散客可直接上门。团体须预约。空间有限，只接小团。可致电(08) 9757 6377或发邮件cellardoor@stellabella.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "现价：Core与Limited Series每人A$10；Icon与Museum Series每人A$20。酒类会员当场免品鉴费。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "可自带野餐，天气允许时在园边草地。桌位有限。可按杯点酒。"
+          },
+          {
+            "label": "携犬",
+            "text": "可进品鉴室。须牵绳，不进园、不在场地乱跑。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "可携犬"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "205 Rosa Brook Road, Margaret River WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9757 6377（+61 8 9757 6377）；邮箱：cellardoor@stellabella.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00；耶稣受难日、圣诞节、节礼日休息"
+          }
+        ]
+      }
+    },
+    {
+      "title": "怀斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Wise Wine",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）北端",
+      "town": "Naturaliste",
+      "postcode": "6281",
+      "info": {
+        "name": "怀斯（Wise Wine）",
+        "desc": "Wise Wine在纳丘勒利斯特（Naturaliste）Eagle Bay Road，邓斯伯勒（Dunsborough）北侧，玛格丽特河产区北端。同址有餐厅与蒸馏。朝吉奥格拉夫湾（Geographe Bay）。果来自玛格丽特河与大南部（Great Southern）等西澳产区。",
+        "tags": [
+          "品鉴室",
+          "早餐",
+          "午餐",
+          "蒸馏"
+        ],
+        "terroir": {
+          "summary": "门店在鹰湾（Eagle Bay）。现点名Chardonnay。另有替代品种。蒸馏做金酒、皮斯科、白兰地。完整酒单待网店再核。",
+          "subRegion": "玛格丽特河（Margaret River）北端",
+          "grapes": [
+            "Chardonnay"
+          ]
+        },
+        "story": {
+          "summary": "1992年Ron Wise与Sandra买下原Geographe Bay Estate（1983年开办）并与自家Eagle Bay Estate合并。2000年起Bruce Dukes与Amanda Kramer酿酒。",
+          "timeline": [
+            {
+              "year": "1983",
+              "title": "Geographe Bay Estate开办",
+              "desc": "后并入现址。"
+            },
+            {
+              "year": "1992",
+              "title": "Wise接手",
+              "desc": "Ron与Sandra合并两处产业。"
+            },
+            {
+              "year": "2000",
+              "title": "酿酒交接",
+              "desc": "Bruce Dukes与Amanda Kramer接手酿造。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "餐厅餐市须订位。品鉴室可直接上门；高峰时段电话可能难打通。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品酒，亦可品蒸馏。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅做早餐与午餐。官网页脚写午餐11:00–17:00，联络页另写正餐11:30–15:00、之后减菜单至16:00、夏季各加一小时。可致电确认当日餐市。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "早餐",
+          "午餐",
+          "蒸馏"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "237 Eagle Bay Road, Naturaliste WA 6281"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9755 3331（+61 8 9755 3331）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:00–17:00。餐厅早餐9:00–10:30（最晚订位10:00）。午餐时段以当日公示为准，可致电确认"
+          }
+        ]
+      }
+    },
+    {
+      "title": "棕丘",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Brown Hill Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Rosa Brook",
+      "postcode": "6285",
+      "info": {
+        "name": "棕丘（Brown Hill Estate）",
+        "desc": "Brown Hill Estate在罗萨布鲁克（Rosa Brook）Rosa Brook Road，玛格丽特河（Margaret River）镇东南。家族经营。品鉴室在酒厂内，可看酿造。果一手摘一手选。6人及以下不必预约。",
+        "tags": [
+          "品鉴室",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "单一园在罗萨布鲁克。品鉴走三个系列。现点名Cabernet Sauvignon与Chardonnay。完整酒单待网店再核。",
+          "subRegion": "玛格丽特河（Margaret River）",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Chardonnay"
+          ]
+        },
+        "story": {
+          "summary": "小型家族园。品鉴室由家人值班。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "6人及以下不必预约。6人及以上先电话。"
+          },
+          {
+            "label": "品鉴",
+            "text": "坐品约30分钟，现价A$30/人，含一瓶可带走。另有霞多丽与赤霞珠专场。价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "925 Rosa Brook Road, Margaret River WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9757 4003；邮箱：cellardoor@brownhillestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "红门",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Redgate Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Margaret River",
+      "postcode": "6285",
+      "info": {
+        "name": "红门（Redgate Wines）",
+        "desc": "Redgate Wines在玛格丽特河（Margaret River）Boodjidup Road。家族经营，自有酒厂与品鉴室。可自带野餐。现点名Chenin Blanc、Chardonnay、Cabernet Sauvignon、Shiraz、Sauvignon Blanc。",
+        "tags": [
+          "品鉴室",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "园由20英亩扩至55英亩，自有酒厂。现点名Chenin Blanc、Chardonnay、Cabernet Sauvignon、Shiraz、Sauvignon Blanc。完整酒单待网店再核。",
+          "subRegion": "玛格丽特河（Margaret River）",
+          "grapes": [
+            "Chenin Blanc",
+            "Chardonnay",
+            "Cabernet Sauvignon",
+            "Shiraz",
+            "Sauvignon Blanc"
+          ]
+        },
+        "story": {
+          "summary": "1977年Bill Ullinger开园，种20英亩。现仍家族经营。",
+          "timeline": [
+            {
+              "year": "1977",
+              "title": "开园",
+              "desc": "Bill Ullinger种下20英亩。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "品鉴",
+            "text": "可在品鉴室喝酒。可自带野餐。价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "659 Boodjidup Road, Margaret River WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9757 6488；邮箱：info@redgatewines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:30；圣诞节、节礼日、元旦、耶稣受难日休息；12月24日开至14:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "丑小鸭葡萄酒",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ugly Duckling Wines",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "West Swan",
+      "postcode": "6055",
+      "info": {
+        "name": "丑小鸭葡萄酒（Ugly Duckling Wines）",
+        "desc": "Ugly Duckling Wines在西斯旺（West Swan）7790 West Swan Road，天鹅谷。品鉴室在俯视藤田的乡间小屋。酒为本地种植酿造。户外用餐区可带犬。可点拼盘与馅饼。周六、周日下午有现场音乐。周末11:30–13:30常有大团，想安静可错开此时段。",
+        "tags": [
+          "品鉴室",
+          "轻食",
+          "可带犬",
+          "活动场地"
+        ],
+        "terroir": {
+          "summary": "望天鹅谷至珀斯丘陵。网店现有无木与橡木Chardonnay、Reserve Verdelho、Chenin Blanc、Shiraz与Reserve Shiraz、Rosé、起泡Chardonnay与起泡Shiraz、Liqueur Shiraz，以及Gold Duck、Red Duck、Sweet Duck、Summer Duck、Fizzy Duck、Bubbly Duck等。",
+          "subRegion": "天鹅谷（Swan Valley）",
+          "grapes": [
+            "Chardonnay",
+            "Verdelho",
+            "Chenin Blanc",
+            "Shiraz"
+          ],
+          "style": "本地种植酿造；静酒、起泡与加强酒"
+        },
+        "story": {
+          "summary": "全家1996年迁入天鹅谷，先把果卖给当地酒庄，2007年自酿自标。2010年拆除小屋后部，2011年初开品鉴室。首年约3500瓶Shiraz、4000瓶Chardonnay。2013年Andrew做了约20人长桌供团队午餐。2014–2015年起周六、周日下午现场音乐，并成为可带犬场所。2020年扩许可区域，购餐可点啤酒，周末有Frosé。2025年起提供工作日追思与守灵。",
+          "timeline": [
+            {
+              "year": "1996",
+              "title": "迁入天鹅谷",
+              "desc": "全家在此过乡村生活。"
+            },
+            {
+              "year": "2007",
+              "title": "自酿",
+              "desc": "开办 Ugly Duckling Wines。"
+            },
+            {
+              "year": "2011",
+              "title": "品鉴室",
+              "desc": "乡间小屋改成品鉴室并开放。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "7790 West Swan Road, West Swan WA 6055。"
+          },
+          {
+            "label": "预约",
+            "text": "6人及以上周末须预订，发info@uglyducklingwines.com或走联系表。6人以下免费品鉴。电话0428 349 855。"
+          },
+          {
+            "label": "品鉴",
+            "text": "最多15人：6款（白、红、干、甜）9澳元/人；同款加奶酪、土耳其面包与饼干14澳元/人。15人以上为自助品鉴，可另配奶酪5澳元/人。6人及以上午餐须订。价格以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "拼盘与馅饼。购餐可点啤酒。周末有Frosé。"
+          },
+          {
+            "label": "活动",
+            "text": "可办婚礼（场地与酒，花艺餐饮可自选）。工作日可办追思与守灵，可请驻场司仪。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "轻食",
+          "可带犬",
+          "活动场地",
+          "网店"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "7790 West Swan Road, West Swan WA 6055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "0428 349 855（+61 428 349 855）；info@uglyducklingwines.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五11:00–16:00；周六、周日11:00–17:00；公众假日12:00–16:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "干草棚",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hay Shed Hill Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6280",
+      "info": {
+        "name": "干草棚（Hay Shed Hill Wines）",
+        "desc": "Hay Shed Hill Wines在威利亚布鲁普（Wilyabrup）Harmans Mill Road，玛格丽特河（Margaret River）。坐品。6人及以上须预约。可携犬。同址有餐厅Rustico，订位另询。",
+        "tags": [
+          "品鉴室",
+          "午餐",
+          "可携犬"
+        ],
+        "terroir": {
+          "summary": "园在威利亚布鲁普。现点名Chardonnay、Cabernet Sauvignon，另有替代品种。姊妹牌Pitchfork。完整酒单待网店再核。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "grapes": [
+            "Chardonnay",
+            "Cabernet Sauvignon"
+          ]
+        },
+        "story": {
+          "summary": "地原为第一次世界大战归国士兵集团移民牧场，旧称Sussex Vale，先作奶牛场。1970年代初种藤。1980年代末Morrison家族买下并立Hay Shed Hill牌。2006年末现合伙人买回。业主兼酿酒师Michael Kerrigan。",
+          "timeline": [
+            {
+              "year": "1970s",
+              "title": "种藤",
+              "desc": "1970年代初在Sussex Vale种藤。"
+            },
+            {
+              "year": "1980s",
+              "title": "立Hay Shed Hill牌",
+              "desc": "Morrison家族按场上干草棚取名。"
+            },
+            {
+              "year": "2006",
+              "title": "现合伙人买回",
+              "desc": "年底买回园与品牌。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "6人以下坐品不必预约。6人及以上、巴士与团体须预约。可致电+61 8 9755 6046。"
+          },
+          {
+            "label": "品鉴",
+            "text": "坐品约30–45分钟。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "同址餐厅Rustico。餐厅电话+61 8 9755 6455。订位另询。"
+          },
+          {
+            "label": "携犬",
+            "text": "品鉴室可携犬。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐",
+          "可携犬"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "511 Harmans Mill Road, Wilyabrup WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "品鉴室：+61 8 9755 6046，info@hayshedhill.com.au；餐厅：+61 8 9755 6455"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:00–17:00；耶稣受难日、圣诞节、节礼日、元旦休息。2026年澳新军团日12:00–17:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "林地",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Woodlands Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6280",
+      "info": {
+        "name": "林地（Woodlands Wines）",
+        "desc": "Woodlands Wines在威利亚布鲁普（Wilyabrup）Caves Road，玛格丽特河（Margaret River）。家族经营。坐品，建议预约。同址厨房供应面包与拼盘。",
+        "tags": [
+          "品鉴室",
+          "轻食",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "本园在Caves Road，有机认证。另有Puzey Road的Woodlands Brook园。现点名Cabernet Sauvignon、Cabernet Franc、Pinot Noir、Merlot、Malbec、Chardonnay。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Cabernet Franc",
+            "Pinot Noir",
+            "Merlot",
+            "Malbec",
+            "Chardonnay"
+          ]
+        },
+        "story": {
+          "summary": "1973年复活节David与Heather Watson买下Caves Road这处称Woodlands的地。现由Andrew与Stuart Watson主持，David与Heather仍参与。",
+          "timeline": [
+            {
+              "year": "1973",
+              "title": "买地种藤",
+              "desc": "先种1.2公顷Cabernet Sauvignon。酒庄称属玛格丽特河最早五园之一。"
+            },
+            {
+              "year": "1981",
+              "title": "Andrew赤霞珠获奖",
+              "desc": "1981年Andrew Cabernet Sauvignon在珀斯、Mount Barker与全国酒展获最佳红葡萄酒奖。"
+            },
+            {
+              "year": "2007",
+              "title": "购Woodlands Brook",
+              "desc": "在Puzey Road增园。"
+            },
+            {
+              "year": "2020",
+              "title": "厨房进品鉴室",
+              "desc": "设专职厨师，做面包与拼盘。"
+            }
+          ]
+        },
+        "awards": [
+          {
+            "name": "1981 Andrew Cabernet Sauvignon获最佳红葡萄酒",
+            "issuer": "Perth Wine Show、Mt Barker Wine Show、National Wine Show",
+            "year": "1981"
+          },
+          {
+            "name": "Jack Mann Memorial Medal",
+            "issuer": "西澳葡萄酒业",
+            "year": "2016"
+          }
+        ],
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可直接上门，建议先订。网上订位每团最多6人；超过6人须直接联系。可致电+61 8 9755 6226或发邮件cellardoor@woodlandswines.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "坐品约45分钟，由店员带。最后一场16:00开始。带食物的品鉴或点餐最晚16:00。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "厨房每日10:00–16:00，可点面包与拼盘。以当日菜单为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "轻食"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "3948 Caves Road, Wilyabrup Valley WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9755 6226；品鉴室：cellardoor@woodlandswines.com；总询：mail@woodlandswines.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00；最后一场品鉴16:00开始"
+          }
+        ]
+      }
+    },
+    {
+      "title": "加宾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Garbin Estate Wines",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Middle Swan",
+      "info": {
+        "name": "加宾（Garbin Estate Wines）",
+        "desc": "Garbin Estate Wines在中斯旺（Middle Swan）Toodyay Road，天鹅谷（Swan Valley）。家族接待。可品庄园酒，含传统法起泡。除预订奶酪拼盘外无其他餐。",
+        "tags": [
+          "品鉴室",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "门店在Toodyay Road。品鉴由Garbin家人带，酒从葡萄到瓶在庄园。完整酒单待网店再核。",
+          "subRegion": "天鹅谷（Swan Valley）"
+        },
+        "story": {
+          "summary": "1956年开办。现由Peter、Katrina、Joel与Adam接待。",
+          "timeline": [
+            {
+              "year": "1956",
+              "title": "开办",
+              "desc": "庄园开办。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "普通品鉴不必预约。10人及以上须先电话或邮件。奶酪拼盘与酿酒师品鉴须提前至少12小时。"
+          },
+          {
+            "label": "品鉴",
+            "text": "普通品鉴约45分钟，现价A$15/人。酿酒师场另订。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "可预订奶酪拼盘。无其他餐。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "209 Toodyay Road, Middle Swan, Perth, Western Australia"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 0438 977 642；邮箱：joel@garbinestatewines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一到周日开；具体钟点按季变动，可电话或邮件询"
+          }
+        ]
+      }
+    },
+    {
+      "title": "门泰勒",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Cape Mentelle",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Margaret River",
+      "postcode": "6285",
+      "info": {
+        "name": "门泰勒（Cape Mentelle）",
+        "desc": "Cape Mentelle在玛格丽特河（Margaret River）Wallcliffe Road，酒庄称距镇上约4公里、往海滩方向。品鉴室每日开。夯土桶厅有历史照片展。园里有秋千、野餐桌与法式滚球场。属Endeavour Group旗下Paragon Wine Estates。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "本园称Wallcliffe Vineyard，1970年种16公顷。1972年种Zinfandel。现点名Shiraz、Cabernet Sauvignon、Zinfandel、Sauvignon Blanc、Semillon、Chardonnay。1988年增Trinders园23公顷。",
+          "subRegion": "玛格丽特河（Margaret River）",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Shiraz",
+            "Zinfandel",
+            "Sauvignon Blanc",
+            "Semillon",
+            "Chardonnay"
+          ]
+        },
+        "story": {
+          "summary": "1970年David Hohnen与兄弟Mark、Giles开办，属玛格丽特河最早五家之一。店名取自附近海角，1801年Baudin探险队以Mentelle兄弟命名。现属Endeavour Group。",
+          "timeline": [
+            {
+              "year": "1970",
+              "title": "开园",
+              "desc": "Hohnen三兄弟在Wallcliffe种16公顷。"
+            },
+            {
+              "year": "1972",
+              "title": "种Zinfandel",
+              "desc": "酒庄称属西澳较早的商业园之一。"
+            },
+            {
+              "year": "1983",
+              "title": "Jimmy Watson奖",
+              "desc": "Cabernet Sauvignon获Jimmy Watson Memorial Award；1984年再获。"
+            }
+          ]
+        },
+        "awards": [
+          {
+            "name": "Cabernet Sauvignon获Jimmy Watson Memorial Award",
+            "issuer": "Jimmy Watson Memorial Award",
+            "year": "1983"
+          },
+          {
+            "name": "Cabernet Sauvignon获Jimmy Watson Memorial Award",
+            "issuer": "Jimmy Watson Memorial Award",
+            "year": "1984"
+          }
+        ],
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可直接上门，建议先订。8人以上须预约。可致电(08) 9757 0812或发邮件cellardoor@capementelle.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "现有Heritage、Regional等套餐，价以预订页当日为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "331 Wallcliffe Rd, Margaret River WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9757 0812；邮箱：cellardoor@capementelle.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "仙纳都",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Xanadu Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Margaret River",
+      "postcode": "6285",
+      "info": {
+        "name": "仙纳都（Xanadu Wines）",
+        "desc": "Xanadu Wines在玛格丽特河（Margaret River）Boodjidup Road。品鉴室可直接上门，建议预约；8人及以上须预约。餐厅只做午餐，必须订位。有无障碍与婴儿台。访客可用Type 2充电桩。",
+        "tags": [
+          "品鉴室",
+          "午餐"
+        ],
+        "terroir": {
+          "summary": "园在Boodjidup Road。现点名Cabernet Sauvignon。另有门店限定与库藏。完整酒单待网店再核。",
+          "subRegion": "玛格丽特河（Margaret River）",
+          "grapes": [
+            "Cabernet Sauvignon"
+          ]
+        },
+        "story": {
+          "summary": "官网写1977年开办。现有品鉴室与餐厅。",
+          "timeline": [
+            {
+              "year": "1977",
+              "title": "开办",
+              "desc": "官网写Xanadu创立于1977年。"
+            }
+          ]
+        },
+        "awards": [
+          {
+            "name": "2023 Xanadu Cabernet Sauvignon获Champion Wine of Show",
+            "issuer": "National Wine Show of Australia",
+            "year": "2023"
+          },
+          {
+            "name": "2023 Xanadu Cabernet Sauvignon获当届红葡萄酒第一",
+            "issuer": "International Wine & Spirit Competition",
+            "year": "2023"
+          }
+        ],
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴室可直接上门，建议先订。8人及以上须预约，最多20人；超过20人须另询。餐厅必须订位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可从四套固定flight中选，或自选。最后一场16:30。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅周三到周日午餐，11:45起。圣诞节、节礼日休息，其后12月27日至1月3日开。以当日菜单为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "316 Boodjidup Road, Margaret River WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9758 9500；邮箱：info@xanaduwines.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:00–17:00，最后一场16:30；耶稣受难日、圣诞节、节礼日休息。餐厅周三到周日11:45起午餐"
+          }
+        ]
+      }
+    },
+    {
+      "title": "普兰塔",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Plantagenet Wines",
+      "region": "西澳大利亚州·芒特巴克（Mount Barker）",
+      "town": "Mount Barker",
+      "postcode": "6324",
+      "info": {
+        "name": "普兰塔（Plantagenet Wines）",
+        "desc": "Plantagenet Wines在芒特巴克（Mount Barker）Albany Highway。品鉴室可尝庄园经典与Wyjup系列；另有咖啡馆供应区域午餐，户外空间可携犬。",
+        "tags": [
+          "品鉴室",
+          "咖啡馆",
+          "午餐",
+          "携犬",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "大南部（Great Southern）芒特巴克（Mount Barker）庄园果源；公开介绍点名Estate与Wyjup Collection，品种含Shiraz、Cabernet Sauvignon与Riesling。",
+          "subRegion": "芒特巴克（Mount Barker）",
+          "grapes": [
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Riesling"
+          ],
+          "style": "大南部冷凉气候庄园酒"
+        },
+        "story": {
+          "summary": "官网记1968年由Tony Smith建园；现由Wisdom家族经营，品鉴室自1975年起接待访客。",
+          "timeline": [
+            {
+              "year": "1968",
+              "title": "建园",
+              "desc": "Tony Smith在Denbarker一带开始种植。"
+            },
+            {
+              "year": "1975",
+              "title": "品鉴室",
+              "desc": "芒特巴克品鉴室开始接待。"
+            },
+            {
+              "year": "2021",
+              "title": "易主",
+              "desc": "公开报道Wisdom家族接手经营。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规品鉴可走入；官网提供Winemakers Journey、Luxury Wine Flight与坐席品鉴预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴每日10:00–16:00；体验价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "咖啡馆每日11:00–15:00；冬季仅周五至周一，以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "官网写可带狗在户外活动。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "咖啡馆",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "45 Albany Highway, Mount Barker WA 6324"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 6243 3913；邮箱：cellardoor@plantagenetwines.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴每日10:00–16:00；咖啡馆每日11:00–15:00（冬季周五至周一）。圣诞节、节礼日、元旦、澳日、耶稣受难日、复活节星期日关闭"
+          }
+        ]
+      }
+    },
+    {
+      "title": "城堡岩",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Castle Rock Estate",
+      "region": "西澳大利亚州·波龙古卢普（Porongurup）",
+      "town": "Porongurup",
+      "postcode": "6324",
+      "info": {
+        "name": "城堡岩（Castle Rock Estate）",
+        "desc": "Castle Rock Estate在波龙古卢普（Porongurup）Porongurup Road。小型品鉴室可免费尝冷凉气候庄园酒，另有坐席酒款与奶酪拼盘；可俯瞰葡萄园与斯蒂令岭（Stirling Ranges）。",
+        "tags": [
+          "品鉴室",
+          "拼盘",
+          "家族经营",
+          "免费品鉴"
+        ],
+        "terroir": {
+          "summary": "波龙古卢普（Porongurup）花岗岩坡地；公开介绍重点点名Riesling与Pinot Noir，并有Cabernet Sauvignon等。",
+          "subRegion": "波龙古卢普（Porongurup）",
+          "grapes": [
+            "Riesling",
+            "Pinot Noir",
+            "Cabernet Sauvignon"
+          ],
+          "style": "波龙古卢普冷凉气候雷司令与黑皮诺"
+        },
+        "story": {
+          "summary": "Diletti家族于1983年在波龙古卢普东坡建园；酿酒由Rob Diletti负责（酒庄公开介绍）。",
+          "timeline": [
+            {
+              "year": "1983",
+              "title": "建园",
+              "desc": "Angelo与Wendy Diletti开始种植Riesling与Cabernet Sauvignon。"
+            },
+            {
+              "year": "1986",
+              "title": "黑皮诺",
+              "desc": "园内开始种植Pinot Noir。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "站立式介绍品鉴无需预约；6人及以上建议先致电。坐席体验与园游须预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "介绍品鉴免费，可选庄园代表酒或自选4款；价与体验以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "有Dellendale Creamery奶酪拼盘，可堂食或外带，价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "拼盘"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2660 Porongurup Rd, Porongurup WA 6324"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9853 1035；邮箱：diletti@castlerockestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:30；耶稣受难日、圣诞节、节礼日关闭；澳新军团日12:00–16:30"
+          }
+        ]
+      }
+    },
+    {
+      "title": "林丘",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Forest Hill Vineyard",
+      "region": "西澳大利亚州·丹麦（Denmark）",
+      "town": "Denmark",
+      "postcode": "6333",
+      "info": {
+        "name": "林丘（Forest Hill Vineyard）",
+        "desc": "Forest Hill Vineyard品鉴室在丹麦（Denmark）South Coast Highway。可走入参加引导品鉴或杯售；同址另有Pepper & Salt餐厅供应区域午餐。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "午餐",
+          "杯售"
+        ],
+        "terroir": {
+          "summary": "大南部（Great Southern）历史园地；官网称1965年始种，为产区最早商业葡萄园之一，干栽老藤仍在，公开酒款含Riesling、Sauvignon Blanc与Malbec。",
+          "subRegion": "丹麦（Denmark）",
+          "grapes": [
+            "Riesling",
+            "Sauvignon Blanc",
+            "Malbec"
+          ],
+          "style": "大南部冷凉气候干栽庄园酒"
+        },
+        "story": {
+          "summary": "1965年Betty与Tony Pearse会同西澳农业部门建园；现业主家族1996年购入林丘。",
+          "timeline": [
+            {
+              "year": "1965",
+              "title": "建园",
+              "desc": "大南部最早一批商业葡萄园之一开始种植。"
+            },
+            {
+              "year": "1996",
+              "title": "易主",
+              "desc": "现业主家族购入Forest Hill Vineyard。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规品鉴可走入、无需预约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "引导品鉴现价约A$10/人，购酒可抵；以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "Pepper & Salt午餐周四至周日自12:00；周五另有晚餐自18:00；电话08 9848 3053，以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1564 South Coast Highway, Denmark WA 6333"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9848 2399（品鉴室）；邮箱：cellardoor@foresthillwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:30–17:00；耶稣受难日、圣诞节关闭"
+          }
+        ]
+      }
+    },
+    {
+      "title": "单列",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Singlefile Wines",
+      "region": "西澳大利亚州·丹麦（Denmark）",
+      "town": "Denmark",
+      "postcode": "6333",
+      "info": {
+        "name": "单列（Singlefile Wines）",
+        "desc": "Singlefile Wines品鉴室在丹麦（Denmark）Walter Road。提供免费坐席品鉴，展示大南部五个子产区酒款；可自带野餐，狗可拴绳入内。",
+        "tags": [
+          "品鉴室",
+          "免费品鉴",
+          "携犬",
+          "可野餐"
+        ],
+        "terroir": {
+          "summary": "庄园在丹麦（Denmark），果源覆盖大南部（Great Southern）各子产区；公开点名Chardonnay与Pinot Noir，并有Riesling等。",
+          "subRegion": "丹麦（Denmark）",
+          "grapes": [
+            "Chardonnay",
+            "Pinot Noir",
+            "Riesling"
+          ],
+          "style": "大南部冷凉气候、以霞多丽为重点"
+        },
+        "story": {
+          "summary": "Snowden与Corbett两家2007年接手丹麦园址；原霞多丽园种植可追溯至1986年。",
+          "timeline": [
+            {
+              "year": "1986",
+              "title": "霞多丽园",
+              "desc": "现址霞多丽开始种植。"
+            },
+            {
+              "year": "2007",
+              "title": "建品牌",
+              "desc": "两家人成为丹麦园址经营者，创立Singlefile。"
+            },
+            {
+              "year": "2008",
+              "title": "首个年份",
+              "desc": "发布庄园首个年份，含Family Reserve Chardonnay。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规品鉴无需预约；10人及以上建议先致电。园游与专题体验须经官网Experiences预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "常规坐席品鉴免费；专题体验价约A$20–279，以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "无餐厅；可自带野餐。Premium Wine Flight含本地奶酪。"
+          },
+          {
+            "label": "携犬",
+            "text": "可拴绳带犬，需看管；可提供水碗。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "免费品鉴"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "90 Walter Road, Denmark WA 6333"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：1300 885 807；邮箱：thecellar@singlefile.wine / theteam@singlefile.wine"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–17:00；耶稣受难日、圣诞节、节礼日关闭；每年Spring Fling（约11月最后一个周日）另关"
+          }
+        ]
+      }
+    },
+    {
+      "title": "阿尔库米",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Alkoomi Wines",
+      "region": "西澳大利亚州·弗兰克兰河（Frankland River）",
+      "town": "Frankland River",
+      "postcode": "6396",
+      "info": {
+        "name": "阿尔库米（Alkoomi Wines）",
+        "desc": "Alkoomi Wines庄园品鉴室在弗兰克兰河（Frankland River）Wingebellup Road。可尝系列酒并配本地奶酪板；另在奥尔巴尼（Albany）设有镇内品鉴点。",
+        "tags": [
+          "品鉴室",
+          "拼盘",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "弗兰克兰河（Frankland River）约100公顷庄园；协会与官网介绍点名Riesling、Shiraz、Cabernet、Malbec与Sauvignon Blanc。",
+          "subRegion": "弗兰克兰河（Frankland River）",
+          "grapes": [
+            "Riesling",
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Malbec",
+            "Sauvignon Blanc"
+          ],
+          "style": "弗兰克兰河冷凉气候白与红"
+        },
+        "story": {
+          "summary": "公开资料记家族自1940年代起经营土地，葡萄园约1971年开始种植；现为西澳大型家族酒庄之一。",
+          "timeline": [
+            {
+              "year": "1971",
+              "title": "建园",
+              "desc": "弗兰克兰河园址开始种植葡萄。"
+            },
+            {
+              "year": "近年",
+              "title": "双门店",
+              "desc": "庄园品鉴室与奥尔巴尼镇内品鉴点并行接待。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "庄园品鉴室周日部分资料写需预约；团体与体验可经官网预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有系列品鉴与奶酪板；价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "奶酪板可在草坪或壁炉边享用。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "拼盘"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1141 Wingebellup Road, Frankland River WA 6396"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9855 2229；邮箱：info@alkoomiwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周六10:00–16:30；周日需预约（Contact页另写每日10:00–16:30，宜再确认）。奥尔巴尼点：周一至周六11:00–17:00，2/229 Lower Stirling Terrace"
+          }
+        ]
+      }
+    },
+    {
+      "title": "西角豪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "West Cape Howe Wines",
+      "region": "西澳大利亚州·芒特巴克（Mount Barker）",
+      "town": "Mount Barker",
+      "postcode": "6324",
+      "info": {
+        "name": "西角豪（West Cape Howe Wines）",
+        "desc": "West Cape Howe Wines在芒特巴克（Mount Barker）以西Muir Highway的Langton园址。品鉴室可尝多系列酒，并有现场烘焙咖啡；厨房供应亚洲风味简餐。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "咖啡",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "Langton园在芒特巴克（Mount Barker），公开介绍果源亦含弗兰克兰河、波龙古卢普等；园内品种公开点名Cabernet Sauvignon、Shiraz、Riesling、Sauvignon Blanc、Chardonnay与Semillon。",
+          "subRegion": "芒特巴克（Mount Barker）",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Shiraz",
+            "Riesling",
+            "Sauvignon Blanc",
+            "Chardonnay",
+            "Semillon"
+          ],
+          "style": "大南部多产区拼配与庄园酒"
+        },
+        "story": {
+          "summary": "品牌创立于1997年；现由西澳四家人持股，Gavin Berry自2004年起任管理合伙人兼首席酿酒师。",
+          "timeline": [
+            {
+              "year": "1997",
+              "title": "创立",
+              "desc": "West Cape Howe品牌成立。"
+            },
+            {
+              "year": "2004",
+              "title": "酿酒主持",
+              "desc": "Gavin Berry出任管理合伙人兼首席酿酒师。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "8人及以上或特殊需求建议提前联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "系列酒可尝；另有现场烘焙咖啡。"
+          },
+          {
+            "label": "用餐",
+            "text": "Messy Fingers厨房每日约11:30–14:30供应亚洲风味餐，以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "官网写宠物友好。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "咖啡"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "14923 Muir Hwy, Mount Barker WA 6324"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9892 1444"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五10:00–17:00；周六、周日及公众假日11:00–16:00；圣诞节、节礼日、耶稣受难日关闭"
+          }
+        ]
+      }
+    },
+    {
+      "title": "加拉弗雷",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Galafrey Wines",
+      "region": "西澳大利亚州·芒特巴克（Mount Barker）",
+      "town": "Mount Barker",
+      "postcode": "6324",
+      "info": {
+        "name": "加拉弗雷（Galafrey Wines）",
+        "desc": "Galafrey Wines在芒特巴克（Mount Barker）Quangellup Road。家族经营品鉴室可免费尝庄园干栽酒，可自带野餐在廊上；宠物犬可入。",
+        "tags": [
+          "品鉴室",
+          "家族经营",
+          "免费品鉴",
+          "携犬",
+          "可野餐"
+        ],
+        "terroir": {
+          "summary": "芒特巴克（Mount Barker）砾质土壤与干栽老藤；协会介绍其为产区早期标签之一。",
+          "subRegion": "芒特巴克（Mount Barker）",
+          "style": "芒特巴克干栽庄园酒"
+        },
+        "story": {
+          "summary": "协会与产区资料记1977年在芒特巴克建园；现由Linda、Kim或Nigel等家人亲自接待（官网表述）。",
+          "timeline": [
+            {
+              "year": "1977",
+              "title": "建园",
+              "desc": "在芒特巴克建立Galafrey。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规免费品鉴，官网未写必须预约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "免费品鉴庄园酒。"
+          },
+          {
+            "label": "用餐",
+            "text": "无餐厅；可自带野餐在廊上。"
+          },
+          {
+            "label": "携犬",
+            "text": "表现良好的狗可入。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "免费品鉴"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "432 Quangellup Rd, Mount Barker WA 6324"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9851 2022；邮箱：info@galafreywines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周一10:00–17:00；耶稣受难日、澳新军团日、圣诞节、节礼日关闭。长周末与夏季学校假期开放情况见社交账号"
+          }
+        ]
+      }
+    },
+    {
+      "title": "芒特福德",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Mountford Wines",
+      "region": "西澳大利亚州·彭伯顿（Pemberton）",
+      "town": "Pemberton",
+      "postcode": "6260",
+      "info": {
+        "name": "芒特福德（Mountford Wines）",
+        "desc": "Mountford Wines与Tangletoe Cidery在彭伯顿（Pemberton）Bamess Road。品鉴室兼画廊供应有机葡萄酒与苹果酒；学校假期改为每日开放。",
+        "tags": [
+          "品鉴室",
+          "有机",
+          "苹果酒",
+          "画廊",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "彭伯顿（Pemberton）有机庄园；官网强调有机葡萄酒与苹果酒，未在Contact页逐一列葡萄品种。",
+          "subRegion": "彭伯顿（Pemberton）",
+          "style": "彭伯顿有机葡萄酒与苹果酒"
+        },
+        "story": {
+          "summary": "由Mountford家族经营；Contact页列Sue、Andrew、Saxon、Julia等分工。",
+          "timeline": [
+            {
+              "year": "近年",
+              "title": "品鉴室",
+              "desc": "Bamess Road品鉴室与画廊按周五至周一接待，学校假期每日开放。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "官网未写必须预约；可致电或邮件询。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有机葡萄酒与Tangletoe苹果酒可尝；价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "苹果酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Bamess Road, Pemberton WA 6260"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9776 1345；邮箱：mail@mountfordwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周一10:00–16:00；学校假期每日开放"
+          }
+        ]
+      }
+    },
+    {
+      "title": "松露丘",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Truffle Hill Wines",
+      "region": "西澳大利亚州·曼吉马普（Manjimup）",
+      "town": "Manjimup",
+      "postcode": "6258",
+      "info": {
+        "name": "松露丘（Truffle Hill Wines）",
+        "desc": "Truffle Hill Wines品鉴室在曼吉马普（Manjimup）Seven Day Road。可尝庄园冷凉气候酒，并售松露制品与Cambray奶酪；同址有餐厅与松露犬寻猎体验。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "午餐",
+          "松露",
+          "奶酪"
+        ],
+        "terroir": {
+          "summary": "曼吉马普（Manjimup）庄园，公开介绍以冷凉气候酒与黑松露种植园并列为卖点。",
+          "subRegion": "曼吉马普（Manjimup）",
+          "style": "曼吉马普冷凉气候庄园酒"
+        },
+        "story": {
+          "summary": "西澳较早一批商业黑松露园之一；品鉴室同时售酒、奶酪与松露制品。",
+          "timeline": [
+            {
+              "year": "近年",
+              "title": "品鉴室",
+              "desc": "Seven Day Road品鉴室每日开放咖啡与品鉴，并供应午餐。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入欢迎；团体或引导品鉴建议先订。松露犬寻猎另订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "庄园酒与松露相关产品可尝购；价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅午餐约11:30–16:00，菜单含松露元素，以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "490 Seven Day Road, Manjimup WA 6258"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9777 2474（协会/游客中心交叉；官网Contact页未列庄园座机）；邮箱：hello@trufflehill.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "咖啡与品鉴每日10:00–16:00；午餐11:30–16:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "柳桥",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Willow Bridge Estate",
+      "region": "西澳大利亚州·吉奥格拉夫（Geographe）",
+      "town": "Henty",
+      "postcode": "6236",
+      "info": {
+        "name": "柳桥（Willow Bridge Estate）",
+        "desc": "Willow Bridge Estate在吉奥格拉夫（Geographe）Ferguson Valley的Henty。品鉴室可尝Dragonfly与Estate系列红白酒；楼在楼上，无轮椅通道。",
+        "tags": [
+          "品鉴室",
+          "可持续认证"
+        ],
+        "terroir": {
+          "summary": "弗格森谷（Ferguson Valley）庄园自种自酿；公开系列含Dragonfly与Estate。",
+          "subRegion": "弗格森谷（Ferguson Valley）",
+          "style": "吉奥格拉夫庄园红与白"
+        },
+        "story": {
+          "summary": "公开酒评资料记约1997年建园、1999年开放；酿酒由Kim Horton主持（官网引用其表述）。认证加入Sustainable Winegrowing Australia。",
+          "timeline": [
+            {
+              "year": "1997",
+              "title": "建园",
+              "desc": "公开资料记园址开始种植。"
+            },
+            {
+              "year": "近年",
+              "title": "可持续",
+              "desc": "官网记为Sustainable Winegrowing Australia认证成员。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "建议预订；6人及以上尤需先订。电话08 9728 0055或表格预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴费现价约A$5/人，到访购酒可享折扣，以当日公示为准。"
+          },
+          {
+            "label": "无障碍",
+            "text": "品鉴室在楼上，官网写无轮椅通道。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "178 Gardincourt Drive, Henty WA 6236"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9728 0055（官网称电话偶有故障，可改发邮件）；邮箱：wine@willowbridge.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:30–16:30；公众假日关闭"
+          }
+        ]
+      }
+    },
+    {
+      "title": "圣艾丹",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "St Aidan Wines",
+      "region": "西澳大利亚州·吉奥格拉夫（Geographe）",
+      "town": "Ferguson",
+      "postcode": "6236",
+      "info": {
+        "name": "圣艾丹（St Aidan Wines）",
+        "desc": "St Aidan Wines在吉奥格拉夫（Geographe）弗格森谷（Ferguson Valley）Ferguson Road。品鉴室兼餐厅，可按自己节奏品酒并点轻食或正餐。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "午餐",
+          "活动场地"
+        ],
+        "terroir": {
+          "summary": "弗格森谷（Ferguson Valley）小型庄园；公开介绍品种含Sauvignon Blanc、Semillon、Merlot、Malbec、Muscat，以及2010年起的Tempranillo与2020年的Fiano。",
+          "subRegion": "弗格森谷（Ferguson Valley）",
+          "grapes": [
+            "Sauvignon Blanc",
+            "Semillon",
+            "Merlot",
+            "Malbec",
+            "Muscat",
+            "Tempranillo",
+            "Fiano"
+          ],
+          "style": "吉奥格拉夫地中海气候、含西班牙与意大利品种"
+        },
+        "story": {
+          "summary": "1991年由Phil与Mary Smith创立；夯土品鉴室2009年启用。现由Fi与Jason接手经营（官网「新篇章」）。",
+          "timeline": [
+            {
+              "year": "1991",
+              "title": "创立",
+              "desc": "Phil与Mary Smith建立St Aidan。"
+            },
+            {
+              "year": "2009",
+              "title": "新品鉴室",
+              "desc": "夯土结构品鉴室启用。"
+            },
+            {
+              "year": "近年",
+              "title": "易主",
+              "desc": "Fi与Jason接手经营。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "用餐与活动建议经官网订位；品鉴可走入。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有品鉴选项与轻食搭配；价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅供应季节菜单与本地食材；时段与价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "754 Ferguson Rd, Ferguson WA 6236"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9728 3007；邮箱：cellardoor@saintaidan.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三、周四11:00–16:00；周五至周日11:00–17:00；圣诞节、节礼日、耶稣受难日关闭"
+          }
+        ]
+      }
+    },
+    {
+      "title": "米尔布鲁克",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Millbrook Winery",
+      "region": "西澳大利亚州·珀斯山丘（Perth Hills）",
+      "town": "Jarrahdale",
+      "postcode": "6124",
+      "info": {
+        "name": "米尔布鲁克（Millbrook Winery）",
+        "desc": "Millbrook Winery在珀斯山丘（Perth Hills）Jarrahdale的Old Chestnut Lane。品鉴室可尝Regional、Limited Release与Estate系列；同址餐厅供应午餐，宠物不可入园。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "午餐"
+        ],
+        "terroir": {
+          "summary": "杰拉代尔（Jarrahdale）栗树林与山丘园址；公开酒款分Regional、Limited Release与Estate系列。",
+          "subRegion": "珀斯山丘（Perth Hills）",
+          "style": "珀斯山丘庄园与区域系列酒"
+        },
+        "story": {
+          "summary": "庄园坐落杰拉代尔栗树农场；品鉴室与餐厅周四至周一开放，活动日可能提早关门。",
+          "timeline": [
+            {
+              "year": "近年",
+              "title": "接待",
+              "desc": "品鉴室周四至周一10:00–17:00；餐厅自中午起供应午餐。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规品鉴无需预约；6人及以上须预约。餐厅须订位，No Waste Monday须在线预付。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝多系列；杯售与季节菜单约11:00–15:30。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅周四至周一自12:00午餐；菜单与价以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "为保护花园与葡萄园，官网写不接待宠物。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Old Chestnut Lane, Jarrahdale WA 6124"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9525 5796；邮箱：tastingroom@millbrook.wine（品鉴室）/ restaurant@millbrook.wine（餐厅）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周一10:00–17:00（周二、周三关闭）；耶稣受难日、澳新军团日关闭。周五、周六若有活动可能15:00提早关门，宜先致电。圣诞节前后约12月22日至1月2日整园关闭（以当年公示为准）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "皮尔",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Peel Estate Wines",
+      "region": "西澳大利亚州·皮尔（Peel）",
+      "town": "Karnup",
+      "postcode": "6176",
+      "info": {
+        "name": "皮尔（Peel Estate Wines）",
+        "desc": "Peel Estate Wines在皮尔（Peel）产区Karnup的Fletcher Road。夹层品鉴室俯瞰酿造车间，可尝沿海石灰岩地带暖气候酒；草坪可野餐。",
+        "tags": [
+          "品鉴室",
+          "可野餐",
+          "历史酿造"
+        ],
+        "terroir": {
+          "summary": "卡纳普（Karnup）沿海石灰岩与地中海气候；公开建园品种含Shiraz、Chenin Blanc、Zinfandel、Cabernet Sauvignon、Chardonnay、Verdelho、Cabernet Franc及葡萄牙加强酒品种。",
+          "subRegion": "皮尔（Peel）",
+          "grapes": [
+            "Shiraz",
+            "Chenin Blanc",
+            "Zinfandel",
+            "Cabernet Sauvignon",
+            "Chardonnay",
+            "Verdelho",
+            "Cabernet Franc"
+          ],
+          "style": "皮尔暖气候红白与加强酒"
+        },
+        "story": {
+          "summary": "1973年起种Shiraz；品鉴室1981年对公众开放，为皮尔产区较早商业庄园之一。",
+          "timeline": [
+            {
+              "year": "1973",
+              "title": "建园",
+              "desc": "首批Shiraz种植。"
+            },
+            {
+              "year": "1981",
+              "title": "品鉴室",
+              "desc": "夹层品鉴室对公众开放。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "10人以内可当日走入；10人及以上须预约。私人酒窖品鉴限10–18人。"
+          },
+          {
+            "label": "品鉴",
+            "text": "常规品鉴在夹层；团体品鉴费现价约A$10/人，私人酒窖约A$30/人，以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "无餐厅；草坪有烧烤设施，可自带野餐。"
+          },
+          {
+            "label": "携犬",
+            "text": "旅游资料写园内不接待宠物；以门店公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "可野餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "290 Fletcher Road, Karnup WA 6176"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9524 1221；邮箱：peelwine@iinet.net.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴约每日10:00–16:30（About页另写售酒至17:00）；圣诞节、耶稣受难日关闭（旅游交叉资料另写澳新军团日自12:00）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "桑尼赫斯特",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sunnyhurst Winery",
+      "region": "西澳大利亚州·布莱克伍德谷（Blackwood Valley）",
+      "town": "Bridgetown",
+      "postcode": "6255",
+      "info": {
+        "name": "桑尼赫斯特（Sunnyhurst Winery）",
+        "desc": "Sunnyhurst Winery在布莱克伍德谷（Blackwood Valley）Bridgetown的Doust Street。1906年宅邸内的精品庄园，手摘葡萄自酿；购酒访客可在玫瑰园野餐（厕所不对外开放）。",
+        "tags": [
+          "品鉴室",
+          "家族经营",
+          "可野餐",
+          "历史宅邸"
+        ],
+        "terroir": {
+          "summary": "布里奇敦（Bridgetown）布莱克伍德谷小园；官网强调手摘、现场加工灌装，未在首页逐一列品种。",
+          "subRegion": "布莱克伍德谷（Blackwood Valley）",
+          "style": "布莱克伍德谷精品庄园酒"
+        },
+        "story": {
+          "summary": "葡萄园约2000年由Mark Staniford建立；2017年Geoff Herbert与Marie-Pierre Dussault接手分任种植与酿酒。",
+          "timeline": [
+            {
+              "year": "1906",
+              "title": "宅邸",
+              "desc": "Sunnyhurst Homestead建成。"
+            },
+            {
+              "year": "2000",
+              "title": "建园",
+              "desc": "Mark Staniford建立葡萄园。"
+            },
+            {
+              "year": "2017",
+              "title": "易主",
+              "desc": "现业主接手种植与酿酒。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "官网未写必须预约；住宅庭院须受邀后再入园。"
+          },
+          {
+            "label": "品鉴",
+            "text": "精品庄园酒可尝购；价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "无餐厅；购酒访客可自带野餐。官网写不提供公共厕所。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "可野餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Lot 16 Doust Street, Bridgetown WA 6255"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0437 846 610 / 0429 184 620；邮箱：sunnyhurst@wn.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日11:00–17:00；公众假日开放"
+          }
+        ]
+      }
+    },
+    {
+      "title": "桑达福德",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sandalford Wines",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Caversham",
+      "postcode": "6055",
+      "info": {
+        "name": "桑达福德（Sandalford Wines）",
+        "desc": "Sandalford Wines天鹅谷庄园在Caversham的West Swan Road。大型品鉴室可尝1840 Swan Valley、Margaret River、Estate Reserve与Prendiville等系列，并有餐厅；玛格丽特河品鉴室现暂时关闭。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "午餐",
+          "晚餐"
+        ],
+        "terroir": {
+          "summary": "天鹅谷（Swan Valley）历史庄园；公开系列覆盖天鹅谷与玛格丽特河果源，另有仅品鉴室出售的Sandalera甜酒。",
+          "subRegion": "天鹅谷（Swan Valley）",
+          "style": "天鹅谷与玛格丽特河多系列餐酒与甜酒"
+        },
+        "story": {
+          "summary": "天鹅谷历史酒庄；品牌公开使用1840系列名称。玛格丽特河品鉴室官网现标注暂时关闭。",
+          "timeline": [
+            {
+              "year": "近年",
+              "title": "天鹅谷接待",
+              "desc": "Caversham庄园品鉴室与餐厅日常开放；音乐会日与所列公众假日关闭。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "8人及以上品鉴须提前邮件预约。餐厅建议订位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "5款品鉴现价约A$15/人（最多7人），购酒可抵；以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "酒吧餐厅供应午餐；周五、周六另有晚餐时段，以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "除认证辅助犬外，官网写全园不接待宠物。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "3210 West Swan Rd, Caversham WA 6055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9374 9343（品鉴室）/ (08) 9374 9374（总机）；邮箱：cellar@sandalford.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:00–17:00；公众假日与音乐会日关闭（官网列有2026–2027关闭日清单）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "海尔伍德",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Harewood Estate",
+      "region": "西澳大利亚州·丹麦（Denmark）",
+      "town": "Denmark",
+      "postcode": "6333",
+      "info": {
+        "name": "海尔伍德（Harewood Estate）",
+        "desc": "Harewood Estate在丹麦（Denmark）Scotsdale Road。庄园品鉴室可尝丹麦与大南部（Great Southern）冷凉气候白红，重点在Riesling与Chardonnay等。",
+        "tags": [
+          "品鉴室",
+          "家族经营",
+          "雷司令"
+        ],
+        "terroir": {
+          "summary": "丹麦（Denmark）砾质坡地与长冷夏日；公开介绍强调大南部多子产区果源，冷凉气候Riesling与Chardonnay。",
+          "subRegion": "丹麦（Denmark）",
+          "grapes": [
+            "Riesling",
+            "Chardonnay",
+            "Sauvignon Blanc",
+            "Cabernet Sauvignon",
+            "Shiraz"
+          ],
+          "style": "大南部冷凉气候雷司令与霞多丽"
+        },
+        "story": {
+          "summary": "公开资料记约1988年建园；庄园在丹麦Scotsdale Road，酿造展示大南部各子产区果源。",
+          "timeline": [
+            {
+              "year": "1988",
+              "title": "建园",
+              "desc": "公开资料记庄园创立于丹麦一带。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规开放日可走入；钟点在官网与地方商会有不同写法，出行前可致电或发邮件确认。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴室可尝庄园系列；价与飞行杯数以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1570 Scotsdale Road, Denmark WA 6333"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9840 9078；邮箱：info@harewood.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "官网现写周五至周一11:00–16:00（学校假期每日）；地方商会另写周一至周五11:00–17:00。钟点冲突，可致电或发邮件确认当日是否开放及具体时段"
+          }
+        ]
+      }
+    },
+    {
+      "title": "岩崖",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Rockcliffe",
+      "region": "西澳大利亚州·丹麦（Denmark）",
+      "town": "Scotsdale",
+      "postcode": "6333",
+      "info": {
+        "name": "岩崖（Rockcliffe）",
+        "desc": "Rockcliffe品鉴室在丹麦（Denmark）近郊Scotsdale的Hamilton Road，距镇中心约数分钟车程。可免费尝庄园酒（小团），并有披萨、拼盘与自制gelato。",
+        "tags": [
+          "品鉴室",
+          "披萨",
+          "拼盘",
+          "携犬",
+          "免费品鉴"
+        ],
+        "terroir": {
+          "summary": "丹麦（Denmark）大南部冷凉气候庄园；公开介绍强调传统酿造与区域果源。",
+          "subRegion": "丹麦（Denmark）",
+          "style": "丹麦大南部餐酒与起泡"
+        },
+        "story": {
+          "summary": "公开资料记约1990年前后建园；现为丹麦镇外固定每日接待的品鉴室与轻食点。",
+          "timeline": [
+            {
+              "year": "1990",
+              "title": "建园",
+              "desc": "地方名录记约1990年创立。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "8人及以上品鉴建议先联系；10人及以上品鉴现价约A$10/人+GST。6人及以上用餐建议订位。"
+          },
+          {
+            "label": "品鉴",
+            "text": "少于10人的酒与gelato品鉴官网写免费；以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "有披萨、奶酪拼盘与薯条；厨房周日到周四12:00–16:00，周五周六13:00–19:00。"
+          },
+          {
+            "label": "携犬",
+            "text": "品鉴室可携犬，须拴绳并注意其他客人。"
+          },
+          {
+            "label": "住宿",
+            "text": "官网写可接待自给自足露营（最长短住），须经Hipcamp预订。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "披萨",
+          "拼盘"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "18 Hamilton Road, Scotsdale WA 6333"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0419 848 195"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周日到周四11:00–17:00；周五、周六11:00–19:30；亦可预约"
+          }
+        ]
+      }
+    },
+    {
+      "title": "杜克",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Duke's Vineyard",
+      "region": "西澳大利亚州·波龙古卢普（Porongurup）",
+      "town": "Porongurup",
+      "postcode": "6324",
+      "info": {
+        "name": "杜克（Duke's Vineyard）",
+        "desc": "Duke's Vineyard在波龙古卢普（Porongurup）Porongurup Road西麓。小型品鉴室可尝庄园Riesling与冷凉气候红白；无餐厅，可自带野餐。",
+        "tags": [
+          "品鉴室",
+          "家族经营",
+          "雷司令",
+          "携犬",
+          "无障碍"
+        ],
+        "terroir": {
+          "summary": "波龙古卢普（Porongurup）西麓约10公顷园；公开种植Riesling、Cabernet Sauvignon、Chardonnay、Pinot Noir与Shiraz。",
+          "subRegion": "波龙古卢普（Porongurup）",
+          "grapes": [
+            "Riesling",
+            "Cabernet Sauvignon",
+            "Chardonnay",
+            "Pinot Noir",
+            "Shiraz"
+          ],
+          "style": "波龙古卢普干型雷司令与冷凉气候红"
+        },
+        "story": {
+          "summary": "Duke与Hilde Ranson于1999年建园；2022年由Ben Cane与Sarah Date接手，继续以雷司令与冷凉气候红为主（酒庄公开介绍）。",
+          "timeline": [
+            {
+              "year": "1999",
+              "title": "建园",
+              "desc": "Ranson家族开始种植。"
+            },
+            {
+              "year": "2022",
+              "title": "易主",
+              "desc": "Ben Cane与Sarah Date接手庄园与品牌。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规开放日可走入；开放时段外须预约。大巴仅预约接待。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴室可尝庄园系列；无餐厅，可自带野餐配购酒。"
+          },
+          {
+            "label": "携犬",
+            "text": "官网写可携宠物。"
+          },
+          {
+            "label": "无障碍",
+            "text": "官网写轮椅可通行。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1328 Porongurup Road, Porongurup WA 6324"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9853 1107 / 0499 982 484；邮箱：sales@dukesvineyard.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周一11:00–16:30；平安夜、圣诞节、元旦关闭；时段外可预约"
+          }
+        ]
+      }
+    },
+    {
+      "title": "铁木",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ironwood Estate Wines",
+      "region": "西澳大利亚州·波龙古卢普（Porongurup）",
+      "town": "Porongurup",
+      "postcode": "6324",
+      "info": {
+        "name": "铁木（Ironwood Estate Wines）",
+        "desc": "Ironwood Estate Wines在波龙古卢普（Porongurup）Porongurup Road。品鉴咖啡馆可尝庄园冷凉气候酒，并供应午餐与咖啡，可眺望斯蒂令岭（Stirling Ranges）。",
+        "tags": [
+          "品鉴室",
+          "咖啡馆",
+          "午餐",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "波龙古卢普（Porongurup）山麓园；公开品种含Riesling、Sauvignon Blanc、Chardonnay、Shiraz、Merlot与Cabernet Sauvignon。",
+          "subRegion": "波龙古卢普（Porongurup）",
+          "grapes": [
+            "Riesling",
+            "Sauvignon Blanc",
+            "Chardonnay",
+            "Shiraz",
+            "Merlot",
+            "Cabernet Sauvignon"
+          ],
+          "style": "波龙古卢普冷凉气候白与红"
+        },
+        "story": {
+          "summary": "Gene与Mary Harma于1991年购地、1995年首植；2009年开设Cellar Cafe；现由第二代Samuel与Jemima Harma经营（官网时间线）。",
+          "timeline": [
+            {
+              "year": "1991",
+              "title": "购地",
+              "desc": "Harma家族购入波龙古卢普坡地。"
+            },
+            {
+              "year": "1995",
+              "title": "首植",
+              "desc": "开始种植葡萄。"
+            },
+            {
+              "year": "2009",
+              "title": "咖啡馆",
+              "desc": "Cellar Cafe开放。"
+            },
+            {
+              "year": "2024",
+              "title": "第二代",
+              "desc": "官网记第二代继续经营。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四到周日常规开放；周一到周三可私人预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴室可尝庄园系列，价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "咖啡馆供应午餐、咖啡与甜点，价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "咖啡馆",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2191 Porongurup Road, Porongurup WA 6324"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0430 111 006；邮箱：admin@ironwoodestatewines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四到周日11:00–17:00；周一到周三仅私人预订"
+          }
+        ]
+      }
+    },
+    {
+      "title": "弗兰克兰",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Frankland Estate",
+      "region": "西澳大利亚州·弗兰克兰河（Frankland River）",
+      "town": "Frankland River",
+      "postcode": "6396",
+      "info": {
+        "name": "弗兰克兰（Frankland Estate）",
+        "desc": "Frankland Estate在弗兰克兰河（Frankland River）Frankland Road。有机庄园，品鉴与酿酒师导览须预约；可尝Isolation Ridge等系列与桶样。",
+        "tags": [
+          "预约品鉴",
+          "有机",
+          "家族经营",
+          "雷司令"
+        ],
+        "terroir": {
+          "summary": "弗兰克兰河（Frankland River）Isolation Ridge等园；公开强调有机耕作与Riesling、Shiraz等。",
+          "subRegion": "弗兰克兰河（Frankland River）",
+          "grapes": [
+            "Riesling",
+            "Shiraz",
+            "Cabernet Sauvignon",
+            "Chardonnay"
+          ],
+          "style": "有机认证弗兰克兰河雷司令与西拉"
+        },
+        "story": {
+          "summary": "Barrie Smith与Judi Cullam于1988年建立Isolation Ridge园；子女Hunter与Elizabeth Smith现与酿酒师Brian Kent共同经营；2009年起收获获有机认证（酒庄公开介绍）。",
+          "timeline": [
+            {
+              "year": "1988",
+              "title": "建园",
+              "desc": "Isolation Ridge园开始种植。"
+            },
+            {
+              "year": "2009",
+              "title": "有机认证",
+              "desc": "官网记自该收获年起获完整有机认证。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "须预约。Cellar Door Tour约A$25/人、约1小时；Cellar Door Tasting约A$10/人、约1小时。Tour须至少提前48小时预订，最少2人、最多约6人，视酿酒师档期以邮件确认为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "导览含历史、有机耕作与酿造，可尝酒款与桶样；价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "预约品鉴",
+          "庄园导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Frankland Road, Frankland River WA 6396"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 (0)8 9855 1544；邮箱：info@franklandestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五10:00–16:00（须预约）；周末与公众假日亦预约，视档期"
+          }
+        ]
+      }
+    },
+    {
+      "title": "留云",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Leeuwin Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Margaret River",
+      "postcode": "6285",
+      "info": {
+        "name": "留云（Leeuwin Estate）",
+        "desc": "Leeuwin Estate在玛格丽特河（Margaret River）Stevens Road。家族庄园品鉴室每日可尝Art Series等系列；另有餐厅与当代艺术画廊，可订幕后品鉴体验。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "画廊",
+          "家族经营",
+          "午餐"
+        ],
+        "terroir": {
+          "summary": "玛格丽特河（Margaret River）家族庄园；公开旗舰为Art Series Chardonnay与Art Series Cabernet Sauvignon，另有Prelude等系列。",
+          "subRegion": "玛格丽特河（Margaret River）",
+          "grapes": [
+            "Chardonnay",
+            "Cabernet Sauvignon",
+            "Riesling",
+            "Sauvignon Blanc",
+            "Shiraz"
+          ],
+          "style": "玛格丽特河霞多丽与赤霞珠旗舰与庄园系列"
+        },
+        "story": {
+          "summary": "Denis与Tricia Horgan于1973年创立；1974年苗圃、1975年起建园，1979年首个商业年份；Art Series标签采用澳大利亚当代画家作品（官网Our Story）。",
+          "timeline": [
+            {
+              "year": "1973",
+              "title": "创立",
+              "desc": "Horgan家族建立庄园。"
+            },
+            {
+              "year": "1975",
+              "title": "建园",
+              "desc": "正式种植葡萄园。"
+            },
+            {
+              "year": "1979",
+              "title": "商业年份",
+              "desc": "首个商业收获。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规品鉴无需预约；8人以上须预订。幕后与博物馆发布等体验须提前订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "每日开放常规品鉴；另有Art Series飞行杯与艺术搭配等体验，价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅开放午餐，建议订位。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "午餐",
+          "画廊"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Stevens Road, Margaret River WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9759 0000；邮箱：cellardoor@leeuwinestate.com.au / winery@leeuwinestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:00–17:00；餐厅午餐须订位"
+          }
+        ]
+      }
+    },
+    {
+      "title": "卡伦",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Cullen Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6280",
+      "info": {
+        "name": "卡伦（Cullen Wines）",
+        "desc": "Cullen Wines在玛格丽特河（Margaret River）Wilyabrup的Caves Road。生物动力认证庄园，Bio Wine Room可走入柜台品鉴，另有坐席与园游体验；可订餐厅。",
+        "tags": [
+          "品鉴室",
+          "生物动力",
+          "餐厅",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "威利亚布鲁普（Wilyabrup）生物动力庄园；公开旗舰含Diana Madeline与Kevin John等。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Merlot",
+            "Cabernet Franc",
+            "Chardonnay",
+            "Sauvignon Blanc",
+            "Semillon"
+          ],
+          "style": "生物动力玛格丽特河赤霞珠混酿与霞多丽"
+        },
+        "story": {
+          "summary": "Cullen家族在威利亚布鲁普经营逾五十年；现由Vanya Cullen等第三代团队管理，公开强调生物动力耕作（官网Contact / Bio Wine Room）。",
+          "timeline": [
+            {
+              "year": "近年",
+              "title": "接待",
+              "desc": "Bio Wine Room每日开放柜台与预约坐席品鉴。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "柜台品鉴无需预约；Around the Barrel等坐席与园游须预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "柜台现价约A$15/人可抵购酒（约5款现酿）；坐席与博物馆飞行杯另计价，以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "庄园有餐厅，订位与菜单以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "4323 Caves Road, Wilyabrup WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9755 5277；邮箱：tastingsandsales@cullenwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:30"
+          }
+        ]
+      }
+    },
+    {
+      "title": "瓦斯菲利克斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Vasse Felix",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Cowaramup",
+      "postcode": "6284",
+      "info": {
+        "name": "瓦斯菲利克斯（Vasse Felix）",
+        "desc": "Vasse Felix在玛格丽特河（Margaret River）Cowaramup，Caves Road与Tom Cullity Drive转角。区域最早商业庄园之一，品鉴室可尝现酿与Icon，另有酒廊、餐厅、艺术展与The Vault博物馆。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "酒廊",
+          "画廊",
+          "庄园导览"
+        ],
+        "terroir": {
+          "summary": "玛格丽特河（Margaret River）Home Vineyard含1967年Tom's Plots老藤；公开重点在Cabernet Sauvignon与Chardonnay，认证Sustainable Winegrowing Australia。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Chardonnay",
+            "Malbec",
+            "Shiraz",
+            "Semillon",
+            "Sauvignon Blanc"
+          ],
+          "style": "玛格丽特河赤霞珠与霞多丽旗舰及庄园系列"
+        },
+        "story": {
+          "summary": "Dr Tom Cullity于1967年建园，1972年酿出区域早期商业酒款；1987年起由Holmes à Court家族经营；酿酒由Virginia Willcock主持（官网Our Story）。",
+          "timeline": [
+            {
+              "year": "1967",
+              "title": "建园",
+              "desc": "Tom Cullity在玛格丽特河种植。"
+            },
+            {
+              "year": "1972",
+              "title": "早期年份",
+              "desc": "公开记酿出区域早期Cabernet Sauvignon Malbec与Riesling。"
+            },
+            {
+              "year": "1987",
+              "title": "家族接手",
+              "desc": "Holmes à Court家族开始经营。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "吧台品鉴无需预约；9人及以上须预订。庄园导览与The Vault等体验须提前订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "吧台现酿飞行杯现价约A$15/人（含Icon约A$25）；导览与Cellar Experience另计价，以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅供应午餐，建议订位；Wine Lounge可配拼盘。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "酒廊",
+          "画廊",
+          "庄园导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Caves Road (Cnr Tom Cullity Drive), Cowaramup WA 6284"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 (0)8 9756 5000；邮箱：info@vassefelix.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴每日10:00–17:00（旅游交叉记耶稣受难日、圣诞节、节礼日等关闭，以当日公示为准）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "霍华德公园",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Howard Park Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Cowaramup",
+      "postcode": "6284",
+      "info": {
+        "name": "霍华德公园（Howard Park Wines）",
+        "desc": "Howard Park Wines玛格丽特河品鉴室在Cowaramup的Miamup Road。Burch家族品牌，可走入吧台或订坐席飞行杯，另有区域拼盘；可尝Howard Park、Jeté与Marchand & Burch等。",
+        "tags": [
+          "品鉴室",
+          "拼盘",
+          "家族经营",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "公开果源覆盖玛格丽特河（Margaret River）与大南部（Great Southern）；系列含Howard Park、MadFish、Jeté起泡与Marchand & Burch。",
+          "subRegion": "玛格丽特河（Margaret River）",
+          "grapes": [
+            "Chardonnay",
+            "Cabernet Sauvignon",
+            "Riesling",
+            "Pinot Noir"
+          ],
+          "style": "玛格丽特河与大南部多品牌白红与起泡"
+        },
+        "story": {
+          "summary": "公开资料记约1986年在大南部起步，后扩展至玛格丽特河；现为Burch Family Wines旗下，另有MadFish、Jeté与Marchand & Burch等品牌。",
+          "timeline": [
+            {
+              "year": "1986",
+              "title": "创立",
+              "desc": "公开资料记品牌在大南部起步。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "走入吧台无需预约；坐席飞行杯与7人及以上团体须预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "吧台现价约A$10/人可抵购酒；坐席飞行杯约A$30起，以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "可自组区域拼盘配酒，价以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "户外区域可携犬。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "拼盘"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "543 Miamup Road, Cowaramup WA 6284"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9756 5200；邮箱：cellardoor@burchfamilywines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "隐河",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hidden River Estate",
+      "region": "西澳大利亚州·彭伯顿（Pemberton）",
+      "town": "Pemberton",
+      "postcode": "6260",
+      "info": {
+        "name": "隐河（Hidden River Estate）",
+        "desc": "Hidden River Estate在彭伯顿（Pemberton）Mullineaux Road，卡里林间。餐厅与品鉴室可尝本庄与Picardy冷凉气候酒，并供应午餐。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "午餐"
+        ],
+        "terroir": {
+          "summary": "彭伯顿（Pemberton）南部森林冷凉气候；门店同时陈列本庄与Picardy酒款。",
+          "subRegion": "彭伯顿（Pemberton）",
+          "grapes": [
+            "Pinot Noir",
+            "Chardonnay"
+          ],
+          "style": "彭伯顿冷凉气候起泡、白与黑皮诺"
+        },
+        "story": {
+          "summary": "彭伯顿卡里林间庄园餐厅兼品鉴室；Picardy官方写其酒款现于Hidden River展示与售卖。",
+          "timeline": [
+            {
+              "year": "近年",
+              "title": "共用陈列",
+              "desc": "Picardy公开引导访客到Hidden River品鉴其酒款。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "用餐与到访可致电确认；周末12:00–14:00品鉴室不开放品鉴。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝本庄与Picardy系列，酒款可外带；价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅供应现代欧陆与中东风味午餐，含拼盘与素食选项，价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "156 Mullineaux Road, Pemberton WA 6260"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9776 1437；邮箱：hiddenriverestate@gmail.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三到周日11:00–16:00；周一、周二关闭。周末12:00–14:00不开放品鉴"
+          }
+        ]
+      }
+    },
+    {
+      "title": "丝林",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Silkwood Estate",
+      "region": "西澳大利亚州·彭伯顿（Pemberton）",
+      "town": "Channybearup",
+      "postcode": "6260",
+      "info": {
+        "name": "丝林（Silkwood Estate）",
+        "desc": "Silkwood Estate在彭伯顿（Pemberton）Channybearup Road。南部森林协会名录记品鉴室仍开放；餐厅自2026年5月起关闭。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "彭伯顿（Pemberton）Channybearup一带庄园；公开以南部森林冷凉气候酒为主。",
+          "subRegion": "彭伯顿（Pemberton）",
+          "style": "彭伯顿南部森林庄园酒"
+        },
+        "story": {
+          "summary": "彭伯顿Channybearup庄园；南部森林葡萄酒协会2026年名录仍列品鉴室，并注明餐厅自2026年5月关闭。",
+          "timeline": [
+            {
+              "year": "2026",
+              "title": "餐厅关闭",
+              "desc": "协会名录记餐厅自2026年5月起关闭，品鉴室仍列开放。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "官网首页未并列完整星期表；出行前可致电或发邮件确认当日是否开放。"
+          },
+          {
+            "label": "品鉴",
+            "text": "协会与旅游交叉记可品鉴与轻食拼盘；餐厅已关闭。价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2280 Channybearup Road, Pemberton WA 6260"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9776 1535；邮箱：cellardoor@silkwoodestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "协会名录写品鉴室开放、须自行核对钟点；旅游交叉多写周五至周日约10:00–16:00。可致电或发邮件确认当日是否开放及具体时段"
+          }
+        ]
+      }
+    },
+    {
+      "title": "汤姆森溪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Thomson Brook Estate",
+      "region": "西澳大利亚州·吉奥格拉夫（Geographe）",
+      "town": "Donnybrook",
+      "postcode": "6239",
+      "info": {
+        "name": "汤姆森溪（Thomson Brook Estate）",
+        "desc": "Thomson Brook Estate在吉奥格拉夫（Geographe）Donnybrook的Thomson Road。品鉴室每日可尝庄园白红、加强酒与利口酒；另可接待自给自足房车过夜（须先到店登记）。",
+        "tags": [
+          "品鉴室",
+          "加强酒",
+          "房车"
+        ],
+        "terroir": {
+          "summary": "多尼布鲁克（Donnybrook）一带庄园；公开酒款含Chardonnay、Semillon、Sauvignon Blanc、Cabernet、Shiraz、Merlot、Tempranillo及加强酒。",
+          "subRegion": "吉奥格拉夫（Geographe）",
+          "grapes": [
+            "Chardonnay",
+            "Semillon",
+            "Sauvignon Blanc",
+            "Cabernet Sauvignon",
+            "Shiraz",
+            "Merlot",
+            "Tempranillo"
+          ],
+          "style": "吉奥格拉夫餐酒、晚收与加强酒"
+        },
+        "story": {
+          "summary": "吉奥格拉夫多尼布鲁克家族庄园；官网Cellar Door页列有完整现售酒单与整箱折扣规则。",
+          "timeline": [
+            {
+              "year": "近年",
+              "title": "每日接待",
+              "desc": "品鉴室每日10:00–17:00开放售酒与品鉴。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规开放日可走入；大门约17:00关闭。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝白红、晚收、加强酒与利口酒；整箱约九折、六支约九五折（可混箱），以邮件订购与当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "可接待自给自足房车（须自备卫生间），建议16:00前到店登记；部分私人活动日可能限制房车。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "131 Thomson Road, Donnybrook WA 6239"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9731 0590 / 0488 600 667；邮箱：information@thomsonbrookwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00（大门约17:00关）；耶稣受难日、圣诞节、澳新军团日上午关闭"
+          }
+        ]
+      }
+    },
+    {
+      "title": "绿门",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Green Door Wines",
+      "region": "西澳大利亚州·吉奥格拉夫（Geographe）",
+      "town": "Henty",
+      "postcode": "6237",
+      "info": {
+        "name": "绿门（Green Door Wines）",
+        "desc": "Green Door Wines在吉奥格拉夫（Geographe）Ferguson Valley的Henty。小型家族庄园品鉴室兼咖啡馆，可尝Grenache、Tempranillo等庄园酒并配轻食。",
+        "tags": [
+          "品鉴室",
+          "咖啡馆",
+          "家族经营",
+          "午餐"
+        ],
+        "terroir": {
+          "summary": "弗格森谷（Ferguson Valley）小园；公开种植Grenache、Tempranillo、Monastrell、Shiraz、Fiano与Verdelho。",
+          "subRegion": "弗格森谷（Ferguson Valley）",
+          "grapes": [
+            "Grenache",
+            "Tempranillo",
+            "Monastrell",
+            "Shiraz",
+            "Fiano",
+            "Verdelho"
+          ],
+          "style": "吉奥格拉夫地中海品种红与白"
+        },
+        "story": {
+          "summary": "Ashley与Kath Keeffe于2006年购入并修复葡萄园；2015年11月开放品鉴室与咖啡馆（公开报道与About页交叉）。",
+          "timeline": [
+            {
+              "year": "2006",
+              "title": "购园",
+              "desc": "Keeffe家族接手修复葡萄园。"
+            },
+            {
+              "year": "2015",
+              "title": "开放接待",
+              "desc": "品鉴室与咖啡馆开放。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "建议填表或致电/短信预订；当日预订优先电话或短信0413 650 995。公众假日与特殊日有约2小时坐席与15%附加费。"
+          },
+          {
+            "label": "品鉴",
+            "text": "末次品鉴约16:00；厨房约15:30结束。价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "咖啡馆供应分享型轻食，价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "咖啡馆",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1112 Henty Road, Henty WA 6237"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0413 650 995；邮箱：cafe@greendoorwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四到周日11:00–16:30（末次点单约16:00）。2026年最后营业日12月20日，2027年1月14日再开"
+          }
+        ]
+      }
+    },
+    {
+      "title": "海诺",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hainault at Carmel",
+      "region": "西澳大利亚州·珀斯山丘（Perth Hills）",
+      "town": "Carmel",
+      "postcode": "6076",
+      "info": {
+        "name": "海诺（Hainault at Carmel）",
+        "desc": "Hainault at Carmel在珀斯山丘（Perth Hills）Carmel Road。周末为主的品鉴室可尝庄园酒并配分享拼盘。",
+        "tags": [
+          "品鉴室",
+          "拼盘",
+          "周末开放"
+        ],
+        "terroir": {
+          "summary": "珀斯山丘（Perth Hills）Carmel一带园；公开以手作庄园酒与拼盘搭配为主。",
+          "subRegion": "珀斯山丘（Perth Hills）",
+          "style": "珀斯山丘庄园酒"
+        },
+        "story": {
+          "summary": "珀斯山丘Carmel庄园品鉴室；官网Cellar Door页写周五至周日开放（同页另有仅周末表述，宜再确认）。",
+          "timeline": [
+            {
+              "year": "近年",
+              "title": "周末接待",
+              "desc": "品鉴室以周末档为主开放。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入；出行前可发邮件或致电确认当日是否开放。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝庄园酒并配拼盘，价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "拼盘"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "51 Carmel Road, Carmel WA 6076"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0402 354 190；邮箱：anna@hainaultatcarmel.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "官网标题写周五至周日10:00–17:00；正文另写周六、周日。钟点宜再确认，可致电或发邮件确认当日是否开放及具体时段"
+          }
+        ]
+      }
+    },
+    {
+      "title": "奥克欧弗",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Oakover Grounds",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Middle Swan",
+      "postcode": "6056",
+      "info": {
+        "name": "奥克欧弗（Oakover Grounds）",
+        "desc": "Oakover Grounds在天鹅谷（Swan Valley）Middle Swan的Yukich Close。综合庄园含Tasting Lab品鉴室、Barrelhouse餐厅等；可尝Oakover系列酒。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "早餐",
+          "午餐"
+        ],
+        "terroir": {
+          "summary": "天鹅谷（Swan Valley）Middle Swan湖畔庄园；品牌为Oakover Wines，接待点为Oakover Grounds。",
+          "subRegion": "天鹅谷（Swan Valley）",
+          "style": "天鹅谷庄园餐酒"
+        },
+        "story": {
+          "summary": "天鹅谷Yukich Close综合接待点；Grounds官网列Cellar Door与餐饮钟点。网店Contact页另写Closed for service，对外以Grounds页为准并建议出行前确认。",
+          "timeline": [
+            {
+              "year": "2026",
+              "title": "餐饮扩展",
+              "desc": "官网预告Smokehouse等于2026年10月前后陆续开放。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴室与餐厅钟点见官网；婚礼与大型活动另约。出行前可致电确认Tasting Lab是否开放。"
+          },
+          {
+            "label": "品鉴",
+            "text": "Tasting Lab与Cellar Door可尝Oakover酒款，价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "Barrelhouse供应早餐与午餐；Smokehouse周末午餐。厨房结束时间以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "网店政策页写场地不接待宠物（辅助犬规则以当日公示为准）。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "早餐",
+          "午餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "80 Yukich Close, Middle Swan WA 6056"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 6288 8320；邮箱：info@oakovergrounds.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室周三到周日11:00–15:00（Grounds官网）；Barrelhouse早餐周三到周日08:00–11:00、午餐12:00–17:00（厨房约15:00结束）。公众假日关闭。网店Contact另写Closed for service，可致电确认"
+          }
+        ]
+      }
+    },
+    {
+      "title": "深林",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Deep Woods Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Yallingup",
+      "postcode": "6282",
+      "info": {
+        "name": "深林（Deep Woods Estate）",
+        "desc": "Deep Woods Estate在玛格丽特河（Margaret River）Yallingup的Commonage Road。庄园品鉴室每日开放，可尝霞多丽与赤霞珠等庄园系列。",
+        "tags": [
+          "品鉴室",
+          "可持续认证",
+          "赤霞珠",
+          "霞多丽"
+        ],
+        "terroir": {
+          "summary": "庄园在Yallingup Hills山脊，砂砾覆黏土；受印度洋与吉奥格拉夫湾（Geographe Bay）双重海洋影响。公开介绍强调庄园霞多丽与赤霞珠。",
+          "subRegion": "亚林加普丘陵（Yallingup Hills）",
+          "climate": "海洋性影响的地中海气候",
+          "grapes": [
+            "Chardonnay",
+            "Cabernet Sauvignon",
+            "Shiraz"
+          ],
+          "style": "玛格丽特河霞多丽与赤霞珠"
+        },
+        "story": {
+          "summary": "公开资料记约1987年建园；2005年由Fogarty家族收购并重整葡萄园管理。官网写截至2024年葡萄园获Sustainable Winegrowing Australia可持续认证。",
+          "timeline": [
+            {
+              "year": "1987",
+              "title": "建园",
+              "desc": "公开资料记庄园创立于Yallingup Hills一带。"
+            },
+            {
+              "year": "2005",
+              "title": "易主重整",
+              "desc": "Fogarty家族收购后重整葡萄园，转向更低产、更高果质管理。"
+            },
+            {
+              "year": "2024",
+              "title": "可持续认证",
+              "desc": "官网写葡萄园获Sustainable Winegrowing Australia认证。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规可走入；公众假日与关闭日见营业时间卡，出行前可致电或发邮件确认。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴室可尝庄园系列；价与飞行杯数以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "889 Commonage Road, Yallingup WA 6282"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：08 9756 6060；邮箱：cellardoor@deepwoods.wine"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00；关闭日：受难日、澳新军团日、圣诞节、节礼日、元旦。周一遇西澳公众假日仍开放（受难日等上述关闭日除外）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "焰树",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Flametree Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Marybrook",
+      "postcode": "6280",
+      "info": {
+        "name": "焰树（Flametree Wines）",
+        "desc": "Flametree Wines在玛丽布鲁克（Marybrook）Chain Avenue，吉奥格拉夫湾（Geographe Bay）沿岸。海滨式品鉴室每日开放，可尝玛格丽特河系列白红与起泡。",
+        "tags": [
+          "品鉴室",
+          "拼盘",
+          "赤霞珠",
+          "霞多丽"
+        ],
+        "terroir": {
+          "summary": "接待点在Busselton与Dunsborough之间的玛丽布鲁克；酒款以玛格丽特河果源为主，网店可见Wilyabrup、Wallcliffe、Karridale等标示系列。",
+          "subRegion": "玛丽布鲁克（Marybrook）",
+          "grapes": [
+            "Chardonnay",
+            "Cabernet Sauvignon",
+            "Sauvignon Blanc",
+            "Semillon",
+            "Shiraz",
+            "Merlot",
+            "Malbec"
+          ],
+          "style": "玛格丽特河果源餐酒与SRS单园系列"
+        },
+        "story": {
+          "summary": "公开资料记约2007年创立；品鉴室在玛丽布鲁克Chain Avenue，海滩屋风格接待。",
+          "timeline": [
+            {
+              "year": "2007",
+              "title": "创立",
+              "desc": "公开资料记品牌在玛格丽特河一带创立。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规可走入；出行前可致电确认当日是否开放。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝现酿系列；价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "官网写拼盘约10:00–16:00供应，以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "拼盘"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "7 Chain Avenue, Marybrook WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 (0) 8 9756 8577"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00；拼盘约10:00–16:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "费莫伊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Fermoy Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6280",
+      "info": {
+        "name": "费莫伊（Fermoy Estate）",
+        "desc": "Fermoy Estate在玛格丽特河威利亚布鲁普（Wilyabrup）Metricup Road。庄园品鉴室每日开放，可走入或预约，重点在赤霞珠与霞多丽。",
+        "tags": [
+          "品鉴室",
+          "可走入",
+          "携犬",
+          "赤霞珠",
+          "霞多丽"
+        ],
+        "terroir": {
+          "summary": "威利亚布鲁普庄园，砾质壤土覆黏土，距印度洋约4.5公里；公开介绍强调庄园赤霞珠与霞多丽。葡萄园约14公顷，海拔约70–90米。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "climate": "温和地中海气候，海洋影响明显",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Chardonnay"
+          ],
+          "style": "威利亚布鲁普赤霞珠与霞多丽"
+        },
+        "story": {
+          "summary": "1985年建园；公开介绍写现为家族经营新阶段，酿造与葡萄园团队长期协作。品鉴室在Metricup Road，另有庄园住宿由第三方打理。",
+          "timeline": [
+            {
+              "year": "1985",
+              "title": "建园",
+              "desc": "威利亚布鲁普首批葡萄种植。"
+            },
+            {
+              "year": "2014",
+              "title": "团队延续",
+              "desc": "官网写酿酒与葡萄园负责人自约2014年起搭档至今。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可走入，建议预约；6人及以上与旅行团须事先邮件安排。"
+          },
+          {
+            "label": "品鉴",
+            "text": "引导品鉴最多约5款，约45–60分钟；官网写每人15澳元，购酒可抵，以当日公示为准。"
+          },
+          {
+            "label": "携犬",
+            "text": "官网写户外区欢迎牵绳犬只，备水碗。"
+          },
+          {
+            "label": "住宿",
+            "text": "庄园Lodge由Exclusive Escapes代理预订，非品鉴室直接售票。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "携犬",
+          "住宿"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "838 Metricup Road, Wilyabrup WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9778 9015；邮箱：cellardoor@fermoy.com.au（另见friends@fermoy.com.au）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–17:00；关闭日：受难日、圣诞节、节礼日"
+          }
+        ]
+      }
+    },
+    {
+      "title": "窗园",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Windows Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Yallingup",
+      "postcode": "6282",
+      "info": {
+        "name": "窗园（Windows Estate）",
+        "desc": "Windows Estate在玛格丽特河Yallingup的Quininup Road。有机认证小庄园品鉴室，周四至周二固定开放，周三预约。",
+        "tags": [
+          "品鉴室",
+          "有机认证",
+          "预约"
+        ],
+        "terroir": {
+          "summary": "Yallingup小块庄园；公开介绍强调有机与再生耕作、干栽与多地块结构。",
+          "subRegion": "亚林加普（Yallingup）",
+          "style": "有机小产量玛格丽特河酒"
+        },
+        "story": {
+          "summary": "公开资料记约1999年由Chris Davies建园；家族经营，Joanne Davies负责品牌与品鉴室等。庄园获有机认证（公开名录可见Southern Cross证书信息）。",
+          "timeline": [
+            {
+              "year": "1999",
+              "title": "建园",
+              "desc": "公开资料记Chris Davies在Yallingup建园。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周四至周二可按钟点到访；周三须预约。旅游页曾写每日开放，以官网Contact为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝庄园系列；价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "4 Quininup Road, Yallingup WA 6282"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：08 9756 6655；邮箱：cellar@windowsestate.com（贸易另见sales@windowsestate.com）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周二10:00–17:00；周三仅预约。旅游交叉曾写每日，宜以官网为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "木趣",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Woody Nook Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6280",
+      "info": {
+        "name": "木趣（Woody Nook Wines）",
+        "desc": "Woody Nook Wines在威利亚布鲁普Metricup Road。庄园品鉴室与The Nookery咖啡馆同址，每日开放，可尝庄园白红与加强酒。",
+        "tags": [
+          "品鉴室",
+          "咖啡馆",
+          "早餐",
+          "午餐",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "威利亚布鲁普单园；公开介绍写约17公顷葡萄，部分原园不灌溉、手采，品种含赤霞珠、西拉、梅洛、长相思、白诗南、霞多丽、赛美蓉、品丽珠及西班牙品种等。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Shiraz",
+            "Merlot",
+            "Sauvignon Blanc",
+            "Chenin Blanc",
+            "Chardonnay",
+            "Semillon",
+            "Cabernet Franc",
+            "Tempranillo",
+            "Graciano"
+          ],
+          "style": "威利亚布鲁普庄园餐酒"
+        },
+        "story": {
+          "summary": "1978年Gallagher家族购地；1982年首植，1987年首酿。2000年Bailey家族接手经营至今。",
+          "timeline": [
+            {
+              "year": "1978",
+              "title": "购地",
+              "desc": "Jeff与Wynn Gallagher购入现址，筹备建园。"
+            },
+            {
+              "year": "1982",
+              "title": "首植",
+              "desc": "首批插条种植。"
+            },
+            {
+              "year": "1987",
+              "title": "首酿",
+              "desc": "完成首个酿造年份。"
+            },
+            {
+              "year": "2000",
+              "title": "易主",
+              "desc": "Peter与Jane Bailey接手庄园。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规可走入；私人品鉴或酒窖参观须事先邮件或电话，官网写每人约10澳元。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴室与礼品廊同钟点；价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "The Nookery供应早餐与午餐；旅游交叉写早餐约08:30–11:00、午餐约11:30–15:00，以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "咖啡馆",
+          "早餐",
+          "午餐",
+          "礼品店"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "506 Metricup Road, Wilyabrup WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9755 7547；邮箱：info@woodynook.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:00–16:30；关闭日：圣诞节、节礼日、受难日。咖啡馆钟点另见当日公示"
+          }
+        ]
+      }
+    },
+    {
+      "title": "麦亨利",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "McHenry Hohnen",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Witchcliffe",
+      "postcode": "6286",
+      "info": {
+        "name": "麦亨利（McHenry Hohnen）",
+        "desc": "McHenry Hohnen在玛格丽特河Witchcliffe的Bussell Highway。新建品鉴室每日开放，可走入引导品鉴生物动力农法单园酒；同址另有Vintners酒吧。",
+        "tags": [
+          "品鉴室",
+          "生物动力",
+          "可走入",
+          "酒吧"
+        ],
+        "terroir": {
+          "summary": "玛格丽特河多园果源；公开介绍强调生物动力农法与单园表达。Hazel等园有生物动力认证公开报道。",
+          "subRegion": "威奇克利夫（Witchcliffe）",
+          "style": "生物动力农法单园玛格丽特河酒"
+        },
+        "story": {
+          "summary": "公开资料记约2004年由Murray McHenry与David Hohnen创立。Witchcliffe新建品鉴室承载引导品鉴与Vintner's Kitchen小食。",
+          "timeline": [
+            {
+              "year": "2004",
+              "title": "创立",
+              "desc": "公开资料记品牌创立。"
+            },
+            {
+              "year": "2020",
+              "title": "生物动力认证",
+              "desc": "公开报道Hazel's Vineyard等获生物动力认证。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规引导品鉴可走入；私人与团体另约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝现酿与部分窖藏；价以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "Vintner's Kitchen供应时令小食；同址Vintners酒吧钟点与品鉴室不同，见营业时间卡。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "小食"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "10412 Bussell Highway, Witchcliffe WA 6286"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "品鉴室电话：(08) 9757 9600 / +61 (0) 474 783 331；邮箱：cellardoor@mchenryhohnen.com.au（两号均见官网不同页，宜确认）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:30–16:30。Vintners酒吧：周一11:30–16:30，周四至周日11:30至较晚，以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "汤普森",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Thompson Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6284",
+      "info": {
+        "name": "汤普森（Thompson Estate）",
+        "desc": "Thompson Estate在威利亚布鲁普Tom Cullity Drive。桶室风格品鉴室周二至周六开放，建议提前约两日预约。",
+        "tags": [
+          "品鉴室",
+          "预约",
+          "草坪野餐"
+        ],
+        "terroir": {
+          "summary": "威利亚布鲁普Tom Cullity Drive庄园；公开介绍强调桶室品鉴与草坪休憩。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "style": "玛格丽特河庄园餐酒"
+        },
+        "story": {
+          "summary": "威利亚布鲁普Tom Cullity Drive庄园品鉴室；官网鼓励提前预约以安排接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "建议至少提前约两日预约；旅行团与私人品鉴须电话或邮件确认。"
+          },
+          {
+            "label": "品鉴",
+            "text": "官网写约10澳元尝5款（精选系列单尝约5澳元），购酒可退，以当日公示为准。"
+          },
+          {
+            "label": "野餐",
+            "text": "可自带野餐在草坪配酒；杯酒起价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "野餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "299 Tom Cullity Drive, Wilyabrup WA 6284"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9755 6406；邮箱：office@thompsonestate.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周六10:30–16:30；周日、周一关闭"
+          }
+        ]
+      }
+    },
+    {
+      "title": "灰溪",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Ashbrook Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6284",
+      "info": {
+        "name": "灰溪（Ashbrook Estate）",
+        "desc": "Ashbrook Estate在威利亚布鲁普Tom Cullity Drive。庄园品鉴与售酒周一至周六开放，可尝玛格丽特河系列。",
+        "tags": [
+          "品鉴室",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "威利亚布鲁普Tom Cullity Drive庄园；与汤普森等同处经典赤霞珠走廊一带。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "style": "玛格丽特河庄园白红"
+        },
+        "story": {
+          "summary": "威利亚布鲁普长期经营的家族庄园；品鉴销售在Tom Cullity Drive本址。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规开放日可到访；公众假日周末安排见营业时间卡。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝庄园系列；价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "379 Tom Cullity Drive, Wilyabrup WA 6284"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：08 9755 6262；邮箱：ashbrook@ashbrookwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周六11:00–16:00；公众假日周末开周六、周日，周一关。关闭日：受难日、圣诞节、节礼日、元旦"
+          }
+        ]
+      }
+    },
+    {
+      "title": "哈普斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Happs Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Dunsborough",
+      "postcode": "6281",
+      "info": {
+        "name": "哈普斯（Happs Wines）",
+        "desc": "Happs Wines在邓斯伯勒（Dunsborough）Commonage Road。户外自助式品鉴室每日开放，可选试四十余款，同址有Commonage Pottery陶艺廊。",
+        "tags": [
+          "品鉴室",
+          "自助品鉴",
+          "野餐",
+          "陶艺",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "邓斯伯勒／Commonage一带玛格丽特河北端接待点；公开介绍强调品种跨度大，含甜型餐酒、干型红白与加强酒。",
+          "subRegion": "邓斯伯勒（Dunsborough）",
+          "style": "玛格丽特河多风格餐酒与加强酒"
+        },
+        "story": {
+          "summary": "Commonage Road庄园将品鉴、野餐篮与陶艺工作室同场；官网主打户外自助品鉴形式。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "8人以下通常无须预约；8人及以上须预约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "官网写每人15澳元，含四十余款自助试饮；购三瓶或消费满60澳元可抵品鉴费（每人），以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "可自组野餐篮与餐垫，户外或室内食用。"
+          },
+          {
+            "label": "携犬",
+            "text": "官网写欢迎携犬。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "野餐",
+          "陶艺廊",
+          "携犬"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "575 Commonage Road, Dunsborough WA 6281"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9755 3300；邮箱：bookings@happs.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00；关闭日：圣诞节、节礼日、受难日；澳新军团日自12:00开放"
+          }
+        ]
+      }
+    },
+    {
+      "title": "吉尔伯特",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Gilbert Wines",
+      "region": "西澳大利亚州·芒特巴克（Mount Barker）",
+      "town": "Kendenup",
+      "postcode": "6323",
+      "info": {
+        "name": "吉尔伯特（Gilbert Wines）",
+        "desc": "Gilbert Wines在肯德纳普（Kendenup）Albany Highway。家族庄园品鉴室与葡萄酒咖啡馆周五至周一开放，周二至周四预约。",
+        "tags": [
+          "品鉴室",
+          "咖啡馆",
+          "家族经营",
+          "雷司令",
+          "携犬"
+        ],
+        "terroir": {
+          "summary": "芒特巴克（Mount Barker）子产区家族园约24英亩；公开介绍强调雷司令、西拉、霞多丽与赤霞珠。",
+          "subRegion": "芒特巴克（Mount Barker）",
+          "grapes": [
+            "Riesling",
+            "Shiraz",
+            "Chardonnay",
+            "Cabernet Sauvignon"
+          ],
+          "style": "大南部冷凉气候雷司令与红白"
+        },
+        "story": {
+          "summary": "1985年Jim与Bev Gilbert首植；1990年在旧苹果包装棚开设品鉴室，2003年扩建葡萄酒咖啡馆。第四代Clinton、Matthew等参与经营。",
+          "timeline": [
+            {
+              "year": "1985",
+              "title": "首植",
+              "desc": "Jim与Bev Gilbert在家族农场种植葡萄。"
+            },
+            {
+              "year": "1990",
+              "title": "品鉴室",
+              "desc": "旧苹果包装棚改建为品鉴室。"
+            },
+            {
+              "year": "2003",
+              "title": "咖啡馆",
+              "desc": "品鉴室扩建葡萄酒咖啡馆。"
+            },
+            {
+              "year": "2014",
+              "title": "第四代",
+              "desc": "Clinton与Matthew等加入家族经营。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周五至周一可按钟点到访；周二至周四须电话或邮件预约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝庄园系列；另有奶酪、巧克力等体验，须预约。"
+          },
+          {
+            "label": "用餐",
+            "text": "葡萄酒咖啡馆周五至周一与品鉴室同钟点；可自组拼盘或野餐。"
+          },
+          {
+            "label": "携犬",
+            "text": "官网写宠物友好，庭院与走廊可坐席品鉴。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "咖啡馆",
+          "携犬"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "30138 Albany Highway, Kendenup WA 6323"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：1800 708 110；邮箱：info@gilbertwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周一10:00–17:00；周二至周四仅预约"
+          }
+        ]
+      }
+    },
+    {
+      "title": "德托斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "DeiTos Vineyard Wines",
+      "region": "西澳大利亚州·曼吉马普（Manjimup）",
+      "town": "Manjimup",
+      "postcode": "6258",
+      "info": {
+        "name": "德托斯（DeiTos Vineyard Wines）",
+        "desc": "DeiTos Vineyard Wines在曼吉马普（Manjimup）Towie Road。家族葡萄园品鉴室每日开放，可尝南部森林冷凉气候酒款。",
+        "tags": [
+          "品鉴室",
+          "家族经营",
+          "有机理念"
+        ],
+        "terroir": {
+          "summary": "南部森林（Southern Forests）曼吉马普一带；协会介绍强调有机理念与少干预酿造，黑皮诺等为常见提及品种。",
+          "subRegion": "南部森林（Southern Forests）",
+          "grapes": [
+            "Pinot Noir"
+          ],
+          "style": "南部森林冷凉气候庄园酒"
+        },
+        "story": {
+          "summary": "公开资料记Fabio与Katrina DeiTos约1996年首植；2023年开设品鉴室，协会写每日开放。",
+          "timeline": [
+            {
+              "year": "1996",
+              "title": "首植",
+              "desc": "家族在曼吉马普一带种植葡萄。"
+            },
+            {
+              "year": "2023",
+              "title": "品鉴室",
+              "desc": "开设庄园品鉴室接待访客。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "协会与地方旅游写每日开放；官网网店页信息有限，出行前可致电确认。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝庄园系列；价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "41 Towie Road, Manjimup WA 6258"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0427 389 305"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:30（南部森林协会与地方旅游交叉）；官网网店页未列完整钟点，可致电确认"
+          }
+        ]
+      }
+    },
+    {
+      "title": "惠彻岭",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Whicher Ridge",
+      "region": "西澳大利亚州·吉奥格拉夫（Geographe）",
+      "town": "Chapman Hill",
+      "postcode": "6280",
+      "info": {
+        "name": "惠彻岭（Whicher Ridge）",
+        "desc": "Whicher Ridge在吉奥格拉夫（Geographe）Chapman Hill的Chapman Hill East Road。庄园品鉴室与感官花园周三至周日开放，中午起常规品鉴。",
+        "tags": [
+          "品鉴室",
+          "感官花园",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "惠彻岭（Whicher Range）砾质含铁砂壤；庄园自种长相思、维欧尼、小维多、马尔贝克、慕合怀特、赤霞珠等，并取玛格丽特河与大南部合约果。",
+          "subRegion": "查普曼希尔（Chapman Hill）",
+          "grapes": [
+            "Sauvignon Blanc",
+            "Viognier",
+            "Petit Verdot",
+            "Malbec",
+            "Mourvèdre",
+            "Cabernet Sauvignon",
+            "Shiraz",
+            "Chardonnay",
+            "Semillon"
+          ],
+          "style": "吉奥格拉夫庄园酒，兼玛格丽特河与大南部果源"
+        },
+        "story": {
+          "summary": "Cathy与Neil Howard约2003年觅地建园，2008年首发Whicher Ridge品牌。酿造强调手作与少添加，葡萄园侧走可持续生物管理。",
+          "timeline": [
+            {
+              "year": "2003",
+              "title": "觅地建园",
+              "desc": "在Chapman Hill惠彻岭一带购地种植。"
+            },
+            {
+              "year": "2008",
+              "title": "首发",
+              "desc": "以Whicher Ridge品牌发布首批酒款。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可预约体验时段；常规品鉴见营业时间卡。出行前可短信或邮件确认。"
+          },
+          {
+            "label": "品鉴",
+            "text": "中午起常规品鉴；上午多为可预约体验，价以当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "庄园有与Heyscape合作的小型小屋，另约。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "感官花园",
+          "住宿"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "200 Chapman Hill East Road, Chapman Hill WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0448 531 399；邮箱：wine@whicherridge.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日；常规品鉴12:00–17:00。可预约体验时段官网Contact一处写10:00–12:00、另一处写09:00–12:00，宜确认"
+          }
+        ]
+      }
+    },
+    {
+      "title": "哈维河",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Harvey River Estate",
+      "region": "西澳大利亚州·吉奥格拉夫（Geographe）",
+      "town": "Harvey",
+      "postcode": "6220",
+      "info": {
+        "name": "哈维河（Harvey River Estate）",
+        "desc": "Harvey River Estate在哈维（Harvey）Third Street。庄园品鉴室周五至周日开放，可尝吉奥格拉夫一带酒款；场内另有The Big Orange观景点。",
+        "tags": [
+          "品鉴室",
+          "礼品店",
+          "无障碍"
+        ],
+        "terroir": {
+          "summary": "吉奥格拉夫产区哈维镇郊庄园；公开介绍强调区域果源与本地酒款品鉴。",
+          "subRegion": "哈维（Harvey）",
+          "style": "吉奥格拉夫区域餐酒"
+        },
+        "story": {
+          "summary": "哈维Third Street庄园品鉴室；同品牌在镇内Uduc Road另有GeoVino酒吧（非本条主址）。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "6人及以上须电话预约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝并购买区域酒款；价以当日公示为准。"
+          },
+          {
+            "label": "其他",
+            "text": "可登The Big Orange了解区域果园史；礼品店售本地食品与手作。镇内GeoVino酒吧为另一地址。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "礼品店",
+          "无障碍通道"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "183 Third Street, Harvey WA 6220"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：08 9729 1275（预约）；另见+61 8 9729 2588 / cellardoor@harveyriver.com.au（Visit页并列，宜确认）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室周五至周日10:00–15:00。镇内GeoVino酒吧：周三至周四10:00–18:00，周五12:00–20:00，周六11:00–17:00（另一地址）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "曼顿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Mandoon Estate",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Caversham",
+      "postcode": "6055",
+      "info": {
+        "name": "曼顿（Mandoon Estate）",
+        "desc": "Mandoon Estate在天鹅谷（Swan Valley）Caversham的Harris Road。综合庄园含品鉴室、餐厅、自酿啤与住宿；品鉴室每日开放，可尝天鹅谷与西澳其他产区果源酒。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "住宿",
+          "自酿啤"
+        ],
+        "terroir": {
+          "summary": "天鹅谷Caversham综合庄园；公开介绍写酿造覆盖天鹅谷低产老园与西澳其他产区果源。场内历史葡萄园公开介绍可追溯至约1895年植株。",
+          "subRegion": "天鹅谷（Swan Valley）",
+          "style": "天鹅谷与西澳多产区果源餐酒"
+        },
+        "story": {
+          "summary": "2008年Erceg家族创立；Noongar语mandoon意为「多树之地」。综合接待含Wild Swan餐厅、Homestead Brewery、Maya Maya酒店等，本条以葡萄酒品鉴室为主。",
+          "timeline": [
+            {
+              "year": "1895",
+              "title": "历史植株",
+              "desc": "旅游介绍写场内历史葡萄园可追溯至约1895年种植。"
+            },
+            {
+              "year": "2008",
+              "title": "创立庄园",
+              "desc": "Erceg家族创立Mandoon Estate综合接待点。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴室常规可到访；团体与Wine Immersion等体验另约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝Mandoon系列；价与体验以当日公示为准。"
+          },
+          {
+            "label": "用餐",
+            "text": "Wild Swan等餐厅与The Llawn啤酒花园钟点各异，以各点公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "Maya Maya精品酒店在庄园内，另订。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "住宿",
+          "自酿啤"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "10 Harris Road, Caversham WA 6055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 6279 0500；邮箱：hello@mandoonestate.com.au / cellardoor@mandoonestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:00–17:00；圣诞节关闭。其他餐饮住宿点钟点另查"
+          }
+        ]
+      }
+    },
+    {
+      "title": "费伯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Faber Vineyard",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Baskerville",
+      "postcode": "6056",
+      "info": {
+        "name": "费伯（Faber Vineyard）",
+        "desc": "Faber Vineyard在天鹅谷Baskerville的Haddrill Road。Wine Studio品鉴室周五至周日开放，可坐席品鉴与杯售。",
+        "tags": [
+          "品鉴室",
+          "杯售",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "天鹅谷Baskerville酒庄；公开介绍强调现场品鉴现酿、杯售与整箱配送。",
+          "subRegion": "巴斯克维尔（Baskerville）",
+          "style": "天鹅谷庄园餐酒"
+        },
+        "story": {
+          "summary": "Baskerville Haddrill Road的Wine Studio接待点；周五至周日固定开放，其他日子可致电看是否有人在园内接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规开放日可到访；团体建议先电话。官网写不接待喧闹派对式团体。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有意购酒者通常免品鉴费；团体可能收费，以沟通为准。可杯售或整瓶现场饮用。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "官网写整箱或混箱可免费送货到家，以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "杯售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "233 Haddrill Road, Baskerville WA 6056"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：08 9296 0209 / 0480 465 755；邮箱：john@fabervineyard.com.au / info@fabervineyard.com.au（同页两套写法，宜确认）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周日11:00–16:00；其他日子可致电询问是否可接待"
+          }
+        ]
+      }
+    },
+    {
+      "title": "麦茨田",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "MyattsField Vineyards",
+      "region": "西澳大利亚州·珀斯山丘（Perth Hills）",
+      "town": "Carmel",
+      "postcode": "6076",
+      "info": {
+        "name": "麦茨田（MyattsField Vineyards）",
+        "desc": "MyattsField Vineyards在珀斯山丘（Perth Hills）Carmel的Union Road，比克利谷（Bickley Valley）。品鉴室周五至周日开放，可尝杯售与瓶售。",
+        "tags": [
+          "品鉴室",
+          "杯售",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "珀斯山丘比克利谷Carmel；公开介绍为家族庄园，周末品鉴接待。",
+          "subRegion": "比克利谷（Bickley Valley）",
+          "style": "珀斯山丘庄园餐酒"
+        },
+        "story": {
+          "summary": "公开资料记约1997年由Josh与Rachael Davenport创立；约2006年完成酿造与品鉴设施。",
+          "timeline": [
+            {
+              "year": "1997",
+              "title": "创立",
+              "desc": "公开资料记Davenport家族在比克利谷建园。"
+            },
+            {
+              "year": "2006",
+              "title": "设施落成",
+              "desc": "公开资料记酿造与品鉴设施约于此时完成。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "个人可按周末钟点到访；团体与巴士须提前预约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品鉴、瓶售与杯售；价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "杯售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Union Road, Carmel WA 6076"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9293 5567"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周日11:00–17:00；公众假日关闭"
+          }
+        ]
+      }
+    },
+    {
+      "title": "克雷达罗",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Credaro Family Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Yallingup",
+      "postcode": "6282",
+      "info": {
+        "name": "克雷达罗（Credaro Family Estate）",
+        "desc": "Credaro Family Estate在玛格丽特河（Margaret River）Yallingup的Caves Road。托斯卡纳风格品鉴室每日开放，可尝赤霞珠、霞多丽与意大利品种Ereditá系列。",
+        "tags": [
+          "品鉴室",
+          "赤霞珠",
+          "霞多丽",
+          "意大利品种"
+        ],
+        "terroir": {
+          "summary": "接待点在Yallingup俯瞰Wildwood Valley；家族在Carbunup River、Treeton、Yallingup与Wilyabrup等地经营多块葡萄园，果源按园块选优入瓶。",
+          "subRegion": "亚林加普（Yallingup）",
+          "climate": "海洋性影响的地中海气候",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Chardonnay"
+          ],
+          "style": "玛格丽特河赤霞珠与霞多丽，兼意大利品种系列"
+        },
+        "story": {
+          "summary": "官网记Credaro家族约1922年自意大利迁入玛格丽特河一带；现为四代农耕酿酒，Yallingup设庄园品鉴室。",
+          "timeline": [
+            {
+              "year": "1922",
+              "title": "定居植藤",
+              "desc": "官网写家族在玛格丽特河一带种植Fragola等早期藤蔓。"
+            },
+            {
+              "year": "近年",
+              "title": "Yallingup品鉴室",
+              "desc": "在Caves Road开设面向访客的庄园品鉴室，接待每日固定钟点。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规可走入；团体与婚礼另询。出行前可致电确认公众假日是否开放。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可尝现行系列与Ereditá意大利品种；价与飞行杯数以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2715 Caves Road, Yallingup WA 6282"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9756 6520；邮箱：info@credaro.au（旅游页交叉）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:30–17:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "弗雷泽加洛普",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Fraser Gallop Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6285",
+      "info": {
+        "name": "弗雷泽加洛普（Fraser Gallop Estate）",
+        "desc": "Fraser Gallop Estate在玛格丽特河Wilyabrup的Metricup Road。庄园品鉴室每日开放，可尝Parterre与旗舰Palladian等系列。",
+        "tags": [
+          "品鉴室",
+          "葡萄园游览",
+          "赤霞珠",
+          "霞多丽"
+        ],
+        "terroir": {
+          "summary": "单园庄园在威利亚布鲁普（Wilyabrup）；公开介绍以霞多丽与赤霞珠为主线，Parterre与Palladian为常用系列名。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "climate": "海洋性影响的地中海气候",
+          "grapes": [
+            "Chardonnay",
+            "Cabernet Sauvignon"
+          ],
+          "style": "单园霞多丽与赤霞珠"
+        },
+        "story": {
+          "summary": "公开资料记约1999年在Wilyabrup建园；品鉴室之外另有需预约的葡萄园与桶房体验。",
+          "timeline": [
+            {
+              "year": "1999",
+              "title": "建园",
+              "desc": "公开资料记庄园在Wilyabrup创立并开始种植。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规品鉴多可走入，忙季建议预约；葡萄园体验与桶房品鉴须至少提前48小时预订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "官网写品鉴费约20澳元/人，购酒可抵；价以当日公示为准。部分公众假日关闭，宜先致电。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "预约游览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "493 Metricup Road, Wilyabrup WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：08 9755 7553；邮箱：info@frasergallopestate.com.au；团体亦可cellardoor@frasergallopestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–16:00；部分公众假日关闭，出行前宜致电确认"
+          }
+        ]
+      }
+    },
+    {
+      "title": "伦顿布雷",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Lenton Brae",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6280",
+      "info": {
+        "name": "伦顿布雷（Lenton Brae）",
+        "desc": "Lenton Brae在玛格丽特河Wilyabrup的Caves Road。夯土建筑品鉴室每日开放，可自选飞行并搭配店内熟食拼盘。",
+        "tags": [
+          "品鉴室",
+          "熟食拼盘",
+          "亲子友好",
+          "犬只友好"
+        ],
+        "terroir": {
+          "summary": "庄园在威利亚布鲁普丘陵；公开介绍称年压榨量约150吨、年产约1.5万箱，以区域白红餐酒为主。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "climate": "海洋性影响的地中海气候",
+          "style": "玛格丽特河白红餐酒与混酿"
+        },
+        "story": {
+          "summary": "公开资料记约1982年由Tomlinson家族建园，为玛格丽特河较早一批家族酒庄之一；品鉴室可走入，六人以上团体建议预约。",
+          "timeline": [
+            {
+              "year": "1982",
+              "title": "建园",
+              "desc": "公开资料记Bruce与Jeanette Tomlinson在Wilyabrup建园。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规品鉴无需预约；六人及以上团体请先联系。犬只可牵绳入园。"
+          },
+          {
+            "label": "餐饮",
+            "text": "品鉴室内有熟食柜台，可自组芝士与冷切拼盘；价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "熟食拼盘"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "3887 Caves Road, Wilyabrup WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9755 6255；邮箱：cd@lentonbrae.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00；关闭日：圣诞节、澳新军团日、受难日"
+          }
+        ]
+      }
+    },
+    {
+      "title": "杜松",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Juniper Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Cowaramup",
+      "postcode": "6284",
+      "info": {
+        "name": "杜松（Juniper Estate）",
+        "desc": "Juniper Estate在玛格丽特河Cowaramup的Tom Cullity Drive，临Wilyabrup Brook。品鉴室周二至周日开放，可尝现行酒与博物馆陈年款。",
+        "tags": [
+          "品鉴室",
+          "博物馆酒",
+          "草坪",
+          "犬只友好"
+        ],
+        "terroir": {
+          "summary": "庄园在威利亚布鲁普溪旁；公开介绍写园内有约1973年种植的威利亚布鲁普老藤，接待点面向草坪与花园。",
+          "subRegion": "威利亚布鲁普（Wilyabrup）",
+          "climate": "海洋性影响的地中海气候",
+          "style": "玛格丽特河现行酒与陈年博物馆款"
+        },
+        "story": {
+          "summary": "庄园在Tom Cullity Drive、Wilyabrup Brook一侧接待；官网冬令钟点写周二至周五11:00–17:00、周六周日10:00–17:00，周一休息。",
+          "timeline": [
+            {
+              "year": "1973",
+              "title": "老藤纪年",
+              "desc": "官网写庄园旁威利亚布鲁普葡萄园约1973年种植。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规可走入；超过六人的旅行团请发邮件至cellardoor@juniperestate.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "官网写尝五款约10澳元；另有博物馆酒可购杯或瓶，价以当日公示为准。犬只可牵绳在花园活动。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "拼盘"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "98 Tom Cullity Drive, Cowaramup WA 6284"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9755 9000；邮箱：hello@juniperestate.com.au；团体预订：cellardoor@juniperestate.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "冬令：周二至周五11:00–17:00，周六至周日10:00–17:00，周一休息；关闭日：受难日、圣诞节、节礼日、元旦（季节钟点宜再核）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "哈默林湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hamelin Bay Wines",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Karridale",
+      "postcode": "6288",
+      "info": {
+        "name": "哈默林湾（Hamelin Bay Wines）",
+        "desc": "Hamelin Bay Wines在玛格丽特河南段Karridale的McDonald Road。品鉴室与餐厅俯瞰葡萄园与湖面，每日开放品鉴。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "单园",
+          "卡里达莱"
+        ],
+        "terroir": {
+          "summary": "庄园在卡里达莱（Karridale）北向山脊，砾质壤土与卡里林壤并存；公开介绍写白葡萄偏东向凉爽坡、红葡萄在品鉴室下方北向坡。",
+          "subRegion": "卡里达莱（Karridale）",
+          "climate": "偏凉的海洋性微气候",
+          "style": "卡里达莱单园小批量白红"
+        },
+        "story": {
+          "summary": "公开资料记约1992年在Karridale建园；旅游交叉写品鉴室每日开放，餐厅另有午市时段。",
+          "timeline": [
+            {
+              "year": "1992",
+              "title": "建园",
+              "desc": "公开资料记庄园在玛格丽特河南段Karridale创立。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规品鉴可走入；餐厅座位建议预约。官网抓取偶发超时，出行前宜致电。"
+          },
+          {
+            "label": "餐饮",
+            "text": "旅游交叉写餐厅午市时段；具体星期与收档以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "199 McDonald Road, Karridale WA 6288"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9758 6779；邮箱：admin@hbwines.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "旅游页写每日10:30–16:45；部分名录写至16:30——草案采旅游页，宜再核"
+          }
+        ]
+      }
+    },
+    {
+      "title": "阿拉维纳",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Aravina Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Yallingup",
+      "postcode": "6282",
+      "info": {
+        "name": "阿拉维纳（Aravina Estate）",
+        "desc": "Aravina Estate在玛格丽特河Yallingup的Thornton Road。品鉴室每日开放，同址有餐厅与住宿，可尝庄园酒款。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "住宿"
+        ],
+        "terroir": {
+          "summary": "接待综合体在Yallingup Thornton Road；公开页面以庄园酒与餐饮住宿并列为卖点，葡萄园细节在已读页较少。",
+          "subRegion": "亚林加普（Yallingup）",
+          "climate": "海洋性影响的地中海气候",
+          "style": "玛格丽特河庄园餐酒"
+        },
+        "story": {
+          "summary": "庄园在Yallingup以酒庄、餐厅与场地接待为主；官网写品鉴室每日11:00–17:00，圣诞节与节礼日关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "餐厅与大型团体建议致电预订；品鉴室常规可走入。场地不接待犬只。"
+          },
+          {
+            "label": "餐饮",
+            "text": "Open Hours页写餐厅每日；Contact页写餐厅周三至周日——对外以电话确认为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "住宿"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "61 Thornton Road, Yallingup WA 6282"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9750 1111；邮箱：info@aravinaestate.com；品鉴室：cellardoor@aravinaestate.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日11:00–17:00；关闭日：圣诞节、节礼日；公众假日另有附加费说明"
+          }
+        ]
+      }
+    },
+    {
+      "title": "秋千园",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Swings & Roundabouts",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Yallingup",
+      "postcode": "6282",
+      "info": {
+        "name": "秋千园（Swings & Roundabouts）",
+        "desc": "Swings & Roundabouts在玛格丽特河Yallingup的Caves Road。庄园品鉴室与厨房每日开放，草坪与游乐设施适合亲子停留。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "亲子友好",
+          "犬只友好"
+        ],
+        "terroir": {
+          "summary": "主接待点在Yallingup Caves Road丘陵；玛格丽特河镇上另有第二点（Bussell Hwy），本条只写Yallingup庄园街址。",
+          "subRegion": "亚林加普（Yallingup）",
+          "climate": "海洋性影响的地中海气候",
+          "style": "玛格丽特河易饮混酿与小批量款"
+        },
+        "story": {
+          "summary": "品牌以Yallingup庄园草坪、秋千与餐酒体验闻名；镇上另设晚间向接待点，勿与庄园品鉴室钟点混淆。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "Yallingup点常规可走入用餐与品鉴；大型长桌与婚宴另询。场地接受犬只。"
+          },
+          {
+            "label": "双门店",
+            "text": "玛格丽特河镇85 Bussell Hwy另有晚间向门店；本条营业时间仅指Yallingup庄园。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2807 Caves Road, Yallingup WA 6282"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：+61 8 9756 6640；行政/订单：orders@swings.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "Yallingup：场地与品鉴室每日11:00–17:00，厨房11:00–16:00；无现金，刷卡"
+          }
+        ]
+      }
+    },
+    {
+      "title": "风舞",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Windance Estate",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Yallingup",
+      "postcode": "6282",
+      "info": {
+        "name": "风舞（Windance Estate）",
+        "desc": "Windance Estate在玛格丽特河Yallingup的Caves Road。家族精品庄品鉴室每日开放，可个人化导览酒款并选购熟食。",
+        "tags": [
+          "品鉴室",
+          "家族经营",
+          "熟食"
+        ],
+        "terroir": {
+          "summary": "庄园在Yallingup海滩以南约五公里的Caves Road北段；公开介绍强调俯瞰自家葡萄园的品鉴视野。",
+          "subRegion": "亚林加普（Yallingup）",
+          "climate": "海洋性影响的地中海气候",
+          "style": "玛格丽特河北段精品餐酒"
+        },
+        "story": {
+          "summary": "旅游交叉写约1998年由Drew与Rosemary Brent-White创立；2016年启用新的品鉴室空间。",
+          "timeline": [
+            {
+              "year": "1998",
+              "title": "创立",
+              "desc": "公开资料记Brent-White家族在Yallingup建庄。"
+            },
+            {
+              "year": "2016",
+              "title": "新品鉴室",
+              "desc": "官网写新的品鉴室启用，含大型吧台、儿童活动区与户外座位。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "六人以上团体须预约；询价与订位发邮件至wine@windance.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可个人化导览酒款；熟食可堂食或外带，价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2764 Caves Road, Yallingup WA 6282"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：08 9755 2293；邮箱：wine@windance.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "橄榄园",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Olive Farm Wines",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Millendon",
+      "postcode": "6056",
+      "info": {
+        "name": "橄榄园（Olive Farm Wines）",
+        "desc": "Olive Farm Wines在天鹅谷（Swan Valley）Millendon的Great Northern Highway。西澳历史最久酒庄之一，品鉴室可尝起泡、白红与加强酒。",
+        "tags": [
+          "品鉴室",
+          "加强酒",
+          "家族经营",
+          "葡萄园游览"
+        ],
+        "terroir": {
+          "summary": "庄园在Millendon；旅游交叉强调果源百分之百天鹅谷自有，品种与酒款风格跨度大，含加强酒。",
+          "subRegion": "米伦登（Millendon）",
+          "climate": "温暖的河谷气候",
+          "style": "天鹅谷餐酒、起泡与加强酒"
+        },
+        "story": {
+          "summary": "旅游交叉写第四代酿酒人Anthony Yurisich经营，并称其为西澳最古老酒庄之一；同址Tapas Bar由第三方管理。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规可走入；约90分钟园内导览须预约，旅游页写每日10:00场次。"
+          },
+          {
+            "label": "关闭日",
+            "text": "旅游页写圣诞节、节礼日、元旦、受难日关闭；其余公众假日宜先确认。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "预约游览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "920 Great Northern Highway, Millendon WA 6056"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0484 374 029；邮箱：info@olivefarm.com.au（旅游页；地图广告另见座机交叉）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五11:00–16:00，周六至周日11:00–17:00（天鹅谷旅游页）；部分印刷指南写每日10:00–16:00——宜再核"
+          }
+        ]
+      }
+    },
+    {
+      "title": "皮内利",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Pinelli Estate",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Caversham",
+      "postcode": "6055",
+      "info": {
+        "name": "皮内利（Pinelli Estate）",
+        "desc": "Pinelli Estate在天鹅谷Caversham。家族酒庄品鉴室每日开放，可尝白红、甜酒与加强酒；同品牌意大利餐厅在Benara Road另址。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "家族经营",
+          "加强酒"
+        ],
+        "terroir": {
+          "summary": "接待在Caversham；公开介绍以多代家族酿造的天鹅谷餐酒与加强酒为主，露台区有老藤遮荫。",
+          "climate": "温暖的河谷气候",
+          "style": "天鹅谷白红、甜型与加强酒"
+        },
+        "story": {
+          "summary": "官网写约1980年代起在天鹅谷经营；餐厅与品鉴室地址在页面中分开列出，勿混用电话。",
+          "timeline": [
+            {
+              "year": "1980s",
+              "title": "建庄",
+              "desc": "官网写家族自1980年代起在天鹅谷经营酒庄。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "双地址",
+            "text": "官网Cellar Door页写品鉴室在30 Bennett Street；餐厅在114 Benara Road。十人以上团体品鉴须预约。"
+          },
+          {
+            "label": "钟点",
+            "text": "同页多处钟点表述不完全一致（见营业时间卡），出行前宜致电品鉴室确认。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "品鉴室：30 Bennett Street, Caversham WA 6055（餐厅另址114 Benara Road）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "品鉴室电话：(08) 9279 6818；邮箱：info@pinelliwines.com.au；餐厅订位：(08) 9377 7733"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "页眉写周一至周五09:00–17:00、周末10:00–16:00；正文另写每日约10:00–16:00/17:00——草案并列，宜致电确认"
+          }
+        ]
+      }
+    },
+    {
+      "title": "尼古拉",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Nikola Estate",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Middle Swan",
+      "postcode": "6056",
+      "info": {
+        "name": "尼古拉（Nikola Estate）",
+        "desc": "Nikola Estate在天鹅谷Middle Swan的Dale Road。品鉴室每日开放，同址有Woodcutters餐厅，可尝庄园霞多丽、赤霞珠混酿等。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "历史藤蔓"
+        ],
+        "terroir": {
+          "summary": "庄园在Middle Swan Dale Road；官网另有Houghton Estate相关页面，指用历史藤蔓果源酿造，接待品牌为Nikola。",
+          "climate": "温暖的河谷气候",
+          "grapes": [
+            "Chardonnay",
+            "Cabernet Sauvignon",
+            "Malbec",
+            "Chenin Blanc"
+          ],
+          "style": "天鹅谷庄园白红与起泡"
+        },
+        "story": {
+          "summary": "公开资料记Yukich家族约2019年创立Nikola品牌，接待点在Dale Road；与历史上Houghton天鹅谷园地有关联，但本条按现行Nikola品鉴室收录。",
+          "timeline": [
+            {
+              "year": "2019",
+              "title": "品牌创立",
+              "desc": "公开资料记Nikola Estate品牌创立并开放接待。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴室常规可走入；餐厅Woodcutters周三至周日，订位另询。"
+          },
+          {
+            "label": "品牌关系",
+            "text": "勿与已易主的Houghton旧天鹅谷品牌门店混淆；本条仅写Nikola现行Dale Road街址。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "148 Dale Road, Middle Swan WA 6056"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "品鉴室电话：(08) 9374 8050；餐厅电话：6146 4501；邮箱：Bookings@nikolaestate.com（餐厅）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日10:00–17:00；餐厅周三至周日10:00–17:00（周一周二餐厅休息）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "上游",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Upper Reach Winery",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Baskerville",
+      "postcode": "6056",
+      "info": {
+        "name": "上游（Upper Reach Winery）",
+        "desc": "Upper Reach Winery在天鹅谷Baskerville的Memorial Avenue。品鉴室每日开放，同址有餐厅与周末披萨吧。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "披萨"
+        ],
+        "terroir": {
+          "summary": "庄园在Baskerville Memorial Avenue一带；公开页面以河谷接待与餐酒体验为主，完整品种表在已读页未列全。",
+          "climate": "温暖的河谷气候",
+          "style": "天鹅谷餐酒"
+        },
+        "story": {
+          "summary": "家族经营的天鹅谷酒庄，距珀斯约二十五分钟车程；品鉴室每日11:00–17:00。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "品鉴可走入；餐厅午餐周三至周日，周末另有TreeHouse披萨吧，订位走餐厅渠道。"
+          },
+          {
+            "label": "关闭日",
+            "text": "旅游交叉多写圣诞节、元旦关闭；出行前可致电确认。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "77 Memorial Avenue, Baskerville WA 6056"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9296 0078；邮箱：info@upperreach.com.au；餐厅：restaurant@upperreach.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室每日11:00–17:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "兰卡斯特",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Lancaster Wines",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "West Swan",
+      "postcode": "6055",
+      "info": {
+        "name": "兰卡斯特（Lancaster Wines）",
+        "desc": "Lancaster Wines在天鹅谷West Swan的West Swan Road。户外品鉴棚每日开放，可在葡萄园中尝白红、起泡与甜型设拉子。",
+        "tags": [
+          "品鉴室",
+          "户外品鉴",
+          "老藤设拉子"
+        ],
+        "terroir": {
+          "summary": "接待点设在葡萄园中央的户外品鉴棚；旅游交叉提到可用谷内较老的设拉子藤酿造的酒款。",
+          "climate": "温暖的河谷气候",
+          "grapes": [
+            "Shiraz"
+          ],
+          "style": "天鹅谷餐酒、起泡与甜型红"
+        },
+        "story": {
+          "summary": "以葡萄园中的户外品鉴棚接待走入访客；旅游页写除受难日与圣诞节外每日开放。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规可走入；旅行团须预约。周末或有生蚝等加餐，以当日供应为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "旅游交叉写免费品鉴；杯售与拼盘另计，价以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "5228 West Swan Road, West Swan WA 6055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9250 6461；邮箱：lancasterwines@iinet.net.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00；关闭日：受难日、圣诞节"
+          }
+        ]
+      }
+    },
+    {
+      "title": "西特拉",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sittella Winery",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Herne Hill",
+      "postcode": "6056",
+      "info": {
+        "name": "西特拉（Sittella Winery）",
+        "desc": "Sittella Winery在天鹅谷Herne Hill的Barrett Street。独立品鉴室周二至周日开放，可预约园内游览并搭配芝士拼盘。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "葡萄园游览"
+        ],
+        "terroir": {
+          "summary": "庄园在Herne Hill Barrett Street；公开介绍以河谷餐酒与餐厅露台接待为主，完整品种表在已读页未列全。",
+          "climate": "温暖的河谷气候",
+          "style": "天鹅谷餐酒"
+        },
+        "story": {
+          "summary": "官网写约2001年自餐厅区域独立出品鉴室；现可走入导览品鉴，十人以上须提前告知。",
+          "timeline": [
+            {
+              "year": "2001",
+              "title": "独立品鉴室",
+              "desc": "官网写专用品鉴室自餐厅区域独立开放。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "常规可走入；十人以上请发邮件或致电。园内游览+品鉴+芝士板须另订。"
+          },
+          {
+            "label": "无障碍",
+            "text": "官网写餐厅与品鉴室均可轮椅坡道进入。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "预约游览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "100 Barrett Street, Herne Hill WA 6056"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：08 9296 2600；品鉴：sales@sittella.com.au；总机：info@sittella.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室周二至周日10:00–16:00；餐厅自11:30起（周一休息）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "穆巴基",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Moombaki Wines",
+      "region": "西澳大利亚州·丹麦（Denmark）",
+      "town": "Kentdale",
+      "postcode": "6333",
+      "info": {
+        "name": "穆巴基（Moombaki Wines）",
+        "desc": "Moombaki Wines在大南部丹麦（Denmark）与沃波尔（Walpole）之间的Kentdale，Parker Road。小型家族庄品鉴室周五至周二开放，可尝庄园赤霞珠、设拉子与霞多丽等。",
+        "tags": [
+          "品鉴室",
+          "家族经营",
+          "艺术",
+          "犬只友好"
+        ],
+        "terroir": {
+          "summary": "葡萄园在Kent River一带北向缓坡、砾质土壤；公开介绍写低产手采，品种含赤霞珠、设拉子、品丽珠、马尔贝克与霞多丽。",
+          "subRegion": "肯特戴尔（Kentdale）",
+          "climate": "大南部凉爽气候",
+          "grapes": [
+            "Cabernet Sauvignon",
+            "Shiraz",
+            "Cabernet Franc",
+            "Malbec",
+            "Chardonnay"
+          ],
+          "style": "凉爽气候庄园红与霞多丽"
+        },
+        "story": {
+          "summary": "公开资料记约1997年由David Britten与Melissa Boughey创立；品鉴室兼售当地艺术与木作。",
+          "timeline": [
+            {
+              "year": "1997",
+              "title": "创立",
+              "desc": "公开资料记家族在Kentdale一带建园酿酒。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周五至周二可走入；淡季偶发关闭，官网建议发短信确认。房车回转空间不足。"
+          },
+          {
+            "label": "品鉴",
+            "text": "官网写品鉴免费；犬只可牵绳同行。学校假期（除冬季）或扩至七日，以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "341 Parker Road, Kentdale via Denmark WA 6333"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "手机：0427 798 425；邮箱：info@moombaki.com；执照页另见座机08 9840 8006"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周二11:00–17:00（周三周四休息）；学校假期（除冬季）或每日11:00–17:00；圣诞节、节礼日关闭；2026-09-01至14官网曾示关闭段——出行前宜再核"
+          }
+        ]
+      }
+    },
+    {
+      "title": "栗树园",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Chestnut Grove",
+      "region": "西澳大利亚州·曼吉马普（Manjimup）",
+      "town": "Manjimup",
+      "postcode": "6258",
+      "info": {
+        "name": "栗树园（Chestnut Grove）",
+        "desc": "Chestnut Grove在曼吉马普（Manjimup）Chestnut Grove Road（自Perup Road转入）。家族庄园品鉴室周一至周五固定开放，可尝庄园酒并售橄榄油与木作等。",
+        "tags": [
+          "品鉴室",
+          "家族经营",
+          "橄榄油"
+        ],
+        "terroir": {
+          "summary": "庄园在曼吉马普南部森林农业带；协会/旅游交叉写以庄园红白餐酒为主，具体品种表在已读页未列全。",
+          "climate": "南部森林凉爽气候",
+          "style": "曼吉马普凉爽气候庄园酒"
+        },
+        "story": {
+          "summary": "南部森林酒旅手册写家族经营，平日固定开放、周末预约；自有官网本轮抓取失败，钟点以协会/旅游交叉为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "周一至周五可走入；周末须预约。官网本轮不可达，出行前请致电。"
+          },
+          {
+            "label": "购酒",
+            "text": "旅游交叉写可购庄园酒、酸葡萄汁、特级初榨橄榄油及橡木桶再利用木作等。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Chestnut Grove Road, Manjimup WA 6258（自Perup Road转入；协会未给门牌号）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9772 4255"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五10:00–16:00；周末预约（南部森林酒旅交叉）"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,3662 @@
+{
+  "subNavPath": "other-spirits",
+  "subNavName": "其它酒类酒庄",
+  "isShow": true,
+  "itemData": [
+    {
+      "title": "别西卜",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Beelzebub Brewing Co",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Caversham",
+      "postcode": "6055",
+      "info": {
+        "name": "别西卜（Beelzebub Brewing Co）",
+        "desc": "Beelzebub Brewing Co在卡弗沙姆（Caversham）Valencia园区，55 Benara Road。前身为Collector of Souls。周五至周日开放龙头吧与啤酒花园；自酿啤酒为主，同址亦有自产烈酒零售。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "天鹅谷精酿为主、蒸馏为辅。龙头与桨以自产啤酒为主；酒窖门零售Collector of Souls金酒、伏特加等。",
+          "subRegion": "天鹅谷（Swan Valley）·卡弗沙姆（Caversham）",
+          "style": "精酿啤酒、金酒"
+        },
+        "story": {
+          "summary": "由Collector of Souls演化为Beelzebub Brewing Co。户外为主，周末常有现场音乐；犬只牵绳可入。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Valencia Complex, 55 Benara Road, Caversham WA 6055。天鹅谷南端。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话0486 261 378（+61 486 261 378）；邮箱hello@beelzebubbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自产啤酒桨与简餐；烈酒零售另见酒窖门。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Valencia Complex, 55 Benara Road, Caversham WA 6055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0486 261 378（+61 486 261 378）；邮箱：hello@beelzebubbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五12:00–19:00；周六、周日11:00–17:00；周一至周四关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "小生物",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Little Creatures Brewery",
+      "region": "西澳大利亚州·弗里曼特尔（Fremantle）",
+      "town": "Fremantle",
+      "postcode": "6160",
+      "info": {
+        "name": "小生物（Little Creatures Brewery）",
+        "desc": "Little Creatures Brewery在弗里曼特尔渔船港（Fishing Boat Harbour），40–42 Mews Road。每日开放；可约酿造导览与品鉴，岸边啤酒馆与餐厅。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "现场酿造Pale Ale等核心系列。厂区透明可见罐与管道；导览含流程说明与核心款品鉴。",
+          "subRegion": "弗里曼特尔（Fremantle）·渔船港",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "弗里曼特尔标志性精酿接待点。原Great Hall改为Brewhouse导览空间；另有甲板吧与阁楼餐厅。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "40–42 Mews Road, Fremantle WA 6160。渔船港岸边。"
+          },
+          {
+            "label": "预约",
+            "text": "导览可现场报名或提前订。电话(08) 6215 1000（+61 8 6215 1000）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "导览约60分钟含核心款品鉴（须满18岁）。散客可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "导览",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "40–42 Mews Road, Fremantle WA 6160"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 6215 1000（+61 8 6215 1000）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周日到周四11:00–22:00；周五、周六11:00–23:00；导览每日11:00/13:00/15:00（周三除外）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "盖奇",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Gage Roads Freo",
+      "region": "西澳大利亚州·弗里曼特尔（Fremantle）",
+      "town": "Fremantle",
+      "postcode": "6160",
+      "info": {
+        "name": "盖奇（Gage Roads Freo）",
+        "desc": "Gage Roads Freo在弗里曼特尔维多利亚码头（Victoria Quay）遗产A Shed，Peter Hughes Drive。每日开放；可约厂区导览，罐到龙头的港口精酿与餐。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "港口遗产仓内现酿。导览含发酵区与A Shed系列品鉴；日常可点龙头与水岸餐。",
+          "subRegion": "弗里曼特尔（Fremantle）·维多利亚码头（Victoria Quay）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "Gage Roads在弗里曼特尔港区的旗舰接待点。无散客必订；宠物友好，常有免费现场演出。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "A Shed, Peter Hughes Drive, Victoria Quay, Fremantle WA 6160。"
+          },
+          {
+            "label": "预约",
+            "text": "餐厅散客可走入；导览须预约。电话(08) 9314 0000（+61 8 9314 0000）；邮箱info@gageroadsfreo.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "导览周三至周五17:00、周末11:30；含A Shed系列。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "导览",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "A Shed, Peter Hughes Drive, Victoria Quay, Fremantle WA 6160"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9314 0000（+61 8 9314 0000）；邮箱：info@gageroadsfreo.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约11:00起至较晚；导览周三至周五17:00、周六周日11:30（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "庇所",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Shelter Brewing Co",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Busselton",
+      "postcode": "6280",
+      "info": {
+        "name": "庇所（Shelter Brewing Co）",
+        "desc": "Shelter Brewing Co在巴塞尔顿（Busselton）海滨，11 Foreshore Parade，码头前方。每日开放啤酒馆；罐到龙头，有餐与咖啡。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "巴塞尔顿岸边精酿。核心偏易饮会话款，亦有季节实验；吧后可见大型供酒罐。",
+          "subRegion": "玛格丽特河（Margaret River）·巴塞尔顿（Busselton）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "Credaro等本地合伙人创办。海滨啤酒大厅可办活动；属Bay Trail沿岸精酿路线。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "11 Foreshore Parade, Busselton WA 6280。巴塞尔顿码头对岸海滨。"
+          },
+          {
+            "label": "预约",
+            "text": "高峰建议订位。电话(08) 9754 4444（+61 8 9754 4444）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐；早间亦有咖啡。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "11 Foreshore Parade, Busselton WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9754 4444（+61 8 9754 4444）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约10:00–22:00；咖啡更早起（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "鹰湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Eagle Bay Brewing Co",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Naturaliste",
+      "postcode": "6281",
+      "info": {
+        "name": "鹰湾（Eagle Bay Brewing Co）",
+        "desc": "Eagle Bay Brewing Co在纳丘拉利斯特（Naturaliste）Eagle Bay Road家族农场。每日开放酿酒餐厅与花园吧；可俯瞰海角与印度洋，有儿童游乐场。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "现场酿造无防腐剂精酿；雨水与太阳能参与酿造。同址葡萄园产Eagle Bay葡萄酒，接待以啤酒与餐为主。",
+          "subRegion": "玛格丽特河（Margaret River）·鹰湾（Eagle Bay）/纳丘拉利斯特（Naturaliste）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "第三代农场家族2010年起办酿酒餐厅。预约优先，亦接待散客；场地不接待犬只。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Lot 143 / Eagle Bay Road, Naturaliste WA 6281。邓斯伯勒（Dunsborough）约10分钟车程。"
+          },
+          {
+            "label": "预约",
+            "text": "强烈建议订位。电话(08) 9755 3554（+61 8 9755 3554）；邮箱enquiries@eaglebaybrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自产啤酒与季节餐；亦可购罐装带走。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Lot 143 Eagle Bay Road, Naturaliste WA 6281"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9755 3554（+61 8 9755 3554）；邮箱：enquiries@eaglebaybrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–17:00；厨房约11:00–16:00（春夏公示；AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "野酒花",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Wild Hop Brewing Co",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Yallingup",
+      "postcode": "6282",
+      "info": {
+        "name": "野酒花（Wild Hop Brewing Co）",
+        "desc": "Wild Hop Brewing Co在亚玲冈（Yallingup）1301 Wildwood Road。每日开放家庭式酿酒餐厅；小批量现场酿造，啤酒仅龙头与外带growler。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "亚玲冈山丘精品酿造。以Hazy IPA等著称；菜单随园蔬与火焰料理轮换。",
+          "subRegion": "玛格丽特河（Margaret River）·亚玲冈（Yallingup）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "2019年开业的家族厂。平日Hoppy Hour有啤酒折扣；牵绳犬友好，有自然游乐区。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1301 Wildwood Road, Yallingup WA 6282。"
+          },
+          {
+            "label": "预约",
+            "text": "团体与高峰建议先询。电话0488 990 154（+61 488 990 154）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可自组桨；无罐装零售，可购或自带growler。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1301 Wildwood Road, Yallingup WA 6282"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0488 990 154（+61 488 990 154）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四约10:45–17:00；周五至周日约10:45–18:00（以官网季节表为准；AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "顽猴",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Cheeky Monkey Brewery & Cidery",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6280",
+      "info": {
+        "name": "顽猴（Cheeky Monkey Brewery & Cidery）",
+        "desc": "Cheeky Monkey Brewery & Cidery在威利亚布鲁普（Wilyabrup）4259 Caves Road。每日开放酿酒餐厅；自酿啤酒与苹果酒，有儿童游乐场与户外草坪。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "洞穴路原厂酿酒餐厅。啤酒与苹果酒同供；另有Vasse生产厂taphouse，本条录Caves Road主接待。",
+          "subRegion": "玛格丽特河（Margaret River）·威利亚布鲁普（Wilyabrup）",
+          "style": "精酿啤酒、苹果酒"
+        },
+        "story": {
+          "summary": "家族经营。旺季建议订位；户外桌椅与围栏游乐场适合家庭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "4259 Caves Road, Wilyabrup WA 6280。"
+          },
+          {
+            "label": "预约",
+            "text": "旺季建议订位。电话(08) 9755 5555（+61 8 9755 5555）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点啤酒、苹果酒与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "4259 Caves Road, Wilyabrup WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9755 5555（+61 8 9755 5555）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约11:00–17:00（厨房较早结束；以官网为准；AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "殖民",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "CBCo Brewing",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Bramley",
+      "postcode": "6285",
+      "info": {
+        "name": "殖民（CBCo Brewing）",
+        "desc": "CBCo Brewing（原Colonial Brewing Co）在布拉姆利（Bramley）29 Osmington Road，玛格丽特河镇旁。每日开放酿酒餐厅；20余龙头含季节与限定。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "自2004年起在玛格丽特河酿造。全系列啤酒与苹果酒龙头；家庭友好，有草坪与游乐。",
+          "subRegion": "玛格丽特河（Margaret River）·布拉姆利（Bramley）",
+          "style": "精酿啤酒、苹果酒"
+        },
+        "story": {
+          "summary": "西南品牌CBCo的发源接待点。周末厨房较晚；适合家庭与团体。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "29 Osmington Road, Bramley WA 6285。玛格丽特河镇近郊。"
+          },
+          {
+            "label": "预约",
+            "text": "高峰建议订位。电话(08) 9758 8177（+61 8 9758 8177）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点全系列龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "29 Osmington Road, Bramley WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9758 8177（+61 8 9758 8177）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五、周日11:00–17:00；周六11:00–18:00；厨房周日到周五至16:00、周六至17:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "岩脊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Rocky Ridge Brewing Co",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Busselton",
+      "postcode": "6280",
+      "info": {
+        "name": "岩脊（Rocky Ridge Brewing Co）",
+        "desc": "Rocky Ridge Brewing Co的巴塞尔顿龙头吧在10 Marine Terrace，改建1930年代住宅。每日开放；约25个轮换龙头，可持续主题精酿。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "酿造在金东（Jindong）农场、太阳能离网；公众接待以巴塞尔顿taphouse为主。可品100ml试饮与外带罐。",
+          "subRegion": "玛格丽特河（Margaret River）·巴塞尔顿（Busselton）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "五代农场家族转向啤酒花与酿造。周末常有露台现场音乐；犬只友好。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "10 Marine Terrace, Busselton WA 6280。"
+          },
+          {
+            "label": "预约",
+            "text": "散客可走入；团体先询。电话(08) 9717 6664（+61 8 9717 6664）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点试饮与轮换龙头；厨房较场馆早一小时结束。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "10 Marine Terrace, Busselton WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9717 6664（+61 8 9717 6664）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四11:30–20:00；周五、周六11:00–21:00；周日11:00–20:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "盐线",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Saltline Brewing Co",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Dunsborough",
+      "postcode": "6281",
+      "info": {
+        "name": "盐线（Saltline Brewing Co）",
+        "desc": "Saltline Brewing Co（原Southcamp）在邓斯伯勒（Dunsborough）59–61 Dunn Bay Road。周三至周日开放；现场小批量精酿与啤酒花园，附社区咖啡馆。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "镇中心村式酿酒点。Campfire易饮系列与实验款轮换；罐到龙头。",
+          "subRegion": "玛格丽特河（Margaret River）·邓斯伯勒（Dunsborough）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "由Southcamp更名Saltline。犬只友好；钟点偶随假期调整，以社媒为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "59–61 Dunn Bay Road, Dunsborough WA 6281。镇中心。"
+          },
+          {
+            "label": "预约",
+            "text": "团体与功能询邮箱saltline@southcamp.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点轮换龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "59–61 Dunn Bay Road, Dunsborough WA 6281"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：saltline@southcamp.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一、周二关闭；周三至周六约12:00起（厨房约至19:30）；周日约12:00起（厨房约至17:30）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "玛河酿房",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Margaret River Brewhouse",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Margaret River",
+      "postcode": "6285",
+      "info": {
+        "name": "玛河酿房（Margaret River Brewhouse）",
+        "desc": "Margaret River Brewhouse在玛格丽特河镇35 Bussell Highway。每日开放酿酒餐厅与龙头吧；镇上可步行抵达的精酿接待。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "镇区酿酒餐厅。核心与季节精酿龙头；适合午餐到傍晚。",
+          "subRegion": "玛格丽特河（Margaret River）·玛格丽特河镇",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "玛格丽特河镇内主要酿酒接待点之一。家庭与访客友好。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "35 Bussell Highway, Margaret River WA 6285。镇中心。"
+          },
+          {
+            "label": "预约",
+            "text": "高峰建议订位。电话(08) 9757 2614（+61 8 9757 2614）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "35 Bussell Highway, Margaret River WA 6285"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9757 2614（+61 8 9757 2614）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约11:00–21:00（以官网为准；AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "麦浆",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Mash Brewing",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Henley Brook",
+      "postcode": "6055",
+      "info": {
+        "name": "麦浆（Mash Brewing）",
+        "desc": "Mash Brewing在亨利布鲁克（Henley Brook）10250 West Swan Road。每日开放；吧后可见酿造系统，有啤酒、苹果酒与大型啤酒花园。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "天鹅谷长青精酿。核心加季节限定，另有本地苹果酒；家庭友好有游乐场。",
+          "subRegion": "天鹅谷（Swan Valley）·亨利布鲁克（Henley Brook）",
+          "style": "精酿啤酒、苹果酒"
+        },
+        "story": {
+          "summary": "运营逾二十年的天鹅谷接待点。公休日通常仍开；圣诞节除外。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "10250 West Swan Road, Henley Brook WA 6055。"
+          },
+          {
+            "label": "预约",
+            "text": "团体与高峰建议订位。电话(08) 9296 5588（+61 8 9296 5588）；邮箱swanvalley@mashbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点啤酒/苹果酒桨与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "10250 West Swan Road, Henley Brook WA 6055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9296 5588（+61 8 9296 5588）；邮箱：swanvalley@mashbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四、周日11:00–18:00；周五、周六11:00–21:00；公休日常11:00–18:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "达克斯坦",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Duckstein Brewery",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Henley Brook",
+      "postcode": "6055",
+      "info": {
+        "name": "达克斯坦（Duckstein Brewery）",
+        "desc": "Duckstein Brewery在亨利布鲁克9720 West Swan Road。每日开放；德式传统微酿与德餐体验，天鹅谷较早一批微酿之一。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "德式风格自酿与德餐搭配。室内外座位，适合午餐到傍晚。",
+          "subRegion": "天鹅谷（Swan Valley）·亨利布鲁克（Henley Brook）",
+          "style": "精酿啤酒（德式）"
+        },
+        "story": {
+          "summary": "河谷早期微酿接待点。周六营业至较晚；订位电话或邮件。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "9720 West Swan Road, Henley Brook WA 6055。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9296 1931（+61 8 9296 1931）；邮箱swanvalley@duckstein.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自产啤酒与德式餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "9720 West Swan Road, Henley Brook WA 6055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9296 1931（+61 8 9296 1931）；邮箱：swanvalley@duckstein.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周日到周五11:00–17:00；周六11:00至较晚（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "放克",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Funk Brewshed",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Henley Brook",
+      "postcode": "6055",
+      "info": {
+        "name": "放克（Funk Brewshed）",
+        "desc": "Funk Brewshed在亨利布鲁克38 Swan Street。周五至周日开放；现场可见苹果酒厂、果汁与酿造，约18个龙头含苹果酒与啤酒。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "Funk Drinks苹果酒与啤酒同厂接待。柴火分享餐；可约厂区导览。",
+          "subRegion": "天鹅谷（Swan Valley）·亨利布鲁克（Henley Brook）",
+          "style": "苹果酒、精酿啤酒"
+        },
+        "story": {
+          "summary": "Michael兄弟运营。犬只友好；16人以上功能另询邮箱。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "38 Swan Street, Henley Brook WA 6055。"
+          },
+          {
+            "label": "预约",
+            "text": "15人以内可网订；16人以上邮件brewshed@funkdrinks.co。电话(08) 9377 4884（+61 8 9377 4884）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点桨与柴火分享餐；可询导览。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "导览",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "38 Swan Street, Henley Brook WA 6055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9377 4884（+61 8 9377 4884）；邮箱：brewshed@funkdrinks.co"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五、周六11:00–21:00；周日11:00–17:00；周一至周四关闭（节假日以公示为准；AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "果核",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Core Cider",
+      "region": "西澳大利亚州·珀斯山丘（Perth Hills）",
+      "town": "Pickering Brook",
+      "postcode": "6076",
+      "info": {
+        "name": "果核（Core Cider）",
+        "desc": "Core Cider在皮克林布鲁克（Pickering Brook）35 Merrivale Road，比克利谷（Bickley Valley）老果园。周三至周日开放；苹果酒桨与果园餐厅，订位必要。",
+        "tags": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "约八十年果园树上果压榨苹果酒与梨酒。传统与果味、姜味等系列；另有少量谷地葡萄酒。",
+          "subRegion": "珀斯山丘（Perth Hills）·比克利谷（Bickley Valley）/皮克林布鲁克（Pickering Brook）",
+          "style": "苹果酒、梨酒"
+        },
+        "story": {
+          "summary": "珀斯山丘标志性苹果酒接待。无障碍设施较全；散客站立品鉴亦可，正餐建议先订。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "35 Merrivale Road, Pickering Brook WA 6076。珀斯市区约35分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "订位必要。电话(08) 9293 7583（+61 8 9293 7583）；邮箱bookings@corecider.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点苹果酒桨与果园简餐/正餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "35 Merrivale Road, Pickering Brook WA 6076"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9293 7583（+61 8 9293 7583）；邮箱：bookings@corecider.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日11:00–16:00；周一、周二关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "蜜屋",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "The House of Honey",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Herne Hill",
+      "postcode": "6056",
+      "info": {
+        "name": "蜜屋（The House of Honey）",
+        "desc": "The House of Honey在赫恩希尔（Herne Hill）867 Great Northern Highway。每日开放蜜酒坊与Sticky Spoon咖啡馆；蜜酒品鉴免费，兼蜂蜜与蜂蜡零售。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "珀斯都市圈内蜜酒坊。多种蜜酒与本地蜂蜜；接待以蜜酒品鉴与咖啡馆为主。",
+          "subRegion": "天鹅谷（Swan Valley）·赫恩希尔（Herne Hill）",
+          "style": "蜜酒"
+        },
+        "story": {
+          "summary": "以蜂优先理念经营。蜜酒品鉴免费；咖啡馆供早午餐与蜂蜜冰淇淋。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "867 Great Northern Highway, Herne Hill WA 6056。"
+          },
+          {
+            "label": "预约",
+            "text": "散客可走入；团体先询。电话(08) 9296 3635（+61 8 9296 3635）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "蜜酒品鉴免费；可购蜂蜜与蜜酒带走。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "867 Great Northern Highway, Herne Hill WA 6056"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9296 3635（+61 8 9296 3635）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "蜜酒坊每日10:00–16:45；咖啡馆每日10:00–16:30；耶稣受难日、圣诞节、节礼日关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "啤农",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Beerfarm",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Metricup",
+      "postcode": "6280",
+      "info": {
+        "name": "啤农（Beerfarm）",
+        "desc": "Beerfarm在梅特里克普（Metricup），177 Gale Road，玛格丽特河区旧乳牛场改建。每日开放；自酿啤酒与农场风味餐厅，周五牛排夜、周日烟熏档。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "现场酿造。核心为精酿龙头；菜单偏牧场与本地食材。可约酿酒导览。",
+          "subRegion": "玛格丽特河（Margaret River）·梅特里克普（Metricup）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "2015年由友人改建1940年代乳牛场开放。犬只牵绳可入；周末常有现场音乐与活动。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "177 Gale Road, Metricup WA 6280。巴士尔顿往玛格丽特河途中约20分钟车程。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9755 7177（+61 8 9755 7177）；邮箱info@beerfarm.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与桨；厨房午市为主，周五晚有牛排档。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "177 Gale Road, Metricup WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9755 7177（+61 8 9755 7177）；邮箱：info@beerfarm.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周日–周四11:00–17:00；周六11:00–18:00；周五11:00–21:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "贝利",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bailey Brewing Co",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Henley Brook",
+      "postcode": "6055",
+      "info": {
+        "name": "贝利（Bailey Brewing Co）",
+        "desc": "Bailey Brewing Co在亨利布鲁克（Henley Brook），9861 West Swan Road，天鹅谷。周二至周日开放（周一关，公假除外）；自酿啤酒、本地葡萄酒与全厨，有儿童游乐区。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "河谷酿酒餐厅。龙头以自产精酿为主，亦挂本地酒；户外座位为主，犬友好。",
+          "subRegion": "天鹅谷（Swan Valley）·亨利布鲁克（Henley Brook）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "家庭向河谷接待点。不接待旅游大巴与品酒团；高峰建议订位。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "9861 West Swan Road, Henley Brook WA 6055。珀斯市中心车程约30分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "强烈建议订位。电话(08) 6192 1830（+61 8 6192 1830）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自产啤酒与本地酒配餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "9861 West Swan Road, Henley Brook WA 6055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 6192 1830（+61 8 6192 1830）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一关闭（公假除外）；周二–周五11:00至较晚；周六、周日08:00至较晚（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "谷酿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Swan Valley Brewery",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Middle Swan",
+      "postcode": "6056",
+      "info": {
+        "name": "谷酿（Swan Valley Brewery）",
+        "desc": "Swan Valley Brewery在中天鹅（Middle Swan），518 Great Northern Highway。周五至周日开放；传统爱尔兰与英式艾尔为主，有啤酒花园与餐厅。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "河谷全麦芽酿造。偏爱尔兰、英式艾尔与世涛；不过滤、不加香精。",
+          "subRegion": "天鹅谷（Swan Valley）·中天鹅（Middle Swan）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "天鹅谷较早的独立微酿接待点之一。室内外可包场；周末较忙建议订位。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "518 Great Northern Highway, Middle Swan WA 6056。大北公路河谷段。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9250 6035（+61 8 9250 6035）；邮箱functions@swanvalleybrewery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与全厨。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "518 Great Northern Highway, Middle Swan WA 6056"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9250 6035（+61 8 9250 6035）；邮箱：functions@swanvalleybrewery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五、周六11:00–22:00；周日11:00–17:00；周一至周四关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "乔科",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Txoko Brewing",
+      "region": "西澳大利亚州·天鹅谷（Swan Valley）",
+      "town": "Baskerville",
+      "postcode": "6056",
+      "info": {
+        "name": "乔科（Txoko Brewing）",
+        "desc": "Txoko Brewing在巴斯克维尔（Baskerville），247 Haddrill Road，天鹅谷。周一与周四至周日开放；自酿啤酒与披萨简餐。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "河谷小批量精酿。名称取自巴斯克语「温馨角落」；龙头与披萨同址。",
+          "subRegion": "天鹅谷（Swan Valley）·巴斯克维尔（Baskerville）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "独立河谷微酿。周二、周三关闭；高峰可先询。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "247 Haddrill Road, Baskerville WA 6056。天鹅谷北段。"
+          },
+          {
+            "label": "预约",
+            "text": "可先询。电话0433 398 806（+61 433 398 806）；邮箱admin@txoko.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与披萨。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "247 Haddrill Road, Baskerville WA 6056"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0433 398 806（+61 433 398 806）；邮箱：admin@txoko.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一11:30–16:30；周四–周六11:30–21:00；周日11:30–16:30；周二、周三关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "幸运湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Lucky Bay Brewing",
+      "region": "西澳大利亚州·埃斯佩兰斯（Esperance）",
+      "town": "Esperance",
+      "postcode": "6450",
+      "info": {
+        "name": "幸运湾（Lucky Bay Brewing）",
+        "desc": "Lucky Bay Brewing在埃斯佩兰斯（Esperance）Bandy Creek，63 Bandy Creek Road。冬季周四至周一开放；自酿啤酒与全厨，可约团体导览。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "金海岸本地大麦酿造。核心系列与季节款；新址在Bandy Creek。",
+          "subRegion": "埃斯佩兰斯（Esperance）·Bandy Creek",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "埃斯佩兰斯独立精酿接待点。周五、周日常有现场音乐；犬友好。12月–4月常见每日开放。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "63 Bandy Creek Road, Esperance (Bandy Creek) WA 6450。"
+          },
+          {
+            "label": "预约",
+            "text": "散客可现场；团体导览建议预约。电话0429 777 714（+61 429 777 714）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "63 Bandy Creek Road, Esperance WA 6450"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0429 777 714（+61 429 777 714）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "冬季（约5–11月）周四–周一11:30–20:00（周五至21:00），周二、周三关闭；夏季常见每日开放（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "卡梅尔",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Carmel Cider Co",
+      "region": "西澳大利亚州·珀斯山丘（Perth Hills）",
+      "town": "Carmel",
+      "postcode": "6076",
+      "info": {
+        "name": "卡梅尔（Carmel Cider Co）",
+        "desc": "Carmel Cider Co在卡梅尔（Carmel），680 Canning Road，珀斯山丘。周末酒窖门开放；自产苹果酒品鉴桨，平日以外带为主、可预约。",
+        "tags": [
+          "品鉴室",
+          "苹果酒"
+        ],
+        "terroir": {
+          "summary": "山丘果园苹果酒。传统法、桃红与中度苹果酒等；另有烈酒品鉴桨。",
+          "subRegion": "珀斯山丘（Perth Hills）·卡梅尔（Carmel）",
+          "style": "苹果酒"
+        },
+        "story": {
+          "summary": "家族果园酒窖门。周末11:00–16:00接待品鉴；团体导览须预约。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "680 Canning Road, Carmel WA 6076。珀斯山丘卡梅尔。"
+          },
+          {
+            "label": "预约",
+            "text": "周末可散客；团体与平日请约。电话0438 562 775（+61 438 562 775）；邮箱info@carmelcider.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "苹果酒桨约15澳元/人；另有传统法与烈酒桨。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "680 Canning Road, Carmel WA 6076"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0438 562 775（+61 438 562 775）；邮箱：info@carmelcider.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周六、周日11:00–16:00酒窖门；周一至周五08:00–16:00以外带为主（可预约）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "猴岩",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Monkey Rock Winery, Cider & Brewing Co",
+      "region": "西澳大利亚州·大南部（Great Southern）",
+      "town": "Ocean Beach",
+      "postcode": "6333",
+      "info": {
+        "name": "猴岩（Monkey Rock Winery, Cider & Brewing Co）",
+        "desc": "Monkey Rock在丹麦镇（Denmark）西侧Ocean Beach，Wentworth Road。酒窖门约11:00–16:00；自产苹果酒、精酿啤酒与低干预葡萄酒，可自带食物。",
+        "tags": [
+          "品鉴室",
+          "苹果酒",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "大南部果园酒窖。苹果酒种类多，兼酿啤酒与低干预葡萄酒。",
+          "subRegion": "大南部（Great Southern）·丹麦镇（Denmark）·Ocean Beach",
+          "style": "苹果酒、精酿啤酒"
+        },
+        "story": {
+          "summary": "农场式接待。无厨房，可自带食物在甲板享用；同址有小屋住宿与房车营位。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Wentworth Road, Ocean Beach / Denmark WA 6333（牌照址 Lot 14/4326 Wentworth Road）。丹麦镇西约10公里。"
+          },
+          {
+            "label": "预约",
+            "text": "开放日以Google地图当日为准。电话0400 772 962（+61 400 772 962）；邮箱sales@monkeyrockwinery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品苹果酒、啤酒与葡萄酒。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "107 Wentworth Road, Ocean Beach WA 6333"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0400 772 962（+61 400 772 962）；邮箱：sales@monkeyrockwinery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "酒窖门约11:00–16:00；开放日以Google地图当日为准（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "另一边",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Otherside Brewing Co",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "Myaree",
+      "postcode": "6154",
+      "info": {
+        "name": "另一边（Otherside Brewing Co）",
+        "desc": "Otherside Brewing Co酿酒餐厅在米亚里（Myaree）Blaikie Street（厂区后门）。周三至周日开放；自产精酿、餐食与现场音乐，犬友好。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "都市独立精酿。Brewhouse挂最新罐装与龙头；可外带四联装与growler。",
+          "subRegion": "珀斯（Perth）·米亚里（Myaree）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "厂区后门龙头吧。周三有问答夜；周末常有DJ或现场音乐。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Brewhouse入口：Blaikie Street, Myaree WA 6154；厂址 Unit 1/84 McCoy Street, Myaree WA 6154。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9336 2837（+61 8 9336 2837）；邮箱bookings@othersidebrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐；可外带。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Blaikie Street / Unit 1/84 McCoy Street, Myaree WA 6154"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9336 2837（+61 8 9336 2837）；邮箱：bookings@othersidebrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三、周四15:00–21:30；周五12:00至较晚；周六11:00至较晚；周日11:00–20:30；周一、周二关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "印度洋",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Indian Ocean Brewing Co",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "Mindarie",
+      "postcode": "6030",
+      "info": {
+        "name": "印度洋（Indian Ocean Brewing Co）",
+        "desc": "Indian Ocean Brewing Co在明达里（Mindarie）码头，33 Ocean Falls Boulevard。每日开放；海滨精酿与全厨，核心系列与季节小批量同挂。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "北珀斯海岸独立精酿（约2005年起）。核心含Pale、Lager、NEIPA等；另有苹果酒与姜啤。",
+          "subRegion": "珀斯（Perth）·明达里（Mindarie）码头",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "西澳较早一批海岸精酿接待点。日落与码头景观是卖点；可点桨与餐。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "33 Ocean Falls Boulevard, Mindarie WA 6030。珀斯北约30公里码头区。"
+          },
+          {
+            "label": "预约",
+            "text": "高峰建议订位。电话(08) 9400 1180（+61 8 9400 1180）；邮箱sales@theiobc.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与全厨。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "33 Ocean Falls Boulevard, Mindarie WA 6030"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9400 1180（+61 8 9400 1180）；邮箱：sales@theiobc.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一–周四约11:00–21:00；周五、周六约11:00–23:00；周日约11:00–21:00（以码头当日公示为准）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "威尔逊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Wilson Brewing Company",
+      "region": "西澳大利亚州·大南部（Great Southern）",
+      "town": "Albany",
+      "postcode": "6330",
+      "info": {
+        "name": "威尔逊（Wilson Brewing Company）",
+        "desc": "Wilson Brewing Company酒馆在奥尔巴尼（Albany），72 Stirling Terrace。周日与周五、周六中午起，周一至周四下午起开放；自产精酿与全厨。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "大南部奥尔巴尼精酿。Brew House兼酒馆；核心系列与本地餐。",
+          "subRegion": "大南部（Great Southern）·奥尔巴尼（Albany）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "迁入Stirling Terrace新址后以酒馆形态接待。可点龙头与菜单。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "72 Stirling Terrace, Albany WA 6330。奥尔巴尼镇中心近岸。"
+          },
+          {
+            "label": "预约",
+            "text": "可先询。电话(08) 9841 1733（+61 8 9841 1733）；邮箱venuemanager@wilsonbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自产啤酒与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "72 Stirling Terrace, Albany WA 6330"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9841 1733（+61 8 9841 1733）；邮箱：venuemanager@wilsonbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一–周四16:00–21:30；周五、周六12:00–23:00；周日12:00–21:30（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "穆尔河",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Moore River Brewing Co",
+      "region": "西澳大利亚州·穆尔河（Moore River）",
+      "town": "Caraban",
+      "postcode": "6041",
+      "info": {
+        "name": "穆尔河（Moore River Brewing Co）",
+        "desc": "Moore River Brewing Co在卡拉班（Caraban），558 Caraban Road，近吉尔德顿（Guilderton）。周四至周日开放；自酿啤酒与厨房。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "穆尔河河口区独立精酿。龙头与本地餐；海岸公路访客向。",
+          "subRegion": "穆尔河（Moore River）·卡拉班（Caraban）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "珀斯北海岸公路上的酿酒餐厅。周一至周三关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "558 Caraban Road, Caraban WA 6041。近Guilderton。"
+          },
+          {
+            "label": "预约",
+            "text": "可先询。电话0475 905 725（+61 475 905 725）；邮箱info@mooreriverbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与厨房。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "558 Caraban Road, Caraban WA 6041"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0475 905 725（+61 475 905 725）；邮箱：info@mooreriverbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四、周日10:00–18:30；周五、周六10:00–20:30；周一至周三关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "亮罐",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bright Tank Brewing Co",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "East Perth",
+      "postcode": "6004",
+      "info": {
+        "name": "亮罐（Bright Tank Brewing Co）",
+        "desc": "Bright Tank Brewing Co在东珀斯（East Perth），100 Brown Street。周三至周日开放；现场酿造十龙头，同址Brown Street Grill烧烤餐厅。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "都市独立精酿。核心与限量同挂十龙头；木炭烧烤配餐。",
+          "subRegion": "珀斯（Perth）·东珀斯（East Perth）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "靠近Optus Stadium与HBF Park。常有生蚝夜等主题活动；西澳本地独立运营。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "100 Brown Street, East Perth WA 6004。体育场附近。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话0400 961 182（+61 400 961 182）；邮箱dine@brighttankbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与烧烤餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "100 Brown Street, East Perth WA 6004"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0400 961 182（+61 400 961 182）；邮箱：dine@brighttankbrewing.com.au / admin@brighttankbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三、周四16:00–22:00；周五、周六12:00至较晚；周日12:00–22:00；周一、周二关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "边界岛",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Boundary Island Brewing Co",
+      "region": "西澳大利亚州·曼杜拉（Mandurah）",
+      "town": "Mandurah",
+      "postcode": "6210",
+      "info": {
+        "name": "边界岛（Boundary Island Brewing Co）",
+        "desc": "Boundary Island Brewing Co在曼杜拉（Mandurah）码头，21 Marina Quay Drive。每日开放；自产精酿与全厨，犬只牵绳可入户外。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "曼杜拉码头精酿餐厅。核心与季节款龙头；可外带啤酒与周边。",
+          "subRegion": "曼杜拉（Mandurah）·Marina Quay",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "获奖独立酿酒。散客可入，建议订位；户外犬友好。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "21 Marina Quay Drive, Mandurah WA 6210。码头区。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9584 8482（+61 8 9584 8482）；邮箱info@boundaryislandbrewery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐；可外带。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "21 Marina Quay Drive, Mandurah WA 6210"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9584 8482（+61 8 9584 8482）；邮箱：info@boundaryislandbrewery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一–周四11:30–21:00；周五11:30–22:00；周六08:00–22:00；周日08:00–21:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "高木",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Tall Timbers Brewing Co",
+      "region": "西澳大利亚州·南部森林（Southern Forests）",
+      "town": "Manjimup",
+      "postcode": "6258",
+      "info": {
+        "name": "高木（Tall Timbers Brewing Co）",
+        "desc": "Tall Timbers Brewing Co在曼吉姆普（Manjimup），109 Giblett Street。每日11:00–22:00；现场酿造啤酒与苹果酒，可预约导览。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "南部森林本地原料酿造。核心含Lager、Pale、IPA、Session与苹果酒；另有月度限量。",
+          "subRegion": "南部森林（Southern Forests）·曼吉姆普（Manjimup）",
+          "style": "精酿啤酒、苹果酒"
+        },
+        "story": {
+          "summary": "镇中心工作酿酒吧。团体导览须预约；同品牌另有餐厅与Drive Thru。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Brew Pub：109 Giblett Street, Manjimup WA 6258。"
+          },
+          {
+            "label": "预约",
+            "text": "导览与团体须预约。电话(08) 9777 2052（+61 8 9777 2052）；邮箱admin@talltimbersmanjimup.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与苹果酒。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "109 Giblett Street, Manjimup WA 6258"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9777 2052（+61 8 9777 2052）；邮箱：admin@talltimbersmanjimup.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–22:00（公假或有调整）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "漂流",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Adrift Brewing",
+      "region": "西澳大利亚州·班伯里（Bunbury）",
+      "town": "Australind",
+      "postcode": "6233",
+      "info": {
+        "name": "漂流（Adrift Brewing）",
+        "desc": "Adrift Brewing在奥斯特拉林德（Australind）购物中心，Unit 4/1 Mardo Avenue。周三至周日开放；自产精酿龙头吧，散客可入。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "班伯里走廊小批量精酿。购物中心内龙头吧；自产系列为主。",
+          "subRegion": "班伯里（Bunbury）·奥斯特拉林德（Australind）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "较新独立微酿。十人以上团体可约；周一、周二关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Unit 4, Australind Shopping Centre, 1 Mardo Avenue, Australind WA 6233。"
+          },
+          {
+            "label": "预约",
+            "text": "散客现场；10人以上请约。电话0438 251 279（+61 438 251 279）；邮箱admin@adriftbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Unit 4/1 Mardo Avenue, Australind WA 6233"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0438 251 279（+61 438 251 279）；邮箱：admin@adriftbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三–周日11:00–20:30；周一、周二关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "丘河",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hill River Honey and Mead",
+      "region": "西澳大利亚州·蝙蝠湾（Batavia Coast）",
+      "town": "Jurien Bay",
+      "postcode": "6516",
+      "info": {
+        "name": "丘河（Hill River Honey and Mead）",
+        "desc": "Hill River Honey and Mead在朱里恩湾（Jurien Bay），145 Wren Way。周一至周六10:00–17:00、周日13:00–17:00；蜂蜜与蜜酒品鉴，可观蜂箱示范。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "海岸蜂蜜与蜜酒。多品种蜂蜜与自产mead；偏农庄体验。",
+          "subRegion": "蝙蝠湾（Batavia Coast）·朱里恩湾（Jurien Bay）",
+          "style": "蜜酒"
+        },
+        "story": {
+          "summary": "家庭农庄接待。建议行前致电确认；可试蜂蜜与蜜酒。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "145 Wren Way, Jurien Bay WA 6516。"
+          },
+          {
+            "label": "预约",
+            "text": "建议行前致电。电话0449 735 722（+61 449 735 722）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品蜂蜜与蜜酒。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "145 Wren Way, Jurien Bay WA 6516"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0449 735 722（+61 449 735 722）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一–周六10:00–17:00；周日13:00–17:00（建议行前确认）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "旧岸路",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Old Coast Road Brewery",
+      "region": "西澳大利亚州·哈维（Harvey）",
+      "town": "Myalup",
+      "postcode": "6220",
+      "info": {
+        "name": "旧岸路（Old Coast Road Brewery）",
+        "desc": "Old Coast Road Brewery在米亚勒普（Myalup），1238 West Break Road，曼杜拉与班伯里之间。周四至周日开放；自酿啤酒、苹果酒与烈酒，有餐厅与儿童游乐区。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "西南岸橄榄园旁多品类接待。啤酒、苹果酒与自产烈酒同挂；厨房午市为主。",
+          "subRegion": "哈维（Harvey）·米亚勒普（Myalup）",
+          "style": "精酿啤酒、苹果酒"
+        },
+        "story": {
+          "summary": "约60英亩家庭向酒庄。可订桌；私宴可另约。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1238 West Break Road, Myalup WA 6220。曼杜拉与班伯里公路中段。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话1300 792 106（+61 1300 792 106）；邮箱mail@ocrb.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点啤酒、苹果酒与餐；厨房约15:00收档。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1238 West Break Road, Myalup WA 6220"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：1300 792 106（+61 1300 792 106）；邮箱：mail@ocrb.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四11:00–15:00；周五–周日11:00–17:00；周一至周三关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "裸苹",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Naked Apple Cider House",
+      "region": "西澳大利亚州·珀斯山丘（Perth Hills）",
+      "town": "Karragullen",
+      "postcode": "6111",
+      "info": {
+        "name": "裸苹（Naked Apple Cider House）",
+        "desc": "Naked Apple Cider House在卡拉格伦（Karragullen），1088 Brookton Highway，珀斯山丘。周三至周日开放；自产苹果酒与全厨，犬友好花园。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "苹果酒"
+        ],
+        "terroir": {
+          "summary": "山丘果园苹果酒屋。自产苹果酒为主，配季节菜单；婚礼档期或影响开放，建议行前核Facebook。",
+          "subRegion": "珀斯山丘（Perth Hills）·卡拉格伦（Karragullen）",
+          "style": "苹果酒"
+        },
+        "story": {
+          "summary": "家庭向山丘接待点。约6.4公顷花园与灌木；周末建议订位。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1088 Brookton Highway, Karragullen WA 6111。珀斯CBD车程约40分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "周末建议订位。电话(08) 9496 1138（+61 8 9496 1138）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点苹果酒与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1088 Brookton Highway, Karragullen WA 6111"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9496 1138（+61 8 9496 1138）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三、周四11:30–15:30；周五11:30–22:00；周六11:00–22:00；周日11:00–19:00；周一、周二关闭（婚礼/节假日或有变，建议行前确认）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "马索",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Matso's Broome Brewery",
+      "region": "西澳大利亚州·金伯利（Kimberley）",
+      "town": "Broome",
+      "postcode": "6725",
+      "info": {
+        "name": "马索（Matso's Broome Brewery）",
+        "desc": "Matso's Broome Brewery在布鲁姆（Broome），60 Hamersley Street。每日11:00–22:00；以姜啤、芒果啤与季节龙头闻名，有啤酒花园与儿童区。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "金伯利标志性酿酒吧。核心含酒精姜啤与芒果啤；季节龙头常换。",
+          "subRegion": "金伯利（Kimberley）·布鲁姆（Broome）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "约2000年起家族经营。旱季周二Jam Night、周日下午场常见；犬只牵绳可入户外。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "60 Hamersley Street, Broome WA 6725。镇中心近岸。"
+          },
+          {
+            "label": "预约",
+            "text": "散客可入；订位可选。电话(08) 9193 5811（+61 8 9193 5811）；邮箱info@matsosbroome.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点桨与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "60 Hamersley Street, Broome WA 6725"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9193 5811（+61 8 9193 5811）；邮箱：info@matsosbroome.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–22:00；厨房自11:00起（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "海盗人生",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Pirate Life Perth",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "Perth",
+      "postcode": "6000",
+      "info": {
+        "name": "海盗人生（Pirate Life Perth）",
+        "desc": "Pirate Life Perth在珀斯市中心，440 Murray Street。周一至周六开放；CBD大型酿酒吧，可约周末导览与品鉴。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "都市大型酿造接待。South Coast Pale等核心系列；导览含罐区说明与地下酿造间品鉴。",
+          "subRegion": "珀斯（Perth）·市中心",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "全国品牌在珀斯的大型酿酒吧。周六常见导览档；周日关闭以常见表为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "440 Murray Street, Perth WA 6000。市中心。"
+          },
+          {
+            "label": "预约",
+            "text": "导览建议购票。电话(08) 8317 2111（+61 8 8317 2111）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "散客可点龙头与桨；导览另含品鉴与简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "440 Murray Street, Perth WA 6000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 8317 2111（+61 8 8317 2111）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一、周二11:00–21:00；周三11:00–22:00；周四–周六11:00–24:00；周日关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "波士顿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Boston Brewing Co",
+      "region": "西澳大利亚州·大南部（Great Southern）",
+      "town": "Denmark",
+      "postcode": "6333",
+      "info": {
+        "name": "波士顿（Boston Brewing Co）",
+        "desc": "Boston Brewing Co在丹麦镇（Denmark），678 South Coast Highway。周二至周日开放；自产精酿与餐厅，同址近Willoughby Park酒窖门。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "大南部丹麦镇酿酒餐厅。自产精酿龙头与全厨。",
+          "subRegion": "大南部（Great Southern）·丹麦镇（Denmark）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "南海岸公路旁接待点。周一关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "678 South Coast Highway, Denmark WA 6333。镇东约3公里往奥尔巴尼方向。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9848 1555（+61 8 9848 1555）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "678 South Coast Highway, Denmark WA 6333"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9848 1555（+61 8 9848 1555）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二–周日约11:30–21:00；周一关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "芬利",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Finlay's Brewing Co",
+      "region": "西澳大利亚州·卡尔巴里（Kalbarri）",
+      "town": "Kalbarri",
+      "postcode": "6536",
+      "info": {
+        "name": "芬利（Finlay's Brewing Co）",
+        "desc": "Finlay's Brewing Co在卡尔巴里（Kalbarri），13 Magee Crescent。每日开放；海鲜餐厅内嵌微酿，自产啤酒与本地苹果酒、葡萄酒同挂。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "卡尔巴里海鲜馆自酿线。现场微酿配本地渔获；另有本地酒与苹果酒。",
+          "subRegion": "卡尔巴里（Kalbarri）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "经营三十余年的本地海鲜点加装微酿。周日下午常有现场音乐；犬友好。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "13 Magee Crescent, Kalbarri WA 6536。"
+          },
+          {
+            "label": "预约",
+            "text": "高峰建议订位。电话(08) 9937 1253（+61 8 9937 1253）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自产啤酒与海鲜餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "13 Magee Crescent, Kalbarri WA 6536"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9937 1253（+61 8 9937 1253）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约12:00–22:00；厨房约12:00–20:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "肥酿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Phat Brew Club",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "West Perth",
+      "postcode": "6005",
+      "info": {
+        "name": "肥酿（Phat Brew Club）",
+        "desc": "Phat Brew Club在西珀斯（West Perth）City West，102 Railway Street。周二至周日开放；独立精酿龙头吧。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "都市独立微酿。核心与限量龙头；偏品鉴与社群活动。",
+          "subRegion": "珀斯（Perth）·西珀斯（West Perth）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "City West区精酿点。周一常见关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "102 Railway Street, West Perth WA 6005（City West）。"
+          },
+          {
+            "label": "预约",
+            "text": "可先询。电话0448 406 433（+61 448 406 433）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "102 Railway Street, West Perth WA 6005"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0448 406 433（+61 448 406 433）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二–周四12:00–22:00；周五、周六11:00–24:00；周日11:00–22:00；周一关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "国王路",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "King Road Brewing Co",
+      "region": "西澳大利亚州·珀斯山丘（Perth Hills）",
+      "town": "Oldbury",
+      "postcode": "6121",
+      "info": {
+        "name": "国王路（King Road Brewing Co）",
+        "desc": "King Road Brewing Co在奥尔德伯里（Oldbury），796 King Road。周一与周三至周日开放；自酿啤酒与苹果酒，有餐厅。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "山丘南缘酿酒餐厅。啤酒与苹果酒同厂；周末早开。",
+          "subRegion": "珀斯山丘（Perth Hills）·奥尔德伯里（Oldbury）",
+          "style": "精酿啤酒、苹果酒"
+        },
+        "story": {
+          "summary": "独立山丘接待点。周二关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "796 King Road, Oldbury WA 6121。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9511 1095（+61 8 9511 1095）；邮箱info@krbrewingco.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点啤酒、苹果酒与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "796 King Road, Oldbury WA 6121"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9511 1095（+61 8 9511 1095）；邮箱：info@krbrewingco.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一11:00–18:00；周三、周四11:00–21:00；周五11:00–22:00；周六07:00–22:00；周日07:00–21:00；周二关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "最后一滴",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Last Drop Brewery",
+      "region": "西澳大利亚州·珀斯山丘（Perth Hills）",
+      "town": "Bedfordale",
+      "postcode": "6112",
+      "info": {
+        "name": "最后一滴（Last Drop Brewery）",
+        "desc": "Last Drop Brewery在贝德福代尔（Bedfordale），25 Canns Road，同址Last Drop Elizabethan英式酒馆。每日开放；1992年起现场酿造。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "珀斯较早一批山丘微酿。英式酒馆场景配自产艾尔；庭院犬友好。",
+          "subRegion": "珀斯山丘（Perth Hills）·贝德福代尔（Bedfordale）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "伊丽莎白风情山丘酒馆。厨房与酒吧同址接待。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "25 Canns Road, Bedfordale WA 6112。"
+          },
+          {
+            "label": "预约",
+            "text": "高峰建议订位。电话0409 105 989（+61 409 105 989）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自产啤酒与英式餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "25 Canns Road, Bedfordale WA 6112"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0409 105 989（+61 409 105 989）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一–周四11:00–22:00；周五11:00–23:00；周六10:00–23:00；周日10:00–22:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布拉斯塔",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Blasta Brewing Co",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "Burswood",
+      "postcode": "6100",
+      "info": {
+        "name": "布拉斯塔（Blasta Brewing Co）",
+        "desc": "Blasta Brewing Co在伯斯伍德（Burswood），102 Goodwood Parade。每日开放；啤酒大厅与Gastrobrewery，现场发酵罐与全厨。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "都市大型精酿综合体。自产啤酒、金酒与威士忌同挂；啤酒大厅与高档酿酒餐厅分区。",
+          "subRegion": "珀斯（Perth）·伯斯伍德（Burswood）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "Blasta Collective主接待点。High Wycombe为生产厂，本条以Burswood访客门为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "102 Goodwood Parade, Burswood WA 6100。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话0428 783 119（+61 428 783 119）；邮箱reserve@blastabrewing.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "102 Goodwood Parade, Burswood WA 6100"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0428 783 119（+61 428 783 119）；邮箱：reserve@blastabrewing.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一–周四约11:30至较晚；周五–周日约11:00至较晚（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "私酿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bootleg Brewery",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Wilyabrup",
+      "postcode": "6280",
+      "info": {
+        "name": "私酿（Bootleg Brewery）",
+        "desc": "Bootleg Brewery在威利亚布鲁普（Wilyabrup），37 Wildberry Road，玛格丽特河区。每日约11:00–17:00；1994年起运营的经典酿酒餐厅。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "玛格丽特河较早一批独立精酿。湖泊景致配自产龙头与全厨。",
+          "subRegion": "玛格丽特河（Margaret River）·威利亚布鲁普（Wilyabrup）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "区内科普式酿酒午餐点。行前建议电询确认季节钟点。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "37 Wildberry Road, Wilyabrup WA 6280（近Puzey Road）。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9755 6300（+61 8 9755 6300）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "37 Wildberry Road, Wilyabrup WA 6280"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9755 6300（+61 8 9755 6300）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约11:00–17:00（季节或有微调，建议行前确认）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "石灰岸",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Limestone Coast Brewing",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "Malaga",
+      "postcode": "6090",
+      "info": {
+        "name": "石灰岸（Limestone Coast Brewing）",
+        "desc": "Limestone Coast Brewing马拉加（Malaga）龙头吧在5 Action Road。每日开放；西澳独立运营，可约酿造导览。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "珀斯北郊生产兼龙头。以石灰岩海岸概念命名；自产系列与导览品鉴。",
+          "subRegion": "珀斯（Perth）·马拉加（Malaga）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "另有Baldivis卫星点；本条以Malaga主厂龙头为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "5 Action Road, Malaga WA 6090。"
+          },
+          {
+            "label": "预约",
+            "text": "导览建议预约。电话(08) 9248 9779（+61 8 9248 9779）；邮箱Manager.Malaga@lcb.beer。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头；导览含品鉴。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "5 Action Road, Malaga WA 6090"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9248 9779（+61 8 9248 9779）；邮箱：Manager.Malaga@lcb.beer"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一14:30–17:30；周二12:00–21:30；周三12:00–19:00；周四12:00–21:00；周五、周六12:00–22:00；周日12:00–20:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "全麦",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "All Malt Brewing",
+      "region": "西澳大利亚州·曼杜拉（Mandurah）",
+      "town": "Mandurah",
+      "postcode": "6210",
+      "info": {
+        "name": "全麦（All Malt Brewing）",
+        "desc": "All Malt Brewing在曼杜拉（Mandurah），5 Martyn Road。周二至周日开放；独立精酿龙头吧。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "曼杜拉独立微酿。全麦芽路线；龙头与简餐向接待。",
+          "subRegion": "曼杜拉（Mandurah）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "本地独立运营。周一常见关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "5 Martyn Road, Mandurah WA 6210。"
+          },
+          {
+            "label": "预约",
+            "text": "可先询。电话0433 774 545（+61 433 774 545）；邮箱admin@allmaltbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "5 Martyn Road, Mandurah WA 6210"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0433 774 545（+61 433 774 545）；邮箱：admin@allmaltbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二–周五15:30至较晚；周六13:00–22:00；周日13:00–18:00；周一关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布雷默湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bremer Bay Brewing Company",
+      "region": "西澳大利亚州·大南部（Great Southern）",
+      "town": "Bremer Bay",
+      "postcode": "6338",
+      "info": {
+        "name": "布雷默湾（Bremer Bay Brewing Company）",
+        "desc": "Bremer Bay Brewing Company在布雷默湾（Bremer Bay），1 Seadragon Avenue。每日开放；海岸小镇自产精酿与简餐。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "大南部东段海岸微酿。自产系列配小镇游客接待。",
+          "subRegion": "大南部（Great Southern）·布雷默湾（Bremer Bay）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "偏远海岸节点精酿点。行前建议确认季节钟点。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1 Seadragon Avenue, Bremer Bay WA 6338。"
+          },
+          {
+            "label": "预约",
+            "text": "可先询。电话0436 351 017（+61 436 351 017）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1 Seadragon Avenue, Bremer Bay WA 6338"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0436 351 017（+61 436 351 017）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约11:30–21:00（季节或有微调）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "发现实验室",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "FOUND. Lab",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "Byford",
+      "postcode": "6122",
+      "info": {
+        "name": "发现实验室（FOUND. Lab）",
+        "desc": "FOUND. Lab在拜福德（Byford），1 Olsen Gardens。周三至周日开放；工作酿酒厂可见，现代酒馆餐与户外区。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "珀斯南郊独立精酿。现场酿造；厨房偏现代酒馆与澳式经典。",
+          "subRegion": "珀斯（Perth）·拜福德（Byford）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "约2023年由酿酒人团队开设。犬友好户外；周一、周二关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1 Olsen Gardens, Byford WA 6122。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9525 1313（+61 8 9525 1313）；邮箱howdy@foundlab.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1 Olsen Gardens, Byford WA 6122"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9525 1313（+61 8 9525 1313）；邮箱：howdy@foundlab.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三–周五12:00至较晚；周六、周日11:00至较晚；周一、周二关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "时令",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "The Seasonal Brewing Co",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "Maylands",
+      "postcode": "6051",
+      "info": {
+        "name": "时令（The Seasonal Brewing Co）",
+        "desc": "The Seasonal Brewing Co在梅兰兹（Maylands），175 Guildford Road。周一与周三至周日开放；社区酿酒吧，约18龙头与厨房。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "都市社区酿酒吧。时令与核心系列同挂；仓库改造空间可坐300人以上。",
+          "subRegion": "珀斯（Perth）·梅兰兹（Maylands）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "散客现场为主；10人以上团体可约。周二关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "175 Guildford Road, Maylands WA 6051。停车场可经7th Avenue。"
+          },
+          {
+            "label": "预约",
+            "text": "10人以上请约。WhatsApp（仅短信）+61 432 081 309；邮箱info@seasonalbrewing.beer。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "175 Guildford Road, Maylands WA 6051"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "WhatsApp（短信）：+61 432 081 309；邮箱：info@seasonalbrewing.beer"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一、周三、周四15:00至较晚；周五、周六12:00至较晚；周日12:00–21:00；周二关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "白湖",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Whitelakes Brewing",
+      "region": "西澳大利亚州·皮尔（Peel）",
+      "town": "Baldivis",
+      "postcode": "6171",
+      "info": {
+        "name": "白湖（Whitelakes Brewing）",
+        "desc": "Whitelakes Brewing在巴尔迪维斯（Baldivis），1441 Mandurah Road，俯瞰Walyungup湖。酿酒厅周五至周日开放；同址旁有Vernon Arms酒馆可每日点其啤酒。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "皮尔区湖畔精酿。Brewhouse挂自产系列与专属菜单；旁酒馆亦可点同牌啤酒。",
+          "subRegion": "皮尔（Peel）·巴尔迪维斯（Baldivis）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "近二十年酿酒经验的本地品牌。本条以Brewhouse访客门为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1441 Mandurah Road, Baldivis WA 6171。"
+          },
+          {
+            "label": "预约",
+            "text": "可先询。电话(08) 9524 2012（+61 8 9524 2012）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "Brewhouse可点龙头与餐；闭厅日可转旁酒馆。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1441 Mandurah Road, Baldivis WA 6171"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9524 2012（+61 8 9524 2012）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "酿酒厅：周五16:00–22:00；周六、周日11:00–22:00；周一至周四关闭（旁Vernon Arms常见每日开放）（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "泡沫班伯里",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Froth Craft Bunbury",
+      "region": "西澳大利亚州·班伯里（Bunbury）",
+      "town": "Bunbury",
+      "postcode": "6230",
+      "info": {
+        "name": "泡沫班伯里（Froth Craft Bunbury）",
+        "desc": "Froth Craft Bunbury在班伯里（Bunbury），12 Victoria Street。每日中午至较晚；现场酿造，多龙头与亚洲风味餐。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "班伯里港区酿酒吧。现场酿造多罐；餐偏亚洲融合。",
+          "subRegion": "班伯里（Bunbury）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "Froth品牌西南岸点。散客可入，可订位。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "12 Victoria Street, Bunbury WA 6230。"
+          },
+          {
+            "label": "预约",
+            "text": "可订位。电话0407 718 751（+61 407 718 751）；邮箱vm@frothbunbury.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "12 Victoria Street, Bunbury WA 6230"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0407 718 751（+61 407 718 751）；邮箱：vm@frothbunbury.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日12:00至较晚（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "泡沫埃克斯茅斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Froth Craft Exmouth",
+      "region": "西澳大利亚州·宁格鲁（Ningaloo）",
+      "town": "Exmouth",
+      "postcode": "6707",
+      "info": {
+        "name": "泡沫埃克斯茅斯（Froth Craft Exmouth）",
+        "desc": "Froth Craft Exmouth在埃克斯茅斯（Exmouth），5 Kennedy Street。每日约11:00至较晚；西北岸酿酒吧，服务宁格鲁游客。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "西北岸Froth接待点。自产精酿与全厨；面向宁格鲁珊瑚海岸访客。",
+          "subRegion": "宁格鲁（Ningaloo）·埃克斯茅斯（Exmouth）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "与班伯里点同品牌、独立街址。散客可入。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "5 Kennedy Street, Exmouth WA 6707。"
+          },
+          {
+            "label": "预约",
+            "text": "可先询。电话(08) 9949 1451（+61 8 9949 1451）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "5 Kennedy Street, Exmouth WA 6707"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9949 1451（+61 8 9949 1451）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约11:00至较晚（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "北桥",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Northbridge Brewing Company",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "Northbridge",
+      "postcode": "6003",
+      "info": {
+        "name": "北桥（Northbridge Brewing Company）",
+        "desc": "Northbridge Brewing Company在北桥（Northbridge），44 Lake Street。周三至周日开放；现场酿造的都市酿酒吧与全厨。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "北桥夜生活区酿酒吧。自产系列与他厂精选同挂；周四问答、周五现场、周六DJ。",
+          "subRegion": "珀斯（Perth）·北桥（Northbridge）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "都市酿酒吧。周一、周二关闭；Happy Hour常见每日两档。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "44 Lake Street, Northbridge WA 6003。"
+          },
+          {
+            "label": "预约",
+            "text": "可订位/包场。见官网 Book Now。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点自产啤酒与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "44 Lake Street, Northbridge WA 6003"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "见官网预订与联络表单"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三、周四11:00–22:00；周五、周六11:00至较晚；周日12:00–20:00；周一、周二关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "人迹",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Beaten Track Brewery",
+      "region": "西澳大利亚州·黄金原野（Goldfields）",
+      "town": "Kalgoorlie",
+      "postcode": "6432",
+      "info": {
+        "name": "人迹（Beaten Track Brewery）",
+        "desc": "Beaten Track Brewery在卡尔古利（Kalgoorlie），Shop 2/165–181 Hannan Street。每日开放；黄金原野小镇自产精酿与简餐。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "黄金原野独立微酿。汉南街接待；自产系列为主。",
+          "subRegion": "黄金原野（Goldfields）·卡尔古利（Kalgoorlie）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "内陆矿业城精酿点。平日下午开、周末中午开较常见。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Shop 2, 165–181 Hannan Street, Kalgoorlie WA 6432。"
+          },
+          {
+            "label": "预约",
+            "text": "可先询官网或现场。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Shop 2/165–181 Hannan Street, Kalgoorlie WA 6432"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "见官网 beatentrackbrewery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一–周四约16:00–20:00；周五、周六约11:00–20:00；周日约11:00–22:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "校园",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Campus Brewing",
+      "region": "西澳大利亚州·珀斯（Perth）",
+      "town": "Canning Vale",
+      "postcode": "6155",
+      "info": {
+        "name": "校园（Campus Brewing）",
+        "desc": "Campus Brewing坎宁维尔（Canning Vale）点在 Unit 3/176 Bannister Road。周一与周三至周日开放；试饮、外带与酒吧，厨房筹备中。",
+        "tags": [
+          "品鉴室",
+          "酒吧",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "工业区独立微酿。可试饮与灌桶外带；另有Wangara点，本条以Canning Vale主接待为准。",
+          "subRegion": "珀斯（Perth）·坎宁维尔（Canning Vale）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "偏生产兼龙头。周二关闭；功能包场可询。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Unit 3/176 Bannister Road, Canning Vale WA 6155。"
+          },
+          {
+            "label": "预约",
+            "text": "包场可询官网邮箱。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可试饮与外带。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "酒吧",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Unit 3/176 Bannister Road, Canning Vale WA 6155"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "见官网 campusbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一、周三、周四10:30–17:30；周五10:00–18:00；周六、周日10:00–17:00；周二关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "灌木棚",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bush Shack Brewery",
+      "region": "西澳大利亚州·弗格森谷（Ferguson Valley）",
+      "town": "Ferguson",
+      "postcode": "6236",
+      "info": {
+        "name": "灌木棚（Bush Shack Brewery）",
+        "desc": "Bush Shack Brewery在弗格森（Ferguson），791 Ferguson Road，班伯里外约20分钟。周一与周四至周日开放；山谷酿酒餐厅。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "弗格森谷乡村精酿。自产啤酒配山谷午餐向接待。",
+          "subRegion": "弗格森谷（Ferguson Valley）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "班伯里近郊山谷点。周二、周三关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "791 Ferguson Road, Ferguson WA 6236。"
+          },
+          {
+            "label": "预约",
+            "text": "建议订位。电话(08) 9728 3553（+61 8 9728 3553）；邮箱bookings@bushshackbrewery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "791 Ferguson Road, Ferguson WA 6236"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9728 3553（+61 8 9728 3553）；邮箱：bookings@bushshackbrewery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一11:00–16:00；周四、周五11:00–16:00；周六10:00–17:00；周日10:00–16:00；周二、周三关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "奥西",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Occy's Dunsborough",
+      "region": "西澳大利亚州·玛格丽特河（Margaret River）",
+      "town": "Dunsborough",
+      "postcode": "6281",
+      "info": {
+        "name": "奥西（Occy's Dunsborough）",
+        "desc": "Occy's Dunsborough在邓斯伯勒（Dunsborough），12/34 Dunn Bay Road。周二至周日开放；自酿啤酒与约18龙头，餐吧向。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "玛格丽特河（Margaret River）邓斯伯勒独立酿酒吧。现场酿造；厨房偏澳式酒馆。",
+          "subRegion": "玛格丽特河（Margaret River）·邓斯伯勒（Dunsborough）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "当地人气酿酒吧；建议订位。周一关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "12/34 Dunn Bay Road, Dunsborough WA 6281。"
+          },
+          {
+            "label": "预约",
+            "text": "建议电话或Messenger订位。电话(08) 9756 7777（+61 8 9756 7777）；邮箱beerbrothers@wn.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "12/34 Dunn Bay Road, Dunsborough WA 6281"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9756 7777（+61 8 9756 7777）；邮箱：beerbrothers@wn.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二–周四12:00–20:00；周五、周六12:00–20:30；周日12:00–19:30；周一关闭（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "楔尾鹰",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Wedgetail Brewing",
+      "region": "西澳大利亚州·皮尔（Peel）",
+      "town": "Falcon",
+      "postcode": "6210",
+      "info": {
+        "name": "楔尾鹰（Wedgetail Brewing）",
+        "desc": "Wedgetail Brewing在法尔肯（Falcon），1/22 Galbraith Loop。每日11:00起至较晚；现场酿造与厨房。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "皮尔（Peel）区独立精酿。核心系列含Pilsner、Pale Ale、IPA与Double Red Ale。",
+          "subRegion": "皮尔（Peel）·法尔肯（Falcon）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "西澳本地经营；餐点可配非自产酒饮，须按生产者牌照规定。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1/22 Galbraith Loop, Falcon WA 6210。珀斯以南约一小时车程。"
+          },
+          {
+            "label": "预约",
+            "text": "可致电确认。电话0473 623 994（+61 473 623 994）；邮箱info@wedgetailbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1/22 Galbraith Loop, Falcon WA 6210"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0473 623 994（+61 473 623 994）；邮箱：info@wedgetailbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一–周日11:00至较晚（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "刺草凯布尔海滩",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Spinifex Brewery Cable Beach",
+      "region": "西澳大利亚州·金伯利（Kimberley）",
+      "town": "Cable Beach",
+      "postcode": "6726",
+      "info": {
+        "name": "刺草凯布尔海滩（Spinifex Brewery Cable Beach）",
+        "desc": "Spinifex Brewery Cable Beach在凯布尔海滩（Cable Beach），7 Sanctuary Road。周一至周四傍晚起、周五至周日中午起；现场6HL酿造与厨房、儿童游乐区。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "金伯利（Kimberley）布鲁姆（Broome）区酿酒吧。中强度系列现场酿造；菜单偏现代澳式与披萨。",
+          "subRegion": "金伯利（Kimberley）·凯布尔海滩（Cable Beach）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "与已列Matso's Broome不同街址；家庭友好户外。厨房最晚点餐约20:30。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "7 Sanctuary Road, Cable Beach WA 6726。"
+          },
+          {
+            "label": "预约",
+            "text": "可致电确认。电话(08) 7665 8529（+61 8 7665 8529）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "7 Sanctuary Road, Cable Beach WA 6726"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 7665 8529（+61 8 7665 8529）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一–周四16:00–21:00；周五、周六12:00–21:30；周日12:00–21:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "西北",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "North West Brewing Co",
+      "region": "西澳大利亚州·皮尔巴拉（Pilbara）",
+      "town": "Karratha",
+      "postcode": "6714",
+      "info": {
+        "name": "西北（North West Brewing Co）",
+        "desc": "North West Brewing Co在卡拉萨（Karratha），100 Mooligunn Road。每日11:00–22:00；现场酿造与午晚餐。",
+        "tags": [
+          "品鉴室",
+          "餐厅",
+          "啤酒"
+        ],
+        "terroir": {
+          "summary": "皮尔巴拉（Pilbara）卡拉萨独立精酿。系列含Pilbara Pale Ale等；本地经营。",
+          "subRegion": "皮尔巴拉（Pilbara）·卡拉萨（Karratha）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "卡拉萨首家精酿；有接驳巴士Bazza（约16:00起，需电话预约）。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "100 Mooligunn Road, Karratha WA 6714（工业区）。可约接驳巴士。"
+          },
+          {
+            "label": "预约",
+            "text": "接驳请电话。电话(08) 9197 2214（+61 8 9197 2214）；邮箱kresta@northwestbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点龙头与餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "100 Mooligunn Road, Karratha WA 6714"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(08) 9197 2214（+61 8 9197 2214）；邮箱：kresta@northwestbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–22:00（AWST，澳大利亚西部标准时间）"
+          }
+        ]
+      }
+    }
+  ]
+}

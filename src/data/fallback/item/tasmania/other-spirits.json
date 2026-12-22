@@ -1,0 +1,2847 @@
+{
+  "subNavPath": "other-spirits",
+  "subNavName": "其它酒类酒庄",
+  "isShow": true,
+  "itemData": [
+    {
+      "title": "格兰德维",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Grandvewe",
+      "region": "塔斯马尼亚·伯奇斯湾（Birchs Bay）",
+      "town": "Birchs Bay",
+      "postcode": "7162",
+      "info": {
+        "name": "格兰德维（Grandvewe）",
+        "desc": "Grandvewe Tasting House在伯奇斯湾（Birchs Bay），59 Devlyns Road。与Hartshorn Distillery共用门店。周五至周一11:00–15:00。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "有机绵羊乳酪与Hartshorn羊乳清烈酒同场。北望当特卡斯托海峡（D’Entrecasteaux Channel），南望布鲁尼岛（Bruny Island）。",
+          "subRegion": "伯奇斯湾（Birchs Bay）",
+          "style": "羊乳清金酒与伏特加、绵羊奶酪"
+        },
+        "story": {
+          "summary": "接待点即农场品鉴屋。另有Ewe Care羊乳护肤。与后条哈特肖恩共用同一门店。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "59 Devlyns Road, Birchs Bay TAS 7162。信箱PO Box 50 Woodbridge TAS 7162。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6267 4099。info@grandvewe.com.au；网店订单orders@grandvewe.com.au。私导每日可订。圣诞、节礼日、耶稣受难日关闭。"
+          },
+          {
+            "label": "品鉴",
+            "text": "工作人员带品奶酪与Hartshorn酒。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "59 Devlyns Road, Birchs Bay TAS 7162"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6267 4099（+61 3 6267 4099）；邮箱：info@grandvewe.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周一11:00–15:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "红砖路",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Red Brick Road Ciderworks",
+      "region": "塔斯马尼亚·德洛兰（Deloraine）",
+      "town": "Deloraine",
+      "postcode": "7304",
+      "info": {
+        "name": "红砖路（Red Brick Road Ciderworks）",
+        "desc": "Red Brick Road Ciderworks在德洛兰（Deloraine）。现用官网写周二至周日12:00起，未写打烊。以苹果酒为主，名称带Distillery，官网未写烈酒门店。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "塔州水果苹果酒与梨酒。联系页写酿酒Corey Baker与Karina Dambergs。",
+          "subRegion": "德洛兰（Deloraine）",
+          "style": "苹果酒、梨酒"
+        },
+        "story": {
+          "summary": "现域名redbrickroad.com.au几乎只有钟点。门牌、电话来自同品牌redbrickroadcider.com.au联系页。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Ciderworks：30 East Parade, Deloraine TAS 7304。"
+          },
+          {
+            "label": "预约",
+            "text": "Corey 0438 671 418；Karina 0417 660 452。邮箱hello@redbrickroadcider.com.au。打烊建议出发前问。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "30 East Parade, Deloraine TAS 7304"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0438 671 418（+61 438 671 418）、0417 660 452（+61 417 660 452）；邮箱：hello@redbrickroadcider.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周日12:00起，打烊建议联系（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "苏利文斯科夫",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sullivans Cove Distillery",
+      "region": "塔斯马尼亚·剑桥（Cambridge）",
+      "town": "Cambridge",
+      "postcode": "7170",
+      "info": {
+        "name": "苏利文斯科夫（Sullivans Cove Distillery）",
+        "desc": "Sullivans Cove Distillery在Cambridge的Lamb Place。可做威士忌品鉴与导览，访客体验每天开放。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "剑桥（Cambridge）Lamb Place的单一麦芽威士忌蒸馏厂，品鉴与导览在同一址。",
+          "subRegion": "剑桥（Cambridge）",
+          "style": "威士忌品鉴与导览"
+        },
+        "story": {
+          "summary": "访客体验每日开放。导览通常在14:00，建议先预约。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "建议提前预约，尤其是导览。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1/10 Lamb Place, Cambridge TAS 7170"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "03 6248 5399 / info@sullivanscove.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00am–16:30；导览通常14:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "第四十四条",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Section 44 Distillery",
+      "region": "塔斯马尼亚·剑桥（Cambridge）",
+      "town": "Cambridge",
+      "postcode": "7170",
+      "info": {
+        "name": "第四十四条（Section 44 Distillery）",
+        "desc": "Section 44 Distillery在剑桥（Cambridge），官网写可到4 Lamb Place取瓶。未写品鉴室钟点。",
+        "tags": [
+          "取瓶"
+        ],
+        "terroir": {
+          "summary": "霍巴特（Hobart）外小批量。网店有Hobart Dry Gin、Lemon Myrtle Gin、Masala Gin与Preamble Series威士忌。",
+          "subRegion": "剑桥（Cambridge）",
+          "style": "金酒、单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "首页写创办人Andrew Patten、Raj Charan Singh与Stephen Parry。酒牌90599。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "取瓶：4 Lamb Place, Cambridge。官网未写邮编。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0469 830 492。admin@section44.com.au。到访前确认是否接待。"
+          }
+        ],
+        "services": [
+          "取瓶"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "4 Lamb Place, Cambridge TAS 7170"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0469 830 492（+61 469 830 492）；邮箱：admin@section44.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "建议联系"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布鲁尼精神",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Spirit Of Bruny",
+      "region": "塔斯马尼亚·布鲁尼岛（Bruny Island）",
+      "town": "Simpsons Bay",
+      "postcode": "7150",
+      "info": {
+        "name": "布鲁尼精神（Spirit Of Bruny）",
+        "desc": "Spirit of Bruny在布鲁尼岛（Bruny Island）辛普森湾（Simpsons Bay），391 Simpsons Bay Rd。Visit写品鉴室须预约，季节性提供品鉴桨。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "岛上微蒸馏。首页写金酒与伏特加，用本地原料。买700毫升可免品鉴桨费用。",
+          "subRegion": "辛普森湾（Simpsons Bay）",
+          "style": "金酒、伏特加"
+        },
+        "story": {
+          "summary": "买瓶可先电话。岛上零售点首页写Get Shucked、Pennicott游客中心、Hotel Bruny、Izzy Bar与Margate的Hopfields。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "391 Simpsons Bay Rd, Bruny Island。官网未写完整邮编，TAS常用7150。"
+          },
+          {
+            "label": "预约",
+            "text": "须预约。电话0428 390 393。spiritofbruny@gmail.com。Visit写同时看其站点与地图。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴桨25澳元，买任意700毫升免收。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "391 Simpsons Bay Rd, Simpsons Bay TAS 7150"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0428 390 393（+61 428 390 393）；邮箱：spiritofbruny@gmail.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "建议联系"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布鲁尼精神",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Spirit Of Bruny",
+      "region": "塔斯马尼亚·布鲁尼岛（Bruny Island）",
+      "town": "Simpsons Bay",
+      "postcode": "7150",
+      "info": {
+        "name": "布鲁尼精神（Spirit Of Bruny）",
+        "desc": "Spirit of Bruny在布鲁尼岛的Simpsons Bay，主做金酒与伏特加。官网现写体验暂不开放，但可联系进行瓶装销售。",
+        "tags": [
+          "瓶装销售",
+          "金酒",
+          "伏特加"
+        ],
+        "terroir": {
+          "summary": "布鲁尼岛辛普森湾的小规模蒸馏，做金酒和伏特加。这一条按官网近况：体验暂不开放，瓶装销售需先联系。",
+          "subRegion": "辛普森湾（Simpsons Bay）",
+          "style": "金酒、伏特加"
+        },
+        "story": {
+          "summary": "同名的另一条写了须预约的品鉴室。本条不重复那套钟点，只记体验暂停后的瓶装销售。"
+        },
+        "visitGuide": [
+          {
+            "label": "参观",
+            "text": "官网写目前不提供体验，建议先联系确认瓶装销售与取货安排。"
+          }
+        ],
+        "services": [
+          "瓶装销售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "391 Simpsons Bay Rd, Simpsons Bay TAS 7150"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "0428 390 393 / spiritofbruny@gmail.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "目前不提供体验；瓶装销售建议先联系确认"
+          }
+        ]
+      }
+    },
+    {
+      "title": "卡林顿磨坊蒸馏厂",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Callington Mill Distillery",
+      "region": "塔斯马尼亚中部·奥特兰兹（Oatlands）",
+      "town": "Oatlands",
+      "postcode": "7120",
+      "info": {
+        "name": "卡林顿磨坊蒸馏厂（Callington Mill Distillery）",
+        "desc": "Callington Mill Distillery在Oatlands的Mill Lane。旗舰蒸馏厂与酒窖门每日开放，另在Hobart有威士忌酒廊。",
+        "tags": [
+          "品鉴室",
+          "导览",
+          "威士忌"
+        ],
+        "terroir": {
+          "summary": "奥特兰兹（Oatlands）Mill Lane的旗舰蒸馏厂与酒窖门。霍巴特另有威士忌酒廊，本条地址只写奥特兰兹。",
+          "subRegion": "奥特兰兹（Oatlands）",
+          "style": "威士忌品鉴与导览"
+        },
+        "story": {
+          "summary": "奥特兰兹酒窖门每日开放。导览和霍巴特的餐饮品鉴可在官网预约。"
+        },
+        "visitGuide": [
+          {
+            "label": "预约",
+            "text": "可在官网预约Oatlands导览及Hobart餐饮品鉴。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "6 Mill Lane, Oatlands TAS 7120"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "+61 482 509 019 / info@callingtonmilldistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00am–16:00"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布里德波特蒸馏",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bridport Distilling Co",
+      "region": "塔斯马尼亚·布里德波特（Bridport）",
+      "town": "Bridport",
+      "postcode": "7262",
+      "info": {
+        "name": "布里德波特蒸馏（Bridport Distilling Co）",
+        "desc": "Bridport Distilling Co接待点在布里德波特（Bridport），101 Main Street。官网未写钟点。网店取货在斯科特斯代尔（Scottsdale）Little Rivers Brewing Co。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "东北岸小批量金酒与利口酒。About写场地问讯走St Marks Bridport。",
+          "subRegion": "布里德波特（Bridport）",
+          "style": "金酒、利口酒"
+        },
+        "story": {
+          "summary": "第三方钟点不采用。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "接待：101 Main Street, Bridport。取货：22 Victoria Street, Scottsdale。"
+          },
+          {
+            "label": "预约",
+            "text": "场地、菜单、订位：(03) 6356 1368，admin@stmarksbridport.com。网店与批发：0488 008 346，admin@bridportdistillingco.com.au。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "101 Main Street, Bridport TAS 7262"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "场地：(03) 6356 1368（+61 3 6356 1368）；网店：0488 008 346（+61 488 008 346）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "建议联系"
+          }
+        ]
+      }
+    },
+    {
+      "title": "阿尔伯特",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "The Albert Brewery",
+      "region": "塔斯马尼亚·穆纳（Moonah）",
+      "town": "Moonah",
+      "postcode": "7009",
+      "info": {
+        "name": "阿尔伯特（The Albert Brewery）",
+        "desc": "The Albert Brewery在穆纳（Moonah），73–75 Albert Road。Taproom页写周三周四15:00–21:00，周五周六12:00–21:00，周日12:00–20:00。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "30百升厂内吧。Taproom写核心拉格、限量拉格，以及塔州葡萄酒与苹果酒。",
+          "subRegion": "穆纳（Moonah）",
+          "style": "拉格"
+        },
+        "story": {
+          "summary": "周五至周日厂内停车场关闭，停Albert Road、Gormanston Road或Gatehouse Street。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "73-75 Albert Road, Moonah TAS 7009。周三周四可用厂内车位。"
+          },
+          {
+            "label": "预约",
+            "text": "吧台taproom@thealbertbrewery.com.au。批发sales@thealbertbrewery.com.au。官网Contact无电话。"
+          },
+          {
+            "label": "品鉴",
+            "text": "周五12:00起有约30分钟导览，25澳元含品鉴盘。厨房时段短于酒吧。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "73-75 Albert Road, Moonah TAS 7009"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：taproom@thealbertbrewery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四15:00–21:00，周五至周六12:00–21:00，周日12:00–20:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "威利史密斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Willie Smith's",
+      "region": "塔斯马尼亚南部·休恩谷（Huon Valley）",
+      "town": "Grove",
+      "postcode": "7109",
+      "info": {
+        "name": "威利史密斯（Willie Smith's）",
+        "desc": "Willie Smith's Apple Shed在格罗夫（Grove），2064 Huon Highway，休恩谷有机苹果酒庄园门店。周一至周四10:00–16:00，周五10:00–21:00，周六至周日10:00–17:00。可品苹果酒、看苹果博物馆，同址有Charles Oates蒸馏体验。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "博物馆"
+        ],
+        "terroir": {
+          "summary": "家族果园自1888年起；有机苹果就地压榨、发酵、装瓶。招牌有Gold、Organic与无酒精苹果酒；另有苹果烈酒。",
+          "subRegion": "休恩谷（Huon Valley）·格罗夫（Grove）",
+          "style": "有机苹果酒、苹果烈酒"
+        },
+        "story": {
+          "summary": "第四代Andrew Smith经营。Apple Shed原为1942年苹果包装棚，现为酒窖门、餐厅与博物馆。周五晚现场音乐，周六常有手作市集。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "2064 Huon Highway, Grove TAS 7109。霍巴特以南约25分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "餐厅建议订位。电话(03) 6266 4345（+61 3 6266 4345）；邮箱appleshed@williesmiths.com.au。圣诞关闭。周六打烊或因私人活动变动，出发前可查Facebook。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品苹果酒桨与苹果烈酒。另有蒸馏导览。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2064 Huon Highway, Grove TAS 7109"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6266 4345（+61 3 6266 4345）；邮箱：appleshed@williesmiths.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四10:00–16:00，周五10:00–21:00，周六至周日10:00–17:00；公休日多为10:00–16:00；圣诞关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "佩根",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Pagan Cider",
+      "region": "塔斯马尼亚南部·休恩谷（Huon Valley）",
+      "town": "Cradoc",
+      "postcode": "7109",
+      "info": {
+        "name": "佩根（Pagan Cider）",
+        "desc": "Pagan Cider在克拉多克（Cradoc），7891 Channel Highway，樱桃园旁的休恩谷苹果酒门店。工作日11:00–16:00，周末11:00–17:00。八个龙头，可品桨、外带与growler续杯。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "无添加糖的苹果、梨、樱桃气泡酒，以及当季小批量果酒。全线无麸质、素食友好。自称澳大利亚最南苹果酒酒窖门。",
+          "subRegion": "休恩谷（Huon Valley）·克拉多克（Cradoc）",
+          "style": "苹果酒、梨酒、樱桃酒"
+        },
+        "story": {
+          "summary": "Pagan Shed在工作樱桃园旁。团体导赏可预约樱桃棚，人均约15澳元，需提前一周预付。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "7891 Channel Highway, Cradoc TAS 7109。锡格尼特（Cygnet）以北约4公里，霍巴特以南约45分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "散客可走入；团体导赏邮件cellardoor@pagancider.com.au。电话0448 882 948（+61 448 882 948）。公休日关闭。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴桨在打烊前20分钟截止。可外带与growler续杯。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "7891 Channel Highway, Cradoc TAS 7109"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0448 882 948（+61 448 882 948）；邮箱：cellardoor@pagancider.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "工作日11:00–16:00，周末11:00–17:00；公休日关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "斯普雷顿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Spreyton Cider Co",
+      "region": "塔斯马尼亚西北·阿伯丁（Aberdeen）",
+      "town": "Aberdeen",
+      "postcode": "7310",
+      "info": {
+        "name": "斯普雷顿（Spreyton Cider Co）",
+        "desc": "Spreyton Cider Co在阿伯丁（Aberdeen），6 Melrose Road，果园旁的西北岸苹果酒酒窖门。每日10:00–17:00，周五至20:00。餐厅午餐每日，周五晚可订晚餐。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "自有果园苹果做酒；门店亦有姜啤、啤酒与本地烈酒零售。品鉴桨含一杯可带走的最爱口味。",
+          "subRegion": "西北岸·阿伯丁（Aberdeen）/斯普雷顿（Spreyton）",
+          "style": "苹果酒、姜啤"
+        },
+        "story": {
+          "summary": "德文港（Devonport）或拉特罗布（Latrobe）约10分钟。Tasting Trail啤酒苹果酒路线站点。公休日关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "6 Melrose Road, Aberdeen TAS 7310（Sheffield Road与Melrose Road转角）。"
+          },
+          {
+            "label": "预约",
+            "text": "午餐、周五晚与现场音乐建议订位。电话(03) 6427 3664（+61 3 6427 3664）；邮箱cidery@spreytonciderco.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可做导赏品鉴桨。厨房约11:30–15:30，周五至19:00。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "6 Melrose Road, Aberdeen TAS 7310"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6427 3664（+61 3 6427 3664）；邮箱：cidery@spreytonciderco.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00，周五至20:00；公休日关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "弗兰克苹果酒屋",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Frank's Cider House",
+      "region": "塔斯马尼亚南部·休恩谷（Huon Valley）",
+      "town": "Franklin",
+      "postcode": "7113",
+      "info": {
+        "name": "弗兰克苹果酒屋（Frank's Cider House）",
+        "desc": "Frank's Cider House & Café在富兰克林（Franklin），3328 Huon Highway。休恩谷苹果酒屋与咖啡馆，常年约每日10:00–16:00开放（部分来源写平日9:30起）。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "休恩谷公路沿线。自家与本地水果苹果酒，咖啡馆供应轻食。Tasmanian Cider Trail站点。",
+          "subRegion": "休恩谷（Huon Valley）·富兰克林（Franklin）",
+          "style": "苹果酒"
+        },
+        "story": {
+          "summary": "Discover Tasmania列入休恩谷餐饮点。部分公休日或关闭，出发前建议电话确认。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "3328 Huon Highway, Franklin TAS 7113。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6266 3828（+61 3 6266 3828）。邮箱常见naomie@franklincider.com.au或ciderbar@frankscider.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "酒屋可品自家苹果酒并搭配咖啡馆餐食。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "3328 Huon Highway, Franklin TAS 7113"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6266 3828（+61 3 6266 3828）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "约每日10:00–16:00（部分日或9:30起）；建议出发前确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "普伦蒂",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Plenty Cider",
+      "region": "塔斯马尼亚·德文特谷（Derwent Valley）",
+      "town": "Plenty",
+      "postcode": "7140",
+      "info": {
+        "name": "普伦蒂（Plenty Cider）",
+        "desc": "Plenty Cider在普伦蒂（Plenty），41 Salmon Ponds Road，正对Salmon Ponds。新酒厂酒窖门冬季周六至周日11:00–16:00。大型团体或非常规时段须预约。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "德文特谷家族苹果酒。新诺福尔（New Norfolk）再往前约15分钟。曾获全国苹果酒奖项。",
+          "subRegion": "德文特谷（Derwent Valley）·普伦蒂（Plenty）",
+          "style": "苹果酒"
+        },
+        "story": {
+          "summary": "Adam与Grace D'Arcy经营。周末常有餐车，以Facebook活动页为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "41 Salmon Ponds Road, Plenty TAS 7140。正对Salmon Ponds。"
+          },
+          {
+            "label": "预约",
+            "text": "散客周末可走入；大型团体或非常规时段邮件grace@plentycider.com.au。电话Adam 0488 448 427、Grace 0407 519 338。"
+          },
+          {
+            "label": "品鉴",
+            "text": "酒窖门可品自家苹果酒。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "41 Salmon Ponds Road, Plenty TAS 7140"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0488 448 427（+61 488 448 427）、0407 519 338（+61 407 519 338）；邮箱：grace@plentycider.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "冬季周六至周日11:00–16:00；其他时段须预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "两米高",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Two Metre Tall",
+      "region": "塔斯马尼亚·德文特谷（Derwent Valley）",
+      "town": "Hayes",
+      "postcode": "7140",
+      "info": {
+        "name": "两米高（Two Metre Tall）",
+        "desc": "Two Metre Tall农场酒厂在海斯（Hayes），2862 Lyell Highway。Farm Bar约周四至周日12:00–16:30；市集日关闭。手抽农场艾尔与苹果酒导赏品鉴，可自带野餐。",
+        "tags": [
+          "品鉴室",
+          "可预约"
+        ],
+        "terroir": {
+          "summary": "德文特谷农场艾尔与苹果酒。新诺福尔（New Norfolk）约12公里，霍巴特约50分钟。木火BBQ可自用，非餐厅。",
+          "subRegion": "德文特谷（Derwent Valley）·海斯（Hayes）",
+          "style": "农场艾尔、苹果酒"
+        },
+        "story": {
+          "summary": "散客无需订位。严格禁止自带酒精。狗须牵绳。下一档市集日以官网Visit页为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "2862 Lyell Highway, Hayes TAS 7140。Lyell Highway沿线看路牌。"
+          },
+          {
+            "label": "预约",
+            "text": "散客可走入；疑问电话Jane 0400 969 677（+61 400 969 677）；邮箱vertigo@2mt.com.au。市集日关闭。"
+          },
+          {
+            "label": "品鉴",
+            "text": "导赏品鉴农场艾尔与苹果酒；可买瓶。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2862 Lyell Highway, Hayes TAS 7140"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0400 969 677（+61 400 969 677）；邮箱：vertigo@2mt.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "约周四至周日12:00–16:30；市集日关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布雷迪瞭望台",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Brady's Lookout Cider",
+      "region": "塔斯马尼亚·罗斯维尔斯（Rosevears）",
+      "town": "Rosevears",
+      "postcode": "7277",
+      "info": {
+        "name": "布雷迪瞭望台（Brady's Lookout Cider）",
+        "desc": "Brady's Lookout Cider在罗斯维尔斯（Rosevears），Unit 7/9 Craythorne Road。常规周日11:00–16:00。官网Experiences写2026年5月至11月底因改建关闭，预计2026年12月起再开放；到访前务必确认。",
+        "tags": [
+          "品鉴室",
+          "装修中"
+        ],
+        "terroir": {
+          "summary": "塔玛谷（Tamar Valley）酒路线上的苹果酒作坊。周六常现身朗塞斯顿Harvest Market。",
+          "subRegion": "塔玛谷（Tamar Valley）·罗斯维尔斯（Rosevears）",
+          "style": "苹果酒"
+        },
+        "story": {
+          "summary": "【装修】酒窖门2026年5月至11月底改建暂停接待，计划2026年12月重开。季节与私人活动也会调整钟点。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Unit 7/9 Craythorne Road, Rosevears TAS 7277（The Dales）。朗塞斯顿约30分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "改建期请先联系。电话0431 010 300（+61 431 010 300）；邮箱info@bradyslookoutcider.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "重开后常规周日酒窖门；具体以官网与Facebook为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Unit 7/9 Craythorne Road, Rosevears TAS 7277"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0431 010 300（+61 431 010 300）；邮箱：info@bradyslookoutcider.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "常规周日11:00–16:00；2026年5月至11月底改建关闭，预计2026年12月重开（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "斑点狗",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Spotty Dog Brewery",
+      "region": "塔斯马尼亚·德文特帕克（Derwent Park）",
+      "town": "Derwent Park",
+      "postcode": "7009",
+      "info": {
+        "name": "斑点狗（Spotty Dog Brewery）",
+        "desc": "Spotty Dog Brewery & Taphouse在德文特帕克（Derwent Park），11 Bender Drive，威尔士亲王湾（Prince of Wales Bay）。周三至周六12:00至较晚，周日12:00–17:00。厂内龙头与炸鸡等简餐。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "霍巴特工业湾区精酿。淡啤、拉格、IPA与塔州水果酸啤轮换。去MONA途经附近。",
+          "subRegion": "大霍巴特·德文特帕克（Derwent Park）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "有遮盖停车。团体与活动可询订位。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "11 Bender Drive, Derwent Park TAS 7009。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0408 692 082（+61 408 692 082）；邮箱taphouse@spottydogbrewers.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点轮换品鉴桨。厨房约打烊前收档。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "11 Bender Drive, Derwent Park TAS 7009"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0408 692 082（+61 408 692 082）；邮箱：taphouse@spottydogbrewers.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周六12:00至较晚，周日12:00–17:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "巴顿斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Buttons Brewing",
+      "region": "塔斯马尼亚西北·阿尔弗斯通（Ulverstone）",
+      "town": "Ulverstone",
+      "postcode": "7315",
+      "info": {
+        "name": "巴顿斯（Buttons Brewing）",
+        "desc": "Buttons Brewing Cellar Door在阿尔弗斯通（Ulverstone），32 Short Street，生产厂内酒窖门。周五与周日16:00–19:00。可坐在罐体与粮袋间品核心款与限量龙头。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "西北岸小批量精酿。约12个龙头，含酒窖门独家与实验款。Tasting Trail站点。",
+          "subRegion": "西北岸·阿尔弗斯通（Ulverstone）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "工作酒厂环境；常有餐车与现场音乐，以官网与社交为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "32 Short Street, Ulverstone TAS 7315。"
+          },
+          {
+            "label": "预约",
+            "text": "固定开放日可走入。电话0408 074 751（+61 408 074 751）；邮箱josh@buttonsbrewing.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "核心款与限量龙头；可外带。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "32 Short Street, Ulverstone TAS 7315"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0408 074 751（+61 408 074 751）；邮箱：josh@buttonsbrewing.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五与周日16:00–19:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "岛州",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Island State Brewing",
+      "region": "塔斯马尼亚·德文港（Devonport）",
+      "town": "Devonport",
+      "postcode": "7310",
+      "info": {
+        "name": "岛州（Island State Brewing）",
+        "desc": "Island State Brewing在德文港（Devonport），17 Oldaker Street。周三至周四15:00–21:00，周五至周六13:00–22:00；周日冬季关闭，周一周二关闭。厂内龙头吧与带顶啤酒花园。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "德文港独立精酿。约16个龙头；亦有本地葡萄酒与烈酒。可订酒厂导览与四杯品鉴。",
+          "subRegion": "西北岸·德文港（Devonport）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "可搭配邻店Frankie J's披萨或到访餐车。Spirit of Tasmania抵港后方便落脚。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "17 Oldaker Street, Devonport TAS 7310。"
+          },
+          {
+            "label": "预约",
+            "text": "导览建议联系。电话0438 698 969（+61 438 698 969）；邮箱scott@islandstatebrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点品鉴桨；导览含罐品与四杯飞行。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "17 Oldaker Street, Devonport TAS 7310"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0438 698 969（+61 438 698 969）；邮箱：scott@islandstatebrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四15:00–21:00，周五至周六13:00–22:00；周日冬季关闭；周一至周二关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "企鹅啤酒",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Penguin Beer Co",
+      "region": "塔斯马尼亚西北·企鹅镇（Penguin）",
+      "town": "Penguin",
+      "postcode": "7316",
+      "info": {
+        "name": "企鹅啤酒（Penguin Beer Co）",
+        "desc": "Penguin Beer Co在企鹅镇（Penguin），85 Main Road，滨海龙头吧。每日约12:00起营业至傍晚或晚上。本地精酿配墨西哥餐、汉堡与巴斯海峡景。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "西北岸海滨精酿。Tasting Trail啤酒苹果酒路线站点。",
+          "subRegion": "西北岸·企鹅镇（Penguin）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "海滨小镇主街位置。钟点或季节微调，出发前建议电话。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "85 Main Road, Penguin TAS 7316。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6160 1987（+61 3 6160 1987）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点本地龙头啤酒并配简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "85 Main Road, Penguin TAS 7316"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6160 1987（+61 3 6160 1987）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "约每日12:00起至傍晚或晚上；建议出发前确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "康穆尼恩",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Communion Brewing Co",
+      "region": "塔斯马尼亚·伯尼（Burnie）",
+      "town": "Burnie",
+      "postcode": "7320",
+      "info": {
+        "name": "康穆尼恩（Communion Brewing Co）",
+        "desc": "Communion Brewing Co在伯尼（Burnie），57 Wilmot Street。周一至周四12:00–21:00，周五至周六12:00–22:30，周日12:00–21:00。酿酒吧强调餐酒搭配与啤酒花园。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "伯尼酿酒吧。本地精酿配全球风味酒馆餐。Tasting Trail西北路线终点站之一。",
+          "subRegion": "西北岸·伯尼（Burnie）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "有卡座、长桌与树桌。暖季啤酒花园；常有现场音乐与trivia。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "57 Wilmot Street, Burnie TAS 7320。"
+          },
+          {
+            "label": "预约",
+            "text": "可订桌。电话(03) 6431 2141（+61 3 6431 2141）；邮箱hello@communionbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "龙头精酿配完整餐单。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "57 Wilmot Street, Burnie TAS 7320"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6431 2141（+61 3 6431 2141）；邮箱：hello@communionbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周四12:00–21:00，周五至周六12:00–22:30，周日12:00–21:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "小河",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Little Rivers Brewing Co",
+      "region": "塔斯马尼亚东北部·斯科茨代尔（Scottsdale）",
+      "town": "Scottsdale",
+      "postcode": "7260",
+      "info": {
+        "name": "小河（Little Rivers Brewing Co）",
+        "desc": "Little Rivers Brewing Co在斯科茨代尔（Scottsdale），22 Victoria Street。周三至周四与周末12:00–16:00，周五12:00–20:00；周一周二关闭。可品精酿桨、预调烈酒与当地披萨。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "东北岸精品龙头吧。亦售预调烈酒罐；披萨由Two Sisters供应。Bridport Distilling网店取货曾挂此址。",
+          "subRegion": "东北部·斯科茨代尔（Scottsdale）",
+          "style": "精酿啤酒、预调烈酒"
+        },
+        "story": {
+          "summary": "小型活动场地，有高脚桌与冬日壁炉。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "22 Victoria Street, Scottsdale TAS 7260。"
+          },
+          {
+            "label": "预约",
+            "text": "活动可询。电话(03) 6352 4886（+61 3 6352 4886）；邮箱admin@littlerivers.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "啤酒品鉴桨或烈酒飞行。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "22 Victoria Street, Scottsdale TAS 7260"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6352 4886（+61 3 6352 4886）；邮箱：admin@littlerivers.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四12:00–16:00，周五12:00–20:00，周六至周日12:00–16:00；周一至周二关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "啤酒花田",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hopfields Brewery",
+      "region": "塔斯马尼亚南部·马盖特（Margate）",
+      "town": "Margate",
+      "postcode": "7054",
+      "info": {
+        "name": "啤酒花田（Hopfields Brewery）",
+        "desc": "Hopfields Brewery在马盖特（Margate），1640 Channel Highway。周三至周日11:30起；周三至周四至21:30，周五至周六至22:00，周日至20:30。Channel Highway沿线精酿龙头吧。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "霍巴特以南Channel沿线。厂酿啤酒与餐食同场。",
+          "subRegion": "南部·马盖特（Margate）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "周一周二关闭。狗友好等细节以当日场馆为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1640 Channel Highway, Margate TAS 7054。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0418 640 523（+61 418 640 523）；邮箱hello@hopfieldsbrewery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "龙头精酿与简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1640 Channel Highway, Margate TAS 7054"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0418 640 523（+61 418 640 523）；邮箱：hello@hopfieldsbrewery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四11:30–21:30，周五至周六11:30–22:00，周日11:30–20:30；周一至周二关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "尚博尔斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Shambles Brewery",
+      "region": "塔斯马尼亚·霍巴特（Hobart）",
+      "town": "Hobart",
+      "postcode": "7000",
+      "info": {
+        "name": "尚博尔斯（Shambles Brewery）",
+        "desc": "Shambles Brewery在霍巴特（Hobart），222 Elizabeth Street。周三至周四16:00–22:00，周五至周六12:00至较晚，周日12:00–21:00。市中心精酿龙头吧。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "霍巴特北端Elizabeth Street酿酒吧。自家精酿与餐食。",
+          "subRegion": "霍巴特（Hobart）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "多数公休日关闭。以官网Venue/Contact为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "222 Elizabeth Street, Hobart TAS 7000。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6289 5639（+61 3 6289 5639）；邮箱info@shamblesbrewery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "龙头精酿。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "222 Elizabeth Street, Hobart TAS 7000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6289 5639（+61 3 6289 5639）；邮箱：info@shamblesbrewery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四16:00–22:00，周五至周六12:00至较晚，周日12:00–21:00；多数公休日关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "卡斯卡德",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Cascade Brewery",
+      "region": "塔斯马尼亚·南霍巴特（South Hobart）",
+      "town": "South Hobart",
+      "postcode": "7004",
+      "info": {
+        "name": "卡斯卡德（Cascade Brewery）",
+        "desc": "Cascade Brewery在南霍巴特（South Hobart），140 Cascade Road。澳大利亚历史最久啤酒厂之一。可订酿造导览与历史导览，含四杯品鉴桨；另有酒吧与遗产啤酒花园。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "惠灵顿山麓历史酒厂。导览走厂区后品Cascade系列。",
+          "subRegion": "南霍巴特（South Hobart）",
+          "style": "传统与系列啤酒"
+        },
+        "story": {
+          "summary": "导览须预约，提前约15分钟到场。酒吧/花园钟点与导览时刻以当日官网为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "140 Cascade Road, South Hobart TAS 7004。"
+          },
+          {
+            "label": "预约",
+            "text": "导览建议官网预订。电话(03) 6212 7801（+61 3 6212 7801）；邮箱tours@cascadebreweryco.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "酿造导览含四杯品鉴桨；亦可只去酒吧。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "140 Cascade Road, South Hobart TAS 7004"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6212 7801（+61 3 6212 7801）；邮箱：tours@cascadebreweryco.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "导览与酒吧钟点以官网当日为准；建议预约导览（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "洛特40",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Lot 40 Derby",
+      "region": "塔斯马尼亚东北·德比（Derby）",
+      "town": "Derby",
+      "postcode": "7264",
+      "info": {
+        "name": "洛特40（Lot 40 Derby）",
+        "desc": "Lot 40在德比（Derby），55 Main Street。同址Tin Valley Brewery精酿与Blue Trail金酒。咖啡馆约每日08:00–14:30；酒吧周一至周四16:30–21:00，周五至周六16:00–21:30，周日酒吧关闭。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "山地车小镇主街。厂内轮换IPA、拉格与传统艾尔；亦有金酒与调酒。可问酿造过程。",
+          "subRegion": "东北部·德比（Derby）",
+          "style": "精酿啤酒、金酒"
+        },
+        "story": {
+          "summary": "咖啡馆+酒吧+酿造+蒸馏一体。十月示例钟点如上，季节或变，以官网About为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "55 Main Street, Derby TAS 7264。"
+          },
+          {
+            "label": "预约",
+            "text": "大型活动可订。电话0490 396 492（+61 490 396 492）；邮箱info@lot40.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "Tin Valley龙头啤酒；金酒可品可买。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "55 Main Street, Derby TAS 7264"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0490 396 492（+61 490 396 492）；邮箱：info@lot40.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "咖啡馆约每日08:00–14:30；酒吧周一至周四16:30–21:00，周五至周六16:00–21:30，周日酒吧关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "杜凯恩",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Du Cane Brewing",
+      "region": "塔斯马尼亚·朗塞斯顿（Launceston）",
+      "town": "Launceston",
+      "postcode": "7250",
+      "info": {
+        "name": "杜凯恩（Du Cane Brewing）",
+        "desc": "Du Cane Brewing在朗塞斯顿（Launceston），60–64 Elizabeth Street。每日约12:00起：周一至周二至20:00，周三至周四至21:00，周五至周六至22:00，周日与公休日至20:00。酿酒吧与Dining Hall。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "朗塞斯顿市中心精酿与餐厅。厂酿啤酒配Dining Hall餐食。",
+          "subRegion": "朗塞斯顿（Launceston）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "官网Contact写beer@ducanebrewing.com.au。钟点以官网为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "60–64 Elizabeth Street, Launceston TAS 7250。"
+          },
+          {
+            "label": "预约",
+            "text": "邮箱beer@ducanebrewing.com.au。大型订位建议先联系。"
+          },
+          {
+            "label": "品鉴",
+            "text": "龙头精酿与餐厅餐食。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "60–64 Elizabeth Street, Launceston TAS 7250"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：beer@ducanebrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周二12:00–20:00，周三至周四12:00–21:00，周五至周六12:00–22:00，周日与公休日12:00–20:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "霍巴特精酿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hobart Brewing Co",
+      "region": "塔斯马尼亚·北霍巴特（North Hobart）",
+      "town": "North Hobart",
+      "postcode": "7000",
+      "info": {
+        "name": "霍巴特精酿（Hobart Brewing Co）",
+        "desc": "Hobart Brewing Co在北霍巴特（North Hobart），284 Argyle Street。周一至周五15:00起，周六至周日12:00起，每日开放。独立精酿厂与龙头吧，无桌位预订，无现金。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "厂酿啤酒在北霍巴特龙头吧现倒。2026年自Macquarie Point迁至Argyle Street。",
+          "subRegion": "大霍巴特·北霍巴特（North Hobart）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "独立经营。新址龙头吧开放后以走入为主；不接散客桌订，整场包场另询。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "284 Argyle Street, North Hobart TAS 7000。勿再前往旧址Evans Street。"
+          },
+          {
+            "label": "预约",
+            "text": "散客不接桌订，走入即可。电话(03) 6231 9779（+61 3 6231 9779）；邮箱info@hobartbrewingco.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "现倒厂酿与外带。仅刷卡。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "284 Argyle Street, North Hobart TAS 7000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6231 9779（+61 3 6231 9779）；邮箱：info@hobartbrewingco.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五15:00起，周六至周日12:00起；每日开放；打烊时段以当日场馆为准（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "深南",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Deep South Brewing Co",
+      "region": "塔斯马尼亚·北霍巴特（North Hobart）",
+      "town": "North Hobart",
+      "postcode": "7000",
+      "info": {
+        "name": "深南（Deep South Brewing Co）",
+        "desc": "Deep South Brewing Co在北霍巴特（North Hobart），220 Argyle Street。周二至周四16:00至较晚，周五至周六12:00至较晚；周日周一关闭。楼下可见酿造区，楼上夹层可餐。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "厂酿精酿，常见Pale、XPA、IPA与轮换桶。罐装亦见瓶店。",
+          "subRegion": "大霍巴特·北霍巴特（North Hobart）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "与Hobart Brewing Co同在Argyle Street一带。夹层与包间可办活动，大团建议预点。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "220 Argyle Street, North Hobart TAS 7000。"
+          },
+          {
+            "label": "预约",
+            "text": "活动与大团可邮件或电话。电话(03) 6231 9939（+61 3 6231 9939）；邮箱info@deepsouthbrewing.co。"
+          },
+          {
+            "label": "品鉴",
+            "text": "龙头厂酿与简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "220 Argyle Street, North Hobart TAS 7000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6231 9939（+61 3 6231 9939）；邮箱：info@deepsouthbrewing.co"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周四16:00至较晚，周五至周六12:00至较晚；周日至周一关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "比奇诺啤酒",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bicheno Beer Co",
+      "region": "塔斯马尼亚东岸·比奇诺（Bicheno）",
+      "town": "Bicheno",
+      "postcode": "7215",
+      "info": {
+        "name": "比奇诺啤酒（Bicheno Beer Co）",
+        "desc": "Bicheno Beer Co在比奇诺（Bicheno），57D Burgess Street，自巷道进入。周五至周六14:00–21:00，周日13:00–17:00。东岸主街巷内厂酿龙头吧。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "以东岸地名与人物为主题的小批量精酿。2025年5月起在此址常开龙头吧。",
+          "subRegion": "东岸·比奇诺（Bicheno）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "巷口近Blue Edge Bakery。狗友好等细节以当日场馆为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "57D Burgess Street, Bicheno TAS 7215（经巷道）。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0427 573 437（+61 427 573 437）；邮箱beer@bichenobeer.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "现倒厂酿。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "57D Burgess Street, Bicheno TAS 7215（经巷道）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0427 573 437（+61 427 573 437）；邮箱：beer@bichenobeer.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周六14:00–21:00，周日13:00–17:00；周一至周四关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布什客栈",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bush Inn Brewhouse",
+      "region": "塔斯马尼亚·德洛兰（Deloraine）",
+      "town": "Deloraine",
+      "postcode": "7304",
+      "info": {
+        "name": "布什客栈（Bush Inn Brewhouse）",
+        "desc": "Bush Inn Brewhouse在德洛兰（Deloraine），7–9 Meander Valley Road。周三至周六12:00–21:00；周日至周二关闭。1848年老客栈内的家庭纳米酿酒吧，现场小批量精酿与全日餐。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "店内酿造小批量精酿，亦售塔州烈酒与葡萄酒。招牌有本地食材风格如松露世涛等季节款。",
+          "subRegion": "米安德谷（Meander Valley）·德洛兰（Deloraine）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "Sheehan家族自1986年经营客栈；2023年起由Mike与Belinda改酿酒吧。有庭院与儿童沙池。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "7–9 Meander Valley Road, Deloraine TAS 7304。"
+          },
+          {
+            "label": "预约",
+            "text": "16:30后订位可电话；亦可走入。电话(03) 6362 2365（+61 3 6362 2365）；邮箱hello@bushinnbrewhouse.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "厂酿龙头与简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "7–9 Meander Valley Road, Deloraine TAS 7304"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6362 2365（+61 3 6362 2365）；邮箱：hello@bushinnbrewhouse.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周六12:00–21:00（厨房全日）；周日至周二关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "小绿人",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Little Green Men Brewing Co",
+      "region": "塔斯马尼亚·德洛兰（Deloraine）",
+      "town": "Deloraine",
+      "postcode": "7304",
+      "info": {
+        "name": "小绿人（Little Green Men Brewing Co）",
+        "desc": "Little Green Men Brewing Co在德洛兰（Deloraine），80 Emu Bay Road，British Hotel内。酒吧每日11:00–21:00；厨房约11:30–15:00与16:30–20:00；圣诞与节礼日关闭。店内小批量酿造。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "1859年老酒馆，2020年起现场酿造。常见酸啤、小麦、IPA、Porter与手抽艾尔等。",
+          "subRegion": "米安德谷（Meander Valley）·德洛兰（Deloraine）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "Tasting Trail站点。同场有小酒馆餐与瓶店；狗与儿童在规矩内欢迎。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "80 Emu Bay Road, Deloraine TAS 7304（British Hotel / Top Pub）。"
+          },
+          {
+            "label": "预约",
+            "text": "餐可电话。酿造线电话0457 696 928（+61 457 696 928）；酒吧亦可(03) 6362 2016（+61 3 6362 2016）；邮箱beers@littlegreenmenbrewing.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴桨与龙头精酿。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "80 Emu Bay Road, Deloraine TAS 7304"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0457 696 928（+61 457 696 928）；酒吧：(03) 6362 2016（+61 3 6362 2016）；邮箱：beers@littlegreenmenbrewing.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "酒吧每日11:00–21:00；厨房约11:30–15:00与16:30–20:00；圣诞与节礼日关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "布鲁尼啤酒",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bruny Island Beer Co",
+      "region": "塔斯马尼亚·布鲁尼岛大湾（Great Bay）",
+      "town": "Great Bay",
+      "postcode": "7150",
+      "info": {
+        "name": "布鲁尼啤酒（Bruny Island Beer Co）",
+        "desc": "Bruny Island Beer Co与Bruny Island Cheese Co同址酒窖门，在大湾（Great Bay），1807 Bruny Island Main Road。每日10:00–16:00。可免费试奶酪与厂酿啤酒，另有付费品鉴体验。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "岛上奶酪厂旁现场酿造。酒窖门菜单以自产奶酪、啤酒与调味品为主，不售咖啡甜点。",
+          "subRegion": "布鲁尼岛（Bruny Island）·大湾（Great Bay）",
+          "style": "精酿啤酒、奶酪"
+        },
+        "story": {
+          "summary": "渡轮上岸后沿主路约15分钟。付费品鉴含四款奶酪、现烤面包与厂酿啤酒，约40澳元/人，周一至周六11:30场，需预订。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1807 Bruny Island Main Road, Great Bay TAS 7150。自渡轮码头沿主路往Adventure Bay方向，左侧见招牌。"
+          },
+          {
+            "label": "预约",
+            "text": "散客酒窖门可走入；付费品鉴与8人以上团需预约。邮箱cellardoor@brunyislandcheese.com.au或cheese@brunyislandcheese.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "免费试吃试饮；深度品鉴约40澳元/人，价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1807 Bruny Island Main Road, Great Bay TAS 7150"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：cellardoor@brunyislandcheese.com.au；cheese@brunyislandcheese.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "矿工金",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Miners Gold Brewery",
+      "region": "塔斯马尼亚·比肯斯菲尔德（Beaconsfield）",
+      "town": "Beaconsfield",
+      "postcode": "7270",
+      "info": {
+        "name": "矿工金（Miners Gold Brewery）",
+        "desc": "Miners Gold Brewery在比肯斯菲尔德（Beaconsfield），5 West Street，金矿时代总工程师旧宅内。周三与周日约11:00–16:00，周四至周六约11:00–21:00。厂酿龙头吧与餐食。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "de Villiers家族经营；同场亦倒Ocho等合作款。有户外区与冬日壁炉。",
+          "subRegion": "西塔玛（West Tamar）·比肯斯菲尔德（Beaconsfield）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "场馆以金矿工程师宅为址。时段偶有变动，出发前可电话或订位系统核对。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "5 West Street, Beaconsfield TAS 7270。"
+          },
+          {
+            "label": "预约",
+            "text": "可订餐。电话(03) 6311 1891（+61 3 6311 1891）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "厂酿与合作精酿、简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "5 West Street, Beaconsfield TAS 7270"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6311 1891（+61 3 6311 1891）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三与周日约11:00–16:00，周四至周六约11:00–21:00；周一至周二关闭；请出发前核对（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "末礼",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Last Rites Brewing",
+      "region": "塔斯马尼亚·剑桥（Cambridge）",
+      "town": "Cambridge",
+      "postcode": "7170",
+      "info": {
+        "name": "末礼（Last Rites Brewing）",
+        "desc": "Last Rites Brewing在剑桥（Cambridge），3/18 Kennedy Drive。酒窖门周五至周六14:00–19:00；周五12:00–14:00可预约导览。新世界酒花向精酿，六龙头。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "核心有Horn of Diligence Pale Ale、She's no Bette Midler Red Ale、Dead Man's Revenge Black IPA，另轮换季节款。",
+          "subRegion": "煤河谷（Coal River Valley）·剑桥（Cambridge）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "由家庭酿酒爱好者起步，曾在Morrison代酿，后自建剑桥厂与酒窖门。同址亦称Cambridge Brewhouse。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "3/18 Kennedy Drive, Cambridge TAS 7170。"
+          },
+          {
+            "label": "预约",
+            "text": "周五导览需预订；活动与大团可询。电话(03) 6248 4914（+61 3 6248 4914）；邮箱admin@lastritesbrewing.com.au或info@lastritesbrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "现倒与外带。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "3/18 Kennedy Drive, Cambridge TAS 7170"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6248 4914（+61 3 6248 4914）；邮箱：admin@lastritesbrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周六14:00–19:00；周五导览约12:00–14:00需预约；特殊活动日另计（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "轻松虎",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Easy Tiger",
+      "region": "塔斯马尼亚东岸·圣海伦斯（St Helens）",
+      "town": "St Helens",
+      "postcode": "7216",
+      "info": {
+        "name": "轻松虎（Easy Tiger）",
+        "desc": "Easy Tiger在圣海伦斯（St Helens），7 Pendrigh Place。周一至周五09:00至较晚，周末08:00至较晚；圣诞关闭。东岸综合场：现场Thirsty Tiger酿造、酒吧、餐食与电影院。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "Thirsty Tiger厂酿在龙头与听装供应，并有本地葡萄酒与鸡尾酒。",
+          "subRegion": "东岸·圣海伦斯（St Helens）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "东岸唯一电影院同址。另有泰餐、汉堡与现场活动；啤酒花园可选。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "7 Pendrigh Place, St Helens TAS 7216。"
+          },
+          {
+            "label": "预约",
+            "text": "餐与电影可订。电话(03) 6204 9516（+61 3 6204 9516）；邮箱info@easytiger.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "Thirsty Tiger现倒与简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "7 Pendrigh Place, St Helens TAS 7216"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6204 9516（+61 3 6204 9516）；邮箱：info@easytiger.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五09:00至较晚，周六至周日08:00至较晚；圣诞关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "山文化霍巴特",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Mountain Culture Hobart Taproom",
+      "region": "塔斯马尼亚·霍巴特（Hobart）",
+      "town": "Hobart",
+      "postcode": "7000",
+      "info": {
+        "name": "山文化霍巴特（Mountain Culture Hobart Taproom）",
+        "desc": "Mountain Culture Hobart Taproom在霍巴特（Hobart），105 Murray Street。周一至周六12:00至较晚，周日11:00至较晚。蓝山品牌在霍巴特的龙头吧与餐厅，倒常规款与塔州限定。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "常规Mountain Culture酒款与霍巴特本地酿造限定同场；餐以汉堡、炸物与分享小食为主。",
+          "subRegion": "霍巴特（Hobart）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "品牌起于新南威尔士卡图巴（Katoomba）。霍巴特店可订午晚餐；活动邮件hobart@mountainculture.com.au。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "105 Murray Street, Hobart TAS 7000。"
+          },
+          {
+            "label": "预约",
+            "text": "午晚餐可订。电话0413 513 320（+61 413 513 320）；邮箱hobart@mountainculture.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "现倒精酿与简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "105 Murray Street, Hobart TAS 7000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0413 513 320（+61 413 513 320）；邮箱：hobart@mountainculture.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周六12:00至较晚，周日11:00至较晚（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "酿造实验室",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Brewlab",
+      "region": "塔斯马尼亚·德文特帕克（Derwent Park）",
+      "town": "Derwent Park",
+      "postcode": "7009",
+      "info": {
+        "name": "酿造实验室（Brewlab）",
+        "desc": "Brewlab在德文特帕克（Derwent Park），22 Gepp Parade。周一至周六12:00–22:00，周日12:00–17:00。滨水微型酿造与咖啡馆式龙头吧，自酿与其他塔州精酿同场。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "现场酿造招牌款，并供应本地精酿。餐有汉堡、焗薯等；常办音乐、问答与喜剧。",
+          "subRegion": "大霍巴特·德文特帕克（Derwent Park）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "偏好刷卡，亦收现金。可办私人活动。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "22 Gepp Parade, Derwent Park TAS 7009。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0484 242 222（+61 484 242 222）；邮箱info@brewlab.net.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "自酿与塔州精酿、简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "22 Gepp Parade, Derwent Park TAS 7009"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0484 242 222（+61 484 242 222）；邮箱：info@brewlab.net.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周六12:00–22:00，周日12:00–17:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "国王岛酿酒吧",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "King Island Brewhouse",
+      "region": "塔斯马尼亚·国王岛佩加拉（Pegarah）",
+      "town": "Pegarah",
+      "postcode": "7256",
+      "info": {
+        "name": "国王岛酿酒吧（King Island Brewhouse）",
+        "desc": "King Island Brewhouse在佩加拉（Pegarah），36 Lancaster Road，Currie与Grassy之间。周四至周日下午开放；周五晚常为披萨夜。家庭酿造，约15分钟导览含三杯品鉴，龙头吧有小食。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "核心传统风格啤酒、姜汽水，以及本地采摘酒花的鲜酒花季款。",
+          "subRegion": "国王岛（King Island）·佩加拉（Pegarah）",
+          "style": "精酿啤酒、姜汽水"
+        },
+        "story": {
+          "summary": "2021年中开业。可自带食物；上岛后建议先电话订桌。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "36 Lancaster Road, Pegarah TAS 7256（Currie与Grassy之间）。"
+          },
+          {
+            "label": "预约",
+            "text": "订桌与导览请电话。电话0455 666 138（+61 455 666 138）或0428 133 319（+61 428 133 319）；邮箱info@kibrew.house。"
+          },
+          {
+            "label": "品鉴",
+            "text": "导览约15分钟并含三杯自选；龙头吧可品。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "36 Lancaster Road, Pegarah TAS 7256"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0455 666 138（+61 455 666 138）；0428 133 319（+61 428 133 319）；邮箱：info@kibrew.house"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日下午；周五晚常有披萨；具体打烊与订桌请出发前电话确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "博格斯酿酒吧",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Boag's Brewhouse",
+      "region": "塔斯马尼亚·朗塞斯顿（Launceston）",
+      "town": "Launceston",
+      "postcode": "7250",
+      "info": {
+        "name": "博格斯酿酒吧（Boag's Brewhouse）",
+        "desc": "Boag's Brewhouse在朗塞斯顿（Launceston），39 William Street。访客中心与品鉴厅约每日11:00–18:00（周五周六或至19:00，以当日为准）。2025年末翻新重开后含酿酒吧大厅、品鉴区、啤酒花园与博物馆；朗塞斯顿工业酿造预计2026年11月6日停产，Brewhouse仍作品牌接待点继续开放。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "博物馆"
+        ],
+        "terroir": {
+          "summary": "历史Boag's品牌接待与品鉴。停产后啤酒改由Lion其他厂区供应，现场仍可饮酒、参观博物馆。",
+          "subRegion": "朗塞斯顿（Launceston）",
+          "style": "啤酒、品牌博物馆"
+        },
+        "story": {
+          "summary": "Esk/Boag's自19世纪在此酿造。2025年约240万澳元翻新后重开Brewhouse；2026年Lion确认11月6日关闭朗塞斯顿酿造线，但明确保留Brewhouse。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "39 William Street, Launceston TAS 7250。"
+          },
+          {
+            "label": "预约",
+            "text": "导览与时段以jamesboag品牌页当日公布为准。电话(03) 6332 6300（+61 3 6332 6300）。工业厂区停产日后仅访客中心/酿酒吧接待。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴区与简餐；博物馆可看历史展陈。价格与导览费以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "博物馆"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "39 William Street, Launceston TAS 7250"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6332 6300（+61 3 6332 6300）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "访客中心约每日11:00–18:00（部分周末或至19:00）；导览场次以当日公布为准；工业酿造预计2026-11-06停产，Brewhouse继续开放（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "丁骨",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "T-Bone Brewing Co",
+      "region": "塔斯马尼亚南部·亨廷菲尔德（Huntingfield）",
+      "town": "Huntingfield",
+      "postcode": "7055",
+      "info": {
+        "name": "丁骨（T-Bone Brewing Co）",
+        "desc": "T-Bone Brewing Co在亨廷菲尔德（Huntingfield），20 Patriarch Drive。周三至周四17:00–20:00，周五至周六12:00–21:00，周日12:00–18:00（打烊或有变动）。生产厂与龙头吧、啤酒花园同址，现与Last Rites共享Beer Shed；北霍巴特旧址已迁出。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "厂酿核心与限量同场，常与Last Rites合用龙头；另有塔州苹果酒、葡萄酒与烈酒可选。罐装外带见现场冰箱。",
+          "subRegion": "南部·亨廷菲尔德（Huntingfield）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "由Belgrove家族线起步，曾在北霍巴特Elizabeth Street经营酿酒吧；生产与主接待迁至Huntingfield后，原址由Van Zanten Brewhouse接手。6人及以上可预约厂区导览。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "20 Patriarch Drive, Huntingfield TAS 7055。"
+          },
+          {
+            "label": "预约",
+            "text": "导览6人起需预约。电话0415 826 655（+61 415 826 655）；邮箱info@tbonebrewing.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "T-Bone与同址Last Rites龙头、罐装外带；披萨售完即止。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "20 Patriarch Drive, Huntingfield TAS 7055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0415 826 655（+61 415 826 655）；邮箱：info@tbonebrewing.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四17:00–20:00，周五至周六12:00–21:00，周日12:00–18:00；打烊或有变动（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "比奇诺酿造",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bicheno Brewing",
+      "region": "塔斯马尼亚东岸·比奇诺（Bicheno）",
+      "town": "Bicheno",
+      "postcode": "7215",
+      "info": {
+        "name": "比奇诺酿造（Bicheno Brewing）",
+        "desc": "Bicheno Brewing在比奇诺（Bicheno），53A Burgess Street，The Farm Shed内。每日约10:00–17:00。东岸微型酿造，与同街Bicheno Beer Co为不同主体。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "厂酿Lager、Cold IPA、Italian Pils与季节深色等。酿造区可从座位区看到。",
+          "subRegion": "东岸·比奇诺（Bicheno）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "主酿Chris Zygmunt。与Burgess Street巷内Bicheno Beer Co门牌相邻但独立经营。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "53A Burgess Street, Bicheno TAS 7215（The Farm Shed）。"
+          },
+          {
+            "label": "预约",
+            "text": "走入为主。电话(03) 6375 1868（+61 3 6375 1868）；邮箱accounts@bichenobrewing.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "龙头与瓶装。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "53A Burgess Street, Bicheno TAS 7215"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6375 1868（+61 3 6375 1868）；邮箱：accounts@bichenobrewing.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日约10:00–17:00；以当日场馆为准（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "迎燕",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Welcome Swallow Brewery",
+      "region": "塔斯马尼亚·新诺福克（New Norfolk）",
+      "town": "New Norfolk",
+      "postcode": "7140",
+      "info": {
+        "name": "迎燕（Welcome Swallow Brewery）",
+        "desc": "Welcome Swallow Brewery在新诺福克（New Norfolk），99 Ring Road。周五15:00–22:00，周六12:00–22:00，周日12:00–20:00；周一至周四关闭。德文特谷小批量厂酿龙头吧，现场有厨房。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "约800升批次，常见West Coast IPA、燕麦世涛、琥珀与季节果味酒花款；自种酒花与水果用于季节发布。",
+          "subRegion": "德文特谷（Derwent Valley）·新诺福克（New Norfolk）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "主酿Nigel Graham。场内常办问答夜、现场音乐等；厨房以汉堡等为主。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "99 Ring Road, New Norfolk TAS 7140。"
+          },
+          {
+            "label": "预约",
+            "text": "活动日建议预订。电话0438 302 621（+61 438 302 621）；邮箱beer@welcomeswallow.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "厂酿龙头与简餐。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "99 Ring Road, New Norfolk TAS 7140"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0438 302 621（+61 438 302 621）；邮箱：beer@welcomeswallow.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五15:00–22:00，周六12:00–22:00，周日12:00–20:00；周一至周四关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "曼基莎莉",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Manky Sally's by Moo Brew",
+      "region": "塔斯马尼亚·炮台角（Battery Point）",
+      "town": "Battery Point",
+      "postcode": "7004",
+      "info": {
+        "name": "曼基莎莉（Manky Sally's by Moo Brew）",
+        "desc": "Manky Sally's by Moo Brew在炮台角（Battery Point），Ground Floor, 25 Salamanca Place。周三至周四16:00至较晚，周五至周日12:00至较晚；周一至周二关闭。Moo Brew在霍巴特的品牌龙头吧，可餐可外带。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "Moo Brew核心与季节款现倒；生产厂在Bridgewater，本址为市中心接待。",
+          "subRegion": "大霍巴特·萨拉曼卡（Salamanca）/炮台角（Battery Point）",
+          "style": "精酿啤酒"
+        },
+        "story": {
+          "summary": "Moo Brew为Mona创办人David Walsh系品牌，自2005年酿造。Bridgewater厂区不对常规走入开放，市中心接待以本址为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Ground Floor, 25 Salamanca Place, Battery Point TAS 7004。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6212 0363（+61 3 6212 0363）；邮箱sallys@moobrew.com.au。厂区事务另询info@moobrew.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "龙头、简餐与外带。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Ground Floor, 25 Salamanca Place, Battery Point TAS 7004"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6212 0363（+61 3 6212 0363）；邮箱：sallys@moobrew.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周四16:00至较晚，周五至周日12:00至较晚；周一至周二关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "范赞滕",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Van Zanten Brewhouse",
+      "region": "塔斯马尼亚·北霍巴特（North Hobart）",
+      "town": "North Hobart",
+      "postcode": "7000",
+      "info": {
+        "name": "范赞滕（Van Zanten Brewhouse）",
+        "desc": "Van Zanten Brewhouse在北霍巴特（North Hobart），308 Elizabeth Street（原T-Bone酿酒吧址）。周三至周五15:00–24:00，周六14:00–24:00，周日13:00–22:00；周一至周二关闭。新开微型酿造/龙头吧，兼现场音乐。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "开业初期以澳洲独立精酿轮换龙头为主；自酿款正筹备在此址投产，亦有葡萄酒与鸡尾酒。",
+          "subRegion": "大霍巴特·北霍巴特（North Hobart）",
+          "style": "精酿啤酒、轮换龙头"
+        },
+        "story": {
+          "summary": "荷兰裔经营者Teunis Van Zanten于2026年接手原T-Bone北霍巴特门面。楼上有活动空间；周三常见开放麦等现场活动。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "308 Elizabeth Street, North Hobart TAS 7000。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0402 889 683（+61 402 889 683）。活动日座位或紧张，可先电话。"
+          },
+          {
+            "label": "品鉴",
+            "text": "轮换精酿与自酿进度以当日场馆为准。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "308 Elizabeth Street, North Hobart TAS 7000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0402 889 683（+61 402 889 683）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周五15:00–24:00，周六14:00–24:00，周日13:00–22:00；周一至周二关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "摇篮山蜂蜜蜜酒",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Cradle Mountain Honey & Meadery",
+      "region": "塔斯马尼亚西北·谢菲尔德（Sheffield）",
+      "town": "Sheffield",
+      "postcode": "7306",
+      "info": {
+        "name": "摇篮山蜂蜜蜜酒（Cradle Mountain Honey & Meadery）",
+        "desc": "Cradle Mountain Honey & Meadery在谢菲尔德（Sheffield），121 Main Street。周一至周五09:00–17:00，周六10:00–16:30；周日关闭。原Sheffield Honey Farm接待点，可品塔州蜂蜜、蜜酒与蜂蜜向饮品。",
+        "tags": [
+          "品鉴室",
+          "零售"
+        ],
+        "terroir": {
+          "summary": "Leatherwood、Manuka、Kunzea、草甸与桉树等蜂蜜；Taverner's等蜜酒与威士忌蜂蜜蜜酒等蜂蜜向饮品。现场有取蜜加工。",
+          "subRegion": "西北·谢菲尔德（Sheffield）",
+          "style": "蜜酒、蜂蜜"
+        },
+        "story": {
+          "summary": "养蜂史可追溯至1898年前后。谢菲尔德为摇篮山方向常见中途停点，亦近壁画小镇主街。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "121 Main Street, Sheffield TAS 7306。"
+          },
+          {
+            "label": "预约",
+            "text": "走入为主。电话(03) 6331 0888（+61 3 6331 0888）或1300 161 161；邮箱office@ozhoney.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "蜂蜜与蜜酒品鉴、零售。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "121 Main Street, Sheffield TAS 7306"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6331 0888（+61 3 6331 0888）；1300 161 161；邮箱：office@ozhoney.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周五09:00–17:00，周六10:00–16:30；周日关闭；公共假日或有调整（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "蜂蜜壶",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "The Honey Pot",
+      "region": "塔斯马尼亚南部·休恩谷（Huon Valley）",
+      "town": "Huonville",
+      "postcode": "7109",
+      "info": {
+        "name": "蜂蜜壶（The Honey Pot）",
+        "desc": "The Honey Pot在休恩维尔（Huonville），2273 Huon Highway。每日10:00–17:00（圣诞与Boxing Day关闭）。养蜂家庭商店，可免费品蜜，并售蜂蜜蜜酒等；同品牌布鲁尼岛店另址。",
+        "tags": [
+          "品鉴室",
+          "零售"
+        ],
+        "terroir": {
+          "summary": "Leatherwood、Manuka、Prickly Box与Bush等塔州蜂蜜；店内有蜂蜜蜜酒与蜂蜜甜品。可参观观察蜂箱。",
+          "subRegion": "休恩谷（Huon Valley）·休恩维尔（Huonville）",
+          "style": "蜜酒、蜂蜜"
+        },
+        "story": {
+          "summary": "Wright家族养蜂。布鲁尼岛另有Bruny Island Honey门店（2184 Bruny Island Main Road），本条以休恩维尔主店为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "2273 Huon Highway, Huonville TAS 7109。"
+          },
+          {
+            "label": "预约",
+            "text": "走入即可。电话0475 893 506（+61 475 893 506）；邮箱info@thehoney-pot.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "免费蜂蜜试味；蜜酒与零售以执照与当日陈列为准。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2273 Huon Highway, Huonville TAS 7109"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0475 893 506（+61 475 893 506）；邮箱：info@thehoney-pot.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00；圣诞与Boxing Day关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "蓝丘蜂蜜",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Blue Hills Honey",
+      "region": "塔斯马尼亚西北·莫班纳（Mawbanna）",
+      "town": "Mawbanna",
+      "postcode": "7321",
+      "info": {
+        "name": "蓝丘蜂蜜（Blue Hills Honey）",
+        "desc": "Blue Hills Honey在莫班纳（Mawbanna），1858 Mawbanna Road。解释中心与商店周二至周六10:00–16:00（部分公共假日除外）。塔马海沿岸养蜂接待，可品蜂蜜与蜜酒，并有工厂观景与Colony Café。",
+        "tags": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "terroir": {
+          "summary": "以Tarkine林区Leatherwood等蜂蜜为主；商店可做蜜酒品鉴。",
+          "subRegion": "西北·莫班纳（Mawbanna）/Tarkine一带",
+          "style": "蜜酒、蜂蜜"
+        },
+        "story": {
+          "summary": "西北岸养蜂逾数十年。近Dip Falls与Big Tree，常与西北美食线一并安排。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1858 Mawbanna Road, Mawbanna TAS 7321。"
+          },
+          {
+            "label": "预约",
+            "text": "商店走入；咖啡馆订座可电话。商店电话(03) 6458 8142（+61 3 6458 8142）；邮箱admin@bluehillshoney.com。Café订座0458 000 994（+61 458 000 994）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "蜂蜜与蜜酒品鉴、工厂观景；Café厨房约10:00–14:00，咖啡甜点约至15:00。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1858 Mawbanna Road, Mawbanna TAS 7321"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6458 8142（+61 3 6458 8142）；邮箱：admin@bluehillshoney.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "解释中心与商店：周二至周六10:00–16:00（部分公共假日除外）；Café厨房约10:00–14:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    }
+  ]
+}

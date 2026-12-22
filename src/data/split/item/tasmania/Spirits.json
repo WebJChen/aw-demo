@@ -1,0 +1,3303 @@
+{
+  "subNavPath": "Spirits",
+  "subNavName": "洋酒酒庄",
+  "isShow": true,
+  "itemData": [
+    {
+      "title": "亨宁顿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hunnington Distillery",
+      "region": "塔斯马尼亚·凯特林（Kettering）",
+      "town": "Kettering",
+      "postcode": "7155",
+      "info": {
+        "name": "亨宁顿（Hunnington Distillery）",
+        "desc": "Hunnington Distillery在凯特林（Kettering）近郊，官网写俯视特赖尔湾（Trial Bay）与Deadman's Point。About未写门牌与钟点。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "塔州雨水与手作。首页现有Deadman's Point蒸汽浸金酒、Sloe、Navy Gin、辣椒伏特加、咖啡豆伏特加、三重蒸馏单一麦芽（如Cask HD015、HD060、HD009）。",
+          "subRegion": "凯特林（Kettering）",
+          "style": "金酒、伏特加、单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "About写David Hunn家族经营。蒸馏新闻页写壶名Big Nell、Lil' Nell。官网未写开厂年。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "官网只写凯特林外。旅游局另写3047 Channel Highway，未上官网，不写进地址卡。"
+          },
+          {
+            "label": "预约",
+            "text": "邮箱david@hunningtondistillery.com.au。官网无电话、无钟点。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "凯特林（Kettering）近郊（官网未写门牌）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：david@hunningtondistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "建议联系"
+          }
+        ]
+      }
+    },
+    {
+      "title": "查尔斯鲁本庄园",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Charles Reuben Estate",
+      "region": "塔斯马尼亚南部·煤河谷（Coal River Valley）",
+      "town": "Tea Tree",
+      "postcode": "7017",
+      "info": {
+        "name": "查尔斯鲁本庄园（Charles Reuben Estate）",
+        "desc": "Charles Reuben Estate在茶树（Tea Tree）777 Middle Tea Tree Road，煤河谷。园内葡萄园与蒸馏厂同址。品鉴室现仅预约。园内有Pinot Cottage住宿。周六在霍巴特萨拉曼卡市场（Salamanca Market）218号摊位有酒与烈酒品鉴。",
+        "tags": [
+          "须预约",
+          "品鉴室",
+          "蒸馏",
+          "住宿",
+          "酒类会员",
+          "可带犬"
+        ],
+        "terroir": {
+          "summary": "凉爽气候，藤龄约三十五年。果用于庄园酒及欧洲式白兰地、水果白兰地（eau de vie）。网店现有Pinot Noir、Chardonnay、Cabernet Sauvignon、Rosé、园混酿与加强型Pinot Noir。烈酒含Pinot Noir白兰地、金酒及Blood Orange、Cherry Blossom等。不做单一麦芽威士忌。",
+          "subRegion": "煤河谷（Coal River Valley）·茶树（Tea Tree）",
+          "grapes": [
+            "Pinot Noir",
+            "Chardonnay",
+            "Cabernet Sauvignon"
+          ],
+          "style": "庄园果白兰地、金酒、利口酒与凉爽气候葡萄酒"
+        },
+        "story": {
+          "summary": "1989年建园。2013年Volkmann家族买入，2014年第二栋改成Pinot Cottage。2019年加蒸馏，首席蒸馏师Jens。2021年末首发白兰地。果来自本园或本地。品鉴室后山有覆土混凝土冷库，常年恒温、不耗电。",
+          "timeline": [
+            {
+              "year": "1989",
+              "title": "建园",
+              "desc": "葡萄园成立。"
+            },
+            {
+              "year": "2013",
+              "title": "Volkmann家族",
+              "desc": "现经营者买入。"
+            },
+            {
+              "year": "2014",
+              "title": "Pinot Cottage",
+              "desc": "园内第二栋翻新后作住宿开放。"
+            },
+            {
+              "year": "2019",
+              "title": "蒸馏厂",
+              "desc": "加白兰地与水果蒸馏。"
+            },
+            {
+              "year": "2021",
+              "title": "首发白兰地",
+              "desc": "年末上市。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "777 Middle Tea Tree Road, Tea Tree TAS 7017。距霍巴特约30分钟、里奇蒙（Richmond）约10分钟。霍巴特经A3转剑桥/里奇蒙，近里奇蒙转入C322（Middle Tea Tree Road）约7.7公里，777号在路左。北来走Tea Tree Road，在白色小教堂路口转入Middle Tea Tree Road，约1.6公里路右见CRE标。"
+          },
+          {
+            "label": "预约",
+            "text": "品鉴室仅预约，尽量提前两日；更早到访可打0434 955 777。可带儿童。犬须拴绳，请事先说明。"
+          },
+          {
+            "label": "品鉴",
+            "text": "10澳元/人，通常含酒与烈酒，建议5–7款。可按杯。可预约园与蒸馏厂导览。价格以当日公示为准。"
+          },
+          {
+            "label": "住宿",
+            "text": "Pinot Cottage约100平方米，夹层主卧，两卧室，最多约4–5人。入住14:00，退房10:00。有厨房、木火炉、Spa与可关闭的无线网。"
+          },
+          {
+            "label": "市集",
+            "text": "每周六8:30–15:00在萨拉曼卡市场218号摊，可品金酒、白兰地与葡萄酒。"
+          },
+          {
+            "label": "酒会",
+            "text": "有酒与烈酒会。条款以报名页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "蒸馏厂导览",
+          "住宿",
+          "酒类会员",
+          "可带犬",
+          "网店"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "777 Middle Tea Tree Road, Tea Tree TAS 7017"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "0434 955 777（+61 434 955 777）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴室仅预约。固定开门时段尚未公布（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "贝夫斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bevs Hobart",
+      "region": "塔斯马尼亚·霍巴特（Hobart）",
+      "town": "Hobart",
+      "postcode": "7000",
+      "info": {
+        "name": "贝夫斯（Bevs Hobart）",
+        "desc": "Bevs在霍巴特（Hobart）伊丽莎白街189号。官网写中心城区酒吧、啤酒与活动空间，自酿啤酒、苹果酒与蒸馏烈酒。无钟点、无电话。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "About写招牌Midtown Lager、Sesh Ciders与店内蒸馏。配方常改。",
+          "subRegion": "霍巴特（Hobart）",
+          "style": "啤酒、苹果酒、烈酒"
+        },
+        "story": {
+          "summary": "首页自称Nipaluna中心。无开业年。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "189 Elizabeth St, Hobart TAS 7000。"
+          },
+          {
+            "label": "预约",
+            "text": "邮箱bevshobart@gmail.com。第三方钟点不采用。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "189 Elizabeth St, Hobart TAS 7000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：bevshobart@gmail.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "建议联系"
+          }
+        ]
+      }
+    },
+    {
+      "title": "沙利文湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sullivans Cove",
+      "region": "塔斯马尼亚·剑桥（Cambridge）",
+      "town": "Cambridge",
+      "postcode": "7170",
+      "info": {
+        "name": "沙利文湾（Sullivans Cove）",
+        "desc": "Sullivans Cove Visitor Experience在剑桥（Cambridge），1/10 Lamb Place。Visit页写装修约一年后重开。品鉴与参观七日10:00–16:30。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "塔州单一麦芽。Visit页写现场有他处售罄或未上架的瓶。条款页写参观含约1.5标准杯品鉴。",
+          "subRegion": "剑桥（Cambridge）",
+          "style": "单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "Visit页写接待点刚完成近一年装修后重开。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1/10 Lamb Place, Cambridge TAS 7170。官网写自霍巴特去机场方向，公路左侧有指示。信箱另写3 Lamb Place。有无障碍停车与落客。"
+          },
+          {
+            "label": "预约",
+            "text": "建议先订，可直接到店视空位。参观线上可订至开场前1小时。改期或取消：bookings@sullivanscove.com，(03) 6248 5399。参观须满18岁、闭口平底鞋。儿童可随成人作品鉴、不可跟参观。"
+          },
+          {
+            "label": "品鉴",
+            "text": "条款：参观每日14:00，工作日程或取消场次。品鉴10:00–16:30。参观提前10分钟到接待。提前24小时以上取消可退。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1/10 Lamb Place, Cambridge TAS 7170"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6248 5399（+61 3 6248 5399）；邮箱：info@sullivanscove.com；预订：bookings@sullivanscove.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:30（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "卡灵顿磨坊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Callington Mill Distillery",
+      "region": "塔斯马尼亚·奥特兰兹（Oatlands）",
+      "town": "Oatlands",
+      "postcode": "7120",
+      "info": {
+        "name": "卡灵顿磨坊（Callington Mill Distillery）",
+        "desc": "Callington Mill Distillery在奥特兰兹（Oatlands），6 Mill Lane。Oatlands门店页写七日10:00–17:00。本条只写奥特兰兹，霍巴特MACq01另订。",
+        "tags": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "塔州单一麦芽。门店页现有Quagmire Peated、El Sol。有自助参观与Solera讲解导览。",
+          "subRegion": "奥特兰兹（Oatlands）",
+          "style": "单一麦芽威士忌、金酒"
+        },
+        "story": {
+          "summary": "风车与遗产区在同址。Store Locator写10:00–16:00，与门店页10:00–17:00冲突，对外只取门店页。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "6 Mill Lane, Oatlands TAS 7120。遗产风车自助参观免费，与门店同钟点。"
+          },
+          {
+            "label": "预约",
+            "text": "电话+61 482 509 019，邮箱info@callingtonmilldistillery.com.au。批发orders@callingtonmilldistillery.com.au。霍巴特MACq01不要订进本店控件。"
+          },
+          {
+            "label": "用餐",
+            "text": "餐厅与门店同为七日10:00–17:00。周末与公假餐费加10%，不含威士忌/金酒品鉴、瓶售与商品。账单最多对半拆。品鉴四款15ml加自助参观A$50；每日12:00导览A$150；Serendipity自调装瓶A$295。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "6 Mill Lane, Oatlands TAS 7120"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0482 509 019（+61 482 509 019）；邮箱：info@callingtonmilldistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "克莱德磨坊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Clyde Mill Distillery",
+      "region": "塔斯马尼亚·中央高地（Central Highlands）",
+      "town": "Bothwell",
+      "postcode": "7030",
+      "info": {
+        "name": "克莱德磨坊（Clyde Mill Distillery）",
+        "desc": "Clyde Mill Distillery在博思韦尔（Bothwell），254 Nant Lane。Ramsay家族把原Nant水磨坊改回蒸馏与Mill Kitchen。本条含原南特条目，不再单列。",
+        "tags": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "中央高地。官网写1823年面粉厂内小批量，近处谷物与高地水。单一麦芽与柑橘、原生植物金酒。有Preview Series如Tawny Finish。",
+          "subRegion": "中央高地（Central Highlands）",
+          "climate": "冷、谷地冬季长",
+          "style": "单一麦芽威士忌、金酒"
+        },
+        "story": {
+          "summary": "Annie与John Ramsay及子女接手历史Nant磨坊。导览含原水力磨与蒸馏。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "254 Nant Lane, Bothwell。官网写自霍巴特约1小时、朗塞斯顿（Launceston）约2小时内，Midland Highway转Highland Lakes Road。免费停车，含房车与小巴士。导览有楼梯与不平地面，轮椅不可进导览；餐厅与门店有替代入口。"
+          },
+          {
+            "label": "预约",
+            "text": "导览须预约：0499 017 211，hello@clydemill.com.au。厨房同号。蒸馏0433 412 730，distillery@clydemill.com.au。活动cellardoor@clydemill.com.au。"
+          },
+          {
+            "label": "用餐",
+            "text": "导览页现写：七日11:00–16:00；周一至周三仅品鉴；周四小食盘；周五至周日全菜单、导览与品鉴。导览10:00与14:30，约45分钟。餐厅页仍留1月6日–9月24日冬季稿，与现页冲突，对外只取导览页。周日加10%、公假如15%。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "254 Nant Lane, Bothwell TAS 7030"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0499 017 211（+61 499 017 211）；蒸馏：0433 412 730（+61 433 412 730）；邮箱：hello@clydemill.com.au、distillery@clydemill.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–16:00。周一至周三仅品鉴；周四小食；周五至周日全菜单（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "奥弗瑞姆",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Overeem Distillery",
+      "region": "塔斯马尼亚南部·亨廷菲尔德（Huntingfield）",
+      "town": "Huntingfield",
+      "postcode": "7055",
+      "info": {
+        "name": "奥弗瑞姆（Overeem Distillery）",
+        "desc": "Overeem Distillery在亨廷菲尔德（Huntingfield），4/30 Patriarch Drive，霍巴特以南约15分钟车程。做塔州单一麦芽。门店与导览以预约或电话确认为主。",
+        "tags": [
+          "品鉴室",
+          "导览",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "亨廷菲尔德工业区蒸馏。Tour页写周一至周五10:00–11:30与15:00–16:30导览，约1.5小时，含多款威士忌，现价约85澳元/人。临时购瓶可致电确认是否在场。",
+          "subRegion": "亨廷菲尔德（Huntingfield）",
+          "style": "单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "品牌以Overeem姓氏命名。同城另有Robbie Brown餐厅联动，本条只写蒸馏厂址。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "4/30 Patriarch Drive, Huntingfield TAS 7055。霍巴特以南约15分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "导览须预约。电话0418 399 077（+61 418 399 077）；邮箱orders@overeemwhisky.com。临时到访购瓶请先电话确认在场。"
+          },
+          {
+            "label": "品鉴",
+            "text": "导览现价约85澳元/人，含多款威士忌；指定司机可另购外带品鉴包。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "4/30 Patriarch Drive, Huntingfield TAS 7055"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0418 399 077（+61 418 399 077）；邮箱：orders@overeemwhisky.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "导览周一至周五10:00–11:30、15:00–16:30；临时到访请先电话确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "天顶",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Zenith Distillery",
+      "region": "塔斯马尼亚北部·乔治城（George Town）",
+      "town": "George Town",
+      "postcode": "7253",
+      "info": {
+        "name": "天顶（Zenith Distillery）",
+        "desc": "Zenith Distillery品鉴室在乔治城（George Town）Pier Hotel内，5A Elizabeth Street。Matthew Whittaker与Serena主理，做金酒与利口酒。",
+        "tags": [
+          "品鉴室",
+          "鸡尾酒"
+        ],
+        "terroir": {
+          "summary": "塔玛谷北端。品鉴室做金酒飞行、瓶售与鸡尾酒。系列含日式风格Mujo Gin等，用本地与外来植物。",
+          "subRegion": "乔治城（George Town）",
+          "style": "金酒、利口酒"
+        },
+        "story": {
+          "summary": "Matthew有冶金学位背景，自述以化学与细节控制批次。Serena管品鉴室。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "5A Elizabeth Street, George Town TAS 7253，Pier Hotel近正门左侧。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6310 8299；邮箱zenithdistillery@gmail.com。官网有品鉴室预订页。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品金酒与利口酒飞行，亦可点鸡尾酒与瓶售。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "鸡尾酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "5A Elizabeth Street, George Town TAS 7253（Pier Hotel内）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6310 8299（+61 3 6310 8299）；邮箱：zenithdistillery@gmail.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日12:00–19:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "烘焙坊",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bakehouse Distillery",
+      "region": "塔斯马尼亚南部·多佛（Dover）",
+      "town": "Dover",
+      "postcode": "7117",
+      "info": {
+        "name": "烘焙坊（Bakehouse Distillery）",
+        "desc": "Bakehouse Distillery在多佛（Dover），8 Station Road。家庭作坊式蒸馏，品牌Evoke Spirits。到访前须电话或邮件确认。",
+        "tags": [
+          "品鉴室",
+          "须预约",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "休恩谷南端多佛。官网写家酿蒸馏，可品Evoke系列。钟点可能变动，须先联系。",
+          "subRegion": "多佛（Dover）",
+          "style": "金酒及其他烈酒"
+        },
+        "story": {
+          "summary": "Contact写家酿蒸馏，开放时间不固定。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "8 Station Road, Dover TAS 7117。"
+          },
+          {
+            "label": "预约",
+            "text": "须先电话或邮件。0409 981 062（+61 409 981 062）；martin@bakehousedistillery.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "Evoke系列品鉴。价格与时段以当日确认为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "8 Station Road, Dover TAS 7117"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0409 981 062（+61 409 981 062）；邮箱：martin@bakehousedistillery.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "家酿作坊，开放不固定；须先电话或邮件确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "达比诺里斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Darby-Norris Distillery",
+      "region": "塔斯马尼亚东北部·斯科茨代尔（Scottsdale）",
+      "town": "Scottsdale",
+      "postcode": "7260",
+      "info": {
+        "name": "达比诺里斯（Darby-Norris Distillery）",
+        "desc": "Darby-Norris Distillery在斯科茨代尔（Scottsdale），25 George Street。周五、周六固定开放，其余可预约。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "东北部小镇门店。官网写6款约20澳元、10款约30澳元的品鉴导览，约1小时。",
+          "subRegion": "斯科茨代尔（Scottsdale）",
+          "style": "金酒、威士忌等烈酒"
+        },
+        "story": {
+          "summary": "Contact写2Birdz Liquor Co相关酒牌说明。本条只写斯科茨代尔门店。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "25 George Street, Scottsdale TAS 7260。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0413 468 300（+61 413 468 300）。官网可订品鉴与桌位；其余时段可预约。"
+          },
+          {
+            "label": "品鉴",
+            "text": "6款约20澳元/人、10款约30澳元/人，约1小时。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "25 George Street, Scottsdale TAS 7260"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0413 468 300（+61 413 468 300）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五14:00至较晚；周六12:00至较晚；其余可预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "炮台点",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Battery Point Distillery",
+      "region": "塔斯马尼亚·霍巴特（Hobart）",
+      "town": "Battery Point",
+      "postcode": "7004",
+      "info": {
+        "name": "炮台点（Battery Point Distillery）",
+        "desc": "Battery Point Distillery在霍巴特炮台点（Battery Point），Lenna of Hobart内，20 Runnymede Street。近萨拉曼卡。做金酒与单一麦芽。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "市区工作蒸馏。Tour页写约50分钟导览，含蒸馏原理、小批量金酒与威士忌制作及现款品鉴。走入品鉴周一至周五10:00–16:00（有空档时）。",
+          "subRegion": "炮台点（Battery Point）",
+          "style": "金酒、单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "蒸馏在Lenna历史建筑内。自述为霍巴特中央商务区一带少有的工作蒸馏厂。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Lenna of Hobart, 20 Runnymede Street, Battery Point TAS 7004。距萨拉曼卡约100米。"
+          },
+          {
+            "label": "预约",
+            "text": "导览用官网预订。电话0481 053 117（+61 481 053 117）；邮箱admin@batterypointdistillery.com。非正常时段询蒸馏师Cameron Clark。"
+          },
+          {
+            "label": "品鉴",
+            "text": "走入品鉴约15澳元/人，三款各约5毫升，购整瓶可退该次费用。导览含现款品鉴。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Lenna of Hobart, 20 Runnymede Street, Battery Point TAS 7004"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0481 053 117（+61 481 053 117）；邮箱：admin@batterypointdistillery.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "走入品鉴周一至周五10:00–16:00（有空档时）；导览须预订（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "拉克庞特维尔",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "LARK Distillery Pontville",
+      "region": "塔斯马尼亚南部·庞特维尔（Pontville）",
+      "town": "Pontville",
+      "postcode": "7030",
+      "info": {
+        "name": "拉克庞特维尔（LARK Distillery Pontville）",
+        "desc": "LARK Distillery Pontville在庞特维尔（Pontville），76 Shene Road，霍巴特以北约30分钟。为LARK生产与访客主园，与霍巴特Davey Street门店分列。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "19世纪建筑群内的威士忌村：蒸馏、制桶、保税仓与品鉴室同址。可品LARK单一麦芽与Forty Spotted金酒。生产与园区导览每日12:00、14:00，约45分钟，现价约69澳元/人。",
+          "subRegion": "庞特维尔（Pontville）",
+          "style": "单一麦芽威士忌、金酒"
+        },
+        "story": {
+          "summary": "LARK为塔州现代单一麦芽早期品牌之一。本条只写庞特维尔；霍巴特14 Davey Street门店另条。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "76 Shene Road, Pontville TAS 7030。霍巴特以北约30分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "导览建议提前订。电话(03) 6231 9008；邮箱cellardoor@larkdistilling.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "园区导览含多款品鉴与桶边样。园内无餐厅，用餐请另作安排。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "76 Shene Road, Pontville TAS 7030"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6231 9008（+61 3 6231 9008）；邮箱：cellardoor@larkdistilling.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:00；导览每日12:00、14:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "国王岛",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "King Island Distillery",
+      "region": "塔斯马尼亚·国王岛（King Island）",
+      "town": "Currie",
+      "postcode": "7256",
+      "info": {
+        "name": "国王岛（King Island Distillery）",
+        "desc": "King Island Distillery在国王岛科里（Currie），1 Racecourse Road。Heidi Weitjens主理。可预约品鉴与参观。",
+        "tags": [
+          "品鉴室",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "巴斯海峡国王岛。做金酒、伏特加等。FAQ与协会写周三、周日13:00–16:00，其余可预约。",
+          "subRegion": "国王岛（King Island）",
+          "style": "金酒、伏特加及其他烈酒"
+        },
+        "story": {
+          "summary": "公司自2014年。酒牌90804。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1 Racecourse Road, Currie, King Island TAS 7256。信箱PO Box 177 Currie。"
+          },
+          {
+            "label": "预约",
+            "text": "建议预约。电话0488 243 377（+61 488 243 377）；邮箱heidi@kingislanddistillery.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可订烈酒品鉴与参观。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1 Racecourse Road, Currie, King Island TAS 7256"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0488 243 377（+61 488 243 377）；邮箱：heidi@kingislanddistillery.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "协会写周三、周日13:00–16:00；其余可预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "弗诺",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Furneaux Distillery",
+      "region": "塔斯马尼亚·弗林德斯岛（Flinders Island）",
+      "town": "Emita",
+      "postcode": "7255",
+      "info": {
+        "name": "弗诺（Furneaux Distillery）",
+        "desc": "Furneaux Distillery在弗林德斯岛（Flinders Island）Emita，1 Sawyers Bay Road，Furneaux Farm海滨牧场。做海岛单一麦芽与金酒。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "巴斯海峡弗林德斯岛。Visit写导览约1小时，含三款核心单一麦芽与金酒，现价约40澳元/人；四款飞行约20澳元。2026年冬：周一至周五12:00–15:00。",
+          "subRegion": "弗林德斯岛（Flinders Island）",
+          "style": "单一麦芽威士忌、金酒"
+        },
+        "story": {
+          "summary": "自述牧场到瓶。生产档期可能影响接待，建议可先电话或邮件。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1 Sawyers Bay Road, Emita, Flinders Island TAS 7255。"
+          },
+          {
+            "label": "预约",
+            "text": "散客可不预订，但可先联系。电话0438 025 705；邮箱hello@furneauxdistillery.com.au。大团另询。"
+          },
+          {
+            "label": "品鉴",
+            "text": "导览约40澳元/人；飞行约20澳元/四款。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1 Sawyers Bay Road, Emita, Flinders Island TAS 7255"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0438 025 705（+61 438 025 705）；邮箱：hello@furneauxdistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "2026年冬：周一至周五12:00–15:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "苏德波莱尔",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Süd Polaire at Institut Polaire",
+      "region": "塔斯马尼亚·霍巴特（Hobart）",
+      "town": "Hobart",
+      "postcode": "7000",
+      "info": {
+        "name": "苏德波莱尔（Süd Polaire at Institut Polaire）",
+        "desc": "Süd Polaire金酒品鉴在霍巴特Institut Polaire，1/7 Murray Street。周四至周日16:00起。同址亦有Domaine Simha葡萄酒飞行，本条以烈酒门店为主。",
+        "tags": [
+          "品鉴室",
+          "鸡尾酒"
+        ],
+        "terroir": {
+          "summary": "霍巴特市区酒吧式品鉴。Süd Polaire三款金酒飞行现价约30澳元/人，含汤力，营业时间内可走入。周日16:00–17:00另有马天尼课，约150澳元/人，须预约。",
+          "subRegion": "霍巴特（Hobart）",
+          "style": "金酒"
+        },
+        "story": {
+          "summary": "官网写Süd Polaire在塔州小批量蒸馏装瓶。Institut Polaire为品牌霍巴特门店与酒吧。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1/7 Murray Street, Hobart TAS 7000。"
+          },
+          {
+            "label": "预约",
+            "text": "金酒飞行可不预订。马天尼课须预约。电话+61 432 925 895。大团可邮件订私密包间。"
+          },
+          {
+            "label": "品鉴",
+            "text": "金酒飞行约30澳元/人；亦可瓶售、单杯与小吃。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "鸡尾酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1/7 Murray Street, Hobart TAS 7000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0432 925 895（+61 432 925 895）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日自16:00起（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "梅特卡夫",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Metcalf Distilleries",
+      "region": "塔斯马尼亚南部·莫尔斯沃思（Molesworth）",
+      "town": "Molesworth",
+      "postcode": "7140",
+      "info": {
+        "name": "梅特卡夫（Metcalf Distilleries）",
+        "desc": "Metcalf Distilleries在莫尔斯沃思（Molesworth），211 Wyre Forest Road。家族蒸馏，Contact写周一至周五，周末关闭。",
+        "tags": [
+          "品鉴室",
+          "导览",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "德文特河谷山区。协会与官网写可导览与品鉴。建议先电话确认当日是否接待。",
+          "subRegion": "莫尔斯沃思（Molesworth）",
+          "style": "威士忌、金酒、利口酒"
+        },
+        "story": {
+          "summary": "Contact署Biocontrol Australia PL同址门牌。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "211 Wyre Forest Road, Molesworth TAS 7140。"
+          },
+          {
+            "label": "预约",
+            "text": "建议先联系Dean。电话0409 054 323；邮箱ametcalfdistilleries@outlook.com或metcalf@tassie.net.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可安排导览与品鉴。价格与时段以当日确认为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "211 Wyre Forest Road, Molesworth TAS 7140"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0409 054 323（+61 409 054 323）；邮箱：ametcalfdistilleries@outlook.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "Contact写周一至周五；周末关闭；建议先电话确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "范妮斯湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Fannys Bay Distillery",
+      "region": "塔斯马尼亚北部·勒尔沃思（Lulworth）",
+      "town": "Lulworth",
+      "postcode": "7252",
+      "info": {
+        "name": "范妮斯湾（Fannys Bay Distillery）",
+        "desc": "Fannys Bay Distillery在勒尔沃思（Lulworth）Tam O'Shanter，15 Seascape Drive，北海岸临巴斯海峡。家族小批量单一麦芽。品鉴室现仅预约。",
+        "tags": [
+          "品鉴室",
+          "导览",
+          "须预约",
+          "家族经营"
+        ],
+        "terroir": {
+          "summary": "北海岸海风陈年。Taste & Talk等品鉴与导览须预约。地址15 Seascape Drive, Tam O'Shanter, Lulworth。",
+          "subRegion": "勒尔沃思（Lulworth）",
+          "style": "单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "官网写现场蒸馏与入桶。联系人Irene。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "15 Seascape Drive, Tam O'Shanter, Lulworth TAS 7252。"
+          },
+          {
+            "label": "预约",
+            "text": "须预约。Irene电话0431 512 006（+61 431 512 006）。官网可订Taste & Talk等。"
+          },
+          {
+            "label": "品鉴",
+            "text": "含现款品鉴与小批量蒸馏讲解。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "15 Seascape Drive, Tam O'Shanter, Lulworth TAS 7252"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0431 512 006（+61 431 512 006）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "现仅预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "赫利尔路",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hellyers Road Distillery",
+      "region": "塔斯马尼亚·伯尼（Burnie）",
+      "town": "Havenview",
+      "postcode": "7320",
+      "info": {
+        "name": "赫利尔路（Hellyers Road Distillery）",
+        "desc": "Hellyers Road Distillery门店在Havenview，153 Old Surrey Road。Visit写每日10:00–16:30，公众假日关闭。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "西北岸单一麦芽。Visit写可点飞行、桶边试、门店限定与Whisky Cream。",
+          "subRegion": "伯尼（Burnie）",
+          "style": "单一麦芽威士忌、奶油利口酒"
+        },
+        "story": {
+          "summary": "联系页总机(03) 6433 0015；门店(03) 6433 0439。信箱PO Box 1415 Burnie TAS 7320。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "153 Old Surrey Rd, Havenview TAS 7320。"
+          },
+          {
+            "label": "预约",
+            "text": "门店(03) 6433 0439。enquiries@hellyersroaddistillery.com.au；导览bookings@hellyersroad.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "Whisky Walk Tour约45分钟25澳元/人，含一小杯；20年以上可加10澳元。另有Distillers' Choice自灌500毫升。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "153 Old Surrey Rd, Havenview TAS 7320"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6433 0439（+61 3 6433 0439）；邮箱：enquiries@hellyersroaddistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:30，公众假日关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "旧肯普顿",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Old Kempton Distillery",
+      "region": "塔斯马尼亚·南部中部（Southern Midlands）",
+      "town": "Kempton",
+      "postcode": "7030",
+      "info": {
+        "name": "旧肯普顿（Old Kempton Distillery）",
+        "desc": "Old Kempton Distillery在肯普顿（Kempton）遗产建筑Dysart House。门店每日10:00–16:00。咖啡馆10:00–15:00。",
+        "tags": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "terroir": {
+          "summary": "南部中部。首页核心单一麦芽：The Old Stables、Solera Cask、The Coach House。亦做金酒与利口酒。",
+          "subRegion": "南部中部（Southern Midlands）",
+          "style": "单一麦芽威士忌、金酒、利口酒"
+        },
+        "story": {
+          "summary": "官网写蒸馏在Dysart House。博客写门牌26 Main Street。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Dysart House，26 Main Street, Kempton TAS 7030。官网写霍巴特以北约45分钟、Midlands Highway。周六萨拉曼卡市集（Salamanca Market）292号摊8:30–15:00。"
+          },
+          {
+            "label": "预约",
+            "text": "订桌电话(03) 6259 3082。10人以上团体导览另询。无公开邮箱。"
+          },
+          {
+            "label": "用餐",
+            "text": "咖啡馆每日10:00–15:00。耶稣受难日、圣诞、节礼日、元旦关闭；澳新军团日12:30前关闭。导览每日有，具体开场以预订页为准。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "餐厅"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "26 Main Street, Kempton TAS 7030"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6259 3082（+61 3 6259 3082）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "朗塞斯顿蒸馏",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Launceston Distillery",
+      "region": "塔斯马尼亚·西联（Western Junction）",
+      "town": "Western Junction",
+      "postcode": "7212",
+      "info": {
+        "name": "朗塞斯顿蒸馏（Launceston Distillery）",
+        "desc": "Launceston Distillery在西联（Western Junction），朗塞斯顿机场（Launceston Airport）南侧Hangar 17，287 Evandale Road。周一至周六，门店10:00–16:00。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "Hangar 17内做单一麦芽。Visit写塔州大麦与南埃斯克河（South Esk River）水，铜壶带回流球。",
+          "subRegion": "西联（Western Junction）",
+          "style": "单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "机库建于1932年。Visit写元旦、耶稣受难日、澳新军团日、圣诞、节礼日关闭。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Hangar 17, 287 Evandale Road, Western Junction TAS 7212。航站楼沿Evandale Road往南，Qantas货运、Aero Club与Hangar 17共用停车场北端。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6391 9140。info@launcestondistillery.com.au。导览10:00–15:00。无障碍：碎石停车场坡度小，可停在门口。"
+          },
+          {
+            "label": "品鉴",
+            "text": "Guided Tasting约30分钟20澳元/人；Distillery Tour & Tasting约1小时30澳元/人。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Hangar 17, 287 Evandale Road, Western Junction TAS 7212"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6391 9140（+61 3 6391 9140）；邮箱：info@launcestondistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周六10:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "劳伦尼",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Lawrenny Estate Distillery",
+      "region": "塔斯马尼亚·中央高地（Central Highlands）",
+      "town": "Ouse",
+      "postcode": "7140",
+      "info": {
+        "name": "劳伦尼（Lawrenny Estate Distillery）",
+        "desc": "Lawrenny Estate Distillery在乌斯（Ouse），6485 Lyell Highway。Cellar Door正文写每日10:00–16:00。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "庄园种大麦，门口蒸馏单一麦芽。沿上德文特河（Upper River Derwent）进园。",
+          "subRegion": "中央高地（Central Highlands）",
+          "style": "单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "官网写田到瓶。联系人Jensen Farley。页脚另写每日10:00–17:00，对外只取正文16:00。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "6485 Lyell Highway, Ouse。官网写距霍巴特（Hobart）88公里，开车穿过庄园地。"
+          },
+          {
+            "label": "预约",
+            "text": "电话+61 438 966 020。无公开邮箱。"
+          },
+          {
+            "label": "品鉴",
+            "text": "门店可品可买。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "6485 Lyell Highway, Ouse TAS 7140"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0438 966 020（+61 438 966 020）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "贝尔格罗夫",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Belgrove Distillery",
+      "region": "塔斯马尼亚·肯普顿（Kempton）",
+      "town": "Kempton",
+      "postcode": "7030",
+      "info": {
+        "name": "贝尔格罗夫（Belgrove Distillery）",
+        "desc": "Belgrove Distillery在肯普顿（Kempton），3121 Midland Highway。官网写仅预约。农场自种黑麦，现场发芽、发酵、蒸馏、入桶。",
+        "tags": [
+          "品鉴室",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "100%黑麦威士忌。About写铜壶自造，用邻站废食用油做生物柴油烧壶；酒糟喂羊；冷却水来自坝，屋顶雨水酿酒。",
+          "subRegion": "肯普顿（Kempton）",
+          "style": "黑麦威士忌"
+        },
+        "story": {
+          "summary": "About以第一人称写自种黑麦、闭环用水与柴油。官网未写开厂年。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "3121 Midland Highway, Kempton TAS 7030。"
+          },
+          {
+            "label": "预约",
+            "text": "须预约。手机0409 144 560或0450 558 124。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "3121 Midland Highway, Kempton TAS 7030"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0409 144 560（+61 409 144 560）、0450 558 124（+61 450 558 124）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "仅预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "印象湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Impression Bay Distillery",
+      "region": "塔斯马尼亚·普雷梅德纳（Premaydena）",
+      "town": "Premaydena",
+      "postcode": "7185",
+      "info": {
+        "name": "印象湾（Impression Bay Distillery）",
+        "desc": "Impression Bay Distillery在普雷梅德纳（Premaydena），15 Coolstore Road，塔斯曼半岛（Tasman Peninsula）诺福克湾（Norfolk Bay）岸上。做金酒。访客欢迎，须预约。",
+        "tags": [
+          "品鉴室",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "半岛农地与海边植物入金酒。室内外均可品，外场可看印象湾与远处惠灵顿山／库纳尼（Mount Wellington / kunanyi）。",
+          "subRegion": "普雷梅德纳（Premaydena）",
+          "style": "金酒"
+        },
+        "story": {
+          "summary": "铜壶为德国手工锤制。官网未写固定公开钟点，只写电话预约。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "15 Coolstore Rd, Premaydena TAS 7185。"
+          },
+          {
+            "label": "预约",
+            "text": "须预约。电话(03) 6250 3183（+61 3 6250 3183）；邮箱info@impressionbay.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "室内外品鉴区可品金酒；价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "15 Coolstore Rd, Premaydena TAS 7185"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6250 3183（+61 3 6250 3183）；邮箱：info@impressionbay.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "仅预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "希尔伍德",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hillwood Whisky",
+      "region": "塔斯马尼亚北部·希尔伍德（Hillwood）",
+      "town": "Hillwood",
+      "postcode": "7252",
+      "info": {
+        "name": "希尔伍德（Hillwood Whisky）",
+        "desc": "Hillwood Whisky的Tamar Valley Distillery在希尔伍德（Hillwood），26 Ridge Street，塔玛河（Tamar / kanamaluka）东岸。做单一麦芽。访客须预约，确认后发路线。",
+        "tags": [
+          "品鉴室",
+          "导览",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "塔玛谷家庭蒸馏。约600升铜壶自设计，二次蒸馏。单桶、原桶强度装瓶为主。",
+          "subRegion": "希尔伍德（Hillwood）",
+          "style": "单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "官网写2018年起蒸馏，2020年首发。朗塞斯顿（Launceston）约20分钟车程。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "26 Ridge Street, Hillwood TAS 7252。预约确认后会发详细路线。"
+          },
+          {
+            "label": "预约",
+            "text": "须预约。电话0408 483 329（+61 408 483 329）；邮箱info@hillwoodwhisky.com.au。请说明日期与人数。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可在桶房与壶边品鉴；价格与内容以预约确认为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "26 Ridge Street, Hillwood TAS 7252"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0408 483 329（+61 408 483 329）；邮箱：info@hillwoodwhisky.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "仅预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "斯普林湾剑桥",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Spring Bay Distillery Cambridge",
+      "region": "塔斯马尼亚·剑桥（Cambridge）",
+      "town": "Cambridge",
+      "postcode": "7170",
+      "info": {
+        "name": "斯普林湾剑桥（Spring Bay Distillery Cambridge）",
+        "desc": "Spring Bay Distillery剑桥门店与田到瓶蒸馏厂在剑桥（Cambridge），205 Kennedy Drive，霍巴特机场旁。与东岸斯普林海滩（Spring Beach）起点门店分列。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "此处做谷物到瓶威士忌，有约2500升铜壶。可品金酒、伏特加与单一麦芽，含限定与Solera体验。",
+          "subRegion": "剑桥（Cambridge）",
+          "style": "单一麦芽威士忌、金酒、伏特加"
+        },
+        "story": {
+          "summary": "品牌起点在斯普林海滩；剑桥为近机场生产与访客主场。本条只写剑桥。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "205 Kennedy Drive, Cambridge TAS 7170。霍巴特市区约15分钟，机场数分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "门店电话0448 160 670（+61 448 160 670）；总询admin@springbaydistillery.com.au。导览多见11:00与14:00，约30分钟，建议订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "金酒飞行起约15澳元，威士忌飞行起约20澳元；导览与品鉴组合约50澳元/人。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "205 Kennedy Drive, Cambridge TAS 7170"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0448 160 670（+61 448 160 670）；邮箱：admin@springbaydistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周六10:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "亚当斯",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Adams Distillery",
+      "region": "塔斯马尼亚·珀斯（Perth）",
+      "town": "Perth",
+      "postcode": "7300",
+      "info": {
+        "name": "亚当斯（Adams Distillery）",
+        "desc": "Adams Distillery在珀斯（Perth，塔斯马尼亚），Glen Ireh Estate，7 Eskleigh Road。Contact写周三至周日11:00–16:00。耶稣受难日、圣诞关闭。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "门店可品单一麦芽与金酒，亦有鸡尾酒、无酒精与奶酪拼盘。导览页写蒸馏厂重建期间导览暂停。",
+          "subRegion": "珀斯（Perth）",
+          "style": "单一麦芽威士忌、金酒"
+        },
+        "story": {
+          "summary": "Opening Hours另页曾写每日10:00–17:00，对外门店钟点只取Contact。入口从珀斯南端环岛进Eskleigh Road。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Glen Ireh Estate, 7 Eskleigh Road, Perth TAS 7300。"
+          },
+          {
+            "label": "预约",
+            "text": "散客门店一般可不订。总机0447 929 447（+61 447 929 447）；邮箱info@adamsdistillery.com.au。活动/场地0447 909 087。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品威士忌与金酒飞行；买瓶规则以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "7 Eskleigh Road, Perth TAS 7300"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0447 929 447（+61 447 929 447）；邮箱：info@adamsdistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日11:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "基拉拉",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Killara Distillery",
+      "region": "塔斯马尼亚·里奇蒙（Richmond）",
+      "town": "Richmond",
+      "postcode": "7025",
+      "info": {
+        "name": "基拉拉（Killara Distillery）",
+        "desc": "Killara Distillery在里奇蒙（Richmond），32 Ogilvie Lane。官网Opening Hours写周二至周五10:00–16:00、周六11:00–16:00，周日周一与公众假日关闭。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "第二代家庭蒸馏。单一麦芽、Apothecary金酒与季节利口酒；园内自种大麦、香草与果。可做金酒/威士忌调配体验。",
+          "subRegion": "里奇蒙（Richmond）",
+          "style": "单一麦芽威士忌、金酒、利口酒"
+        },
+        "story": {
+          "summary": "酒牌90367，2020年8月签发。每月第二个周五晚间常有现场音乐与简餐活动，以当月公告为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "32 Ogilvie Lane, Richmond TAS 7025。信箱PO Box 190 Richmond TAS 7025。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0439 617 564（+61 439 617 564）；邮箱admin@killaradistillery.com。调配与蒸馏学校体验建议先订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "门店可品系列；体验类价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "32 Ogilvie Lane, Richmond TAS 7025"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0439 617 564（+61 439 617 564）；邮箱：admin@killaradistillery.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周二至周五10:00–16:00，周六11:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "斯普林湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Spring Bay Distillery",
+      "region": "塔斯马尼亚·斯普林海滩（Spring Beach）",
+      "town": "Spring Beach",
+      "postcode": "7190",
+      "info": {
+        "name": "斯普林湾（Spring Bay Distillery）",
+        "desc": "Spring Bay Distillery起点门店在斯普林海滩（Spring Beach），6 Hoods Road。周三至周日11:00–15:00。剑桥（Cambridge）生产门店另条。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "东岸起点店，面斯普林湾。官网写屋顶雨水与海盐雾影响酿造用水。金酒飞行起约15澳元，威士忌飞行起约20澳元。",
+          "subRegion": "斯普林海滩（Spring Beach）",
+          "style": "单一麦芽威士忌、金酒、伏特加"
+        },
+        "story": {
+          "summary": "品牌起源址；田到瓶蒸馏在剑桥Kennedy Drive。周六另有萨拉曼卡市场档。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "6 Hoods Road, Spring Beach TAS 7190，近奥福德（Orford）。"
+          },
+          {
+            "label": "预约",
+            "text": "起点店0417 351 663（+61 417 351 663）；总询admin@springbaydistillery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "金酒/威士忌飞行与Velvet Lounge高端品鉴；价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "6 Hoods Road, Spring Beach TAS 7190"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0417 351 663（+61 417 351 663）；邮箱：admin@springbaydistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日11:00–15:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "麦克亨利",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "McHenry Distillery And Brewery",
+      "region": "塔斯马尼亚·阿瑟港（Port Arthur）",
+      "town": "Port Arthur",
+      "postcode": "7182",
+      "info": {
+        "name": "麦克亨利（McHenry Distillery And Brewery）",
+        "desc": "McHenry Distillery门店在阿瑟港（Port Arthur），229 Radnor Road。Visit写工作日12:00–16:00。导览12:00与14:00，须先订。本条只写此门店。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "塔斯曼半岛林中，自称澳大利亚最南家庭威士忌蒸馏厂之一。可品威士忌、金酒等；同址亦有啤酒。",
+          "subRegion": "阿瑟港（Port Arthur）",
+          "style": "威士忌、金酒、啤酒"
+        },
+        "story": {
+          "summary": "过阿瑟港历史遗址再开约五分钟，左转Radnor Road，单车道土路约2公里。可携儿童；牵引绳犬可入。有两台Tesla Destination Charger（最大14kW）。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "229 Radnor Road, Port Arthur TAS 7182。免费碎石停车。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0493 357 723（+61 493 357 723）；邮箱contact@mchenrydistillery.com.au。导览须先订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "门店可品可买，含门店限定；具体套餐以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "229 Radnor Road, Port Arthur TAS 7182"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0493 357 723（+61 493 357 723）；邮箱：contact@mchenrydistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "工作日12:00–16:00；导览12:00、14:00须预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "沃布斯港",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Waubs Harbour Distillery",
+      "region": "塔斯马尼亚·比切诺镇（Bicheno）",
+      "town": "Bicheno",
+      "postcode": "7215",
+      "info": {
+        "name": "沃布斯港（Waubs Harbour Distillery）",
+        "desc": "Waubs Harbour Distillery在比切诺镇（Bicheno），42 Waubs Esplanade。周一至周六只接受预约导览与品鉴，无散客钟点。",
+        "tags": [
+          "品鉴室",
+          "导览",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "东岸海边单一麦芽。原牡蛎育苗场，现用海水冷却，有多间滨海保税仓。",
+          "subRegion": "比切诺镇（Bicheno）",
+          "style": "单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "Polmear家族经营。预订约提前四周开放；私导询info@waubsharbourwhisky.com。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "42 Waubs Esp, Bicheno TAS 7215。"
+          },
+          {
+            "label": "预约",
+            "text": "须网上订。邮箱info@waubsharbourwhisky.com。场次以预订页为准。"
+          },
+          {
+            "label": "品鉴",
+            "text": "导览含品鉴约70澳元；纯品鉴约40澳元。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "42 Waubs Esp, Bicheno TAS 7215"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：info@waubsharbourwhisky.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周六仅预约导览/品鉴（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "拉克霍巴特",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "LARK Distillery Hobart Cellar Door",
+      "region": "塔斯马尼亚·霍巴特（Hobart）",
+      "town": "Hobart",
+      "postcode": "7000",
+      "info": {
+        "name": "拉克霍巴特（LARK Distillery Hobart Cellar Door）",
+        "desc": "LARK Cellar Door在霍巴特（Hobart）滨水，14 Davey Street。原蒸馏与保税仓，现为门店。官网写每日11:00–19:00。与庞特维尔（Pontville）生产园分列。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "全系列LARK单一麦芽及门店限定，亦售Forty Spotted金酒。生产在Pontville，不在本址。可点飞行；另有Welcome to LARK与Fuse调配场次，时段以预订页为准。",
+          "subRegion": "霍巴特（Hobart）",
+          "style": "单一麦芽威士忌、金酒"
+        },
+        "story": {
+          "summary": "门店页写现代塔州威士忌运动早期起步于此。本条只写霍巴特门店。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "14 Davey Street, Hobart TAS 7000。下层无障碍入口走Morrison Street（官网写改造未完）。无餐；The Still（30 Argyle Street）餐食从约16:00。"
+          },
+          {
+            "label": "预约",
+            "text": "散客品鉴可直接到。团体走Events。电话(03) 6231 9088（+61 3 6231 9088）。Welcome to LARK与Fuse建议订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可点飞行；楼上包间可订。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "14 Davey Street, Hobart TAS 7000"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6231 9088（+61 3 6231 9088）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–19:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "南方野性",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Southern Wild Distillery",
+      "region": "塔斯马尼亚·德文港（Devonport）",
+      "town": "Devonport",
+      "postcode": "7310",
+      "info": {
+        "name": "南方野性（Southern Wild Distillery）",
+        "desc": "Southern Wild Distillery在德文港（Devonport），Tenancy 5/13–17 Oldaker Street，Market Square Pavilion。对外品牌Dasher + Fisher。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "西北岸金酒。About写品牌取名Dasher、Fisher两条河。网店有Ocean Gin、Blackberry Gin、Raspberry Gin等。",
+          "subRegion": "德文港（Devonport）",
+          "style": "金酒"
+        },
+        "story": {
+          "summary": "About写2017年前后在西北岸建厂。Contact页明确列出周一9:00–17:00；其余日建议先电话确认。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "Tenancy 5/13-17 Oldaker St, Devonport TAS 7310，Market Square Pavilion内。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6423 5981（+61 3 6423 5981）；邮箱admin@southernwilddistillery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品Dasher + Fisher金酒系列；价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Tenancy 5/13-17 Oldaker St, Devonport TAS 7310"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6423 5981（+61 3 6423 5981）；邮箱：admin@southernwilddistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一9:00–17:00；其余日建议先联系确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "炼金",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Alchymia Distillery",
+      "region": "塔斯马尼亚·桌角（Table Cape）",
+      "town": "Table Cape",
+      "postcode": "7325",
+      "info": {
+        "name": "炼金（Alchymia Distillery）",
+        "desc": "Alchymia Distillery在桌角（Table Cape），599 Tollymore Road。品鉴室周五至周日12:00–16:00。仅接待18岁以上。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "家庭小批量单一麦芽、金酒、伏特加与利口酒。可订Bond Store桶边威士忌品鉴、Gin Station与自制金酒等体验。",
+          "subRegion": "桌角（Table Cape）",
+          "style": "单一麦芽威士忌、金酒、伏特加、利口酒"
+        },
+        "story": {
+          "summary": "页脚写Sarah Packwood-Hollings（2016）。Head Distiller为Matt。现场仅18岁以上。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "599 Tollymore Road, Table Cape TAS 7325。"
+          },
+          {
+            "label": "预约",
+            "text": "散客品鉴室可不订。导览与体验须订，电话Sarah 0447 619 291（+61 447 619 291）；邮箱info@alchymiadistillery.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有本地拼盘、品鉴与鸡尾酒。Bond Store威士忌品鉴约80澳元、1–1.5小时。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "599 Tollymore Road, Table Cape TAS 7325"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0447 619 291（+61 447 619 291）；邮箱：info@alchymiadistillery.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周日12:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "西部台地",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Western Tiers Distillery",
+      "region": "塔斯马尼亚·韦斯特伯里（Westbury）",
+      "town": "Westbury",
+      "postcode": "7303",
+      "info": {
+        "name": "西部台地（Western Tiers Distillery）",
+        "desc": "Western Tiers Distillery在韦斯特伯里（Westbury），67 Meander Valley Road。Cellar Door写每日10:00–16:00。",
+        "tags": [
+          "品鉴室",
+          "简餐"
+        ],
+        "terroir": {
+          "summary": "用水关联大西部山脉（Great Western Tiers）一带。系列有威士忌、金酒、伏特加。可配简餐与鸡尾酒。",
+          "subRegion": "韦斯特伯里（Westbury）",
+          "style": "威士忌、金酒、伏特加"
+        },
+        "story": {
+          "summary": "导览多见每日11:00与14:00。门店建议订座。另有夜间活动以当月公告为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "67 Meander Valley Road, Westbury TAS 7303。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0487 111 781（+61 487 111 781）；邮箱info@westerntiersdistillery.com.au。Cellar Door建议订座。"
+          },
+          {
+            "label": "品鉴",
+            "text": "有简餐、鸡尾酒与烈酒飞行；价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "简餐"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "67 Meander Valley Road, Westbury TAS 7303"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0487 111 781（+61 487 111 781）；邮箱：info@westerntiersdistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "哈特肖恩",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hartshorn Distillery",
+      "region": "塔斯马尼亚·伯奇斯湾（Birchs Bay）",
+      "town": "Birchs Bay",
+      "postcode": "7162",
+      "info": {
+        "name": "哈特肖恩（Hartshorn Distillery）",
+        "desc": "Hartshorn Distillery在伯奇斯湾（Birchs Bay），59 Devlyns Road。与格兰德维（Grandvewe）共用品鉴屋。周五至周一11:00–15:00。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "羊乳清金酒与伏特加。同场有Grandvewe绵羊奶酪。北望当特卡斯托海峡（D’Entrecasteaux Channel），南望布鲁尼岛（Bruny Island）。",
+          "subRegion": "伯奇斯湾（Birchs Bay）",
+          "style": "羊乳清金酒与伏特加"
+        },
+        "story": {
+          "summary": "电话与格兰德维同号。圣诞、节礼日、耶稣受难日关闭。大团私导走info@grandvewe.com.au。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "59 Devlyns Road, Birchs Bay TAS 7162。霍巴特以南约40分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6267 4099（+61 3 6267 4099）；邮箱info@hartshorndistillery.com.au。Tasting Teaser线上建议至少提前1小时；周五至周一可散客。"
+          },
+          {
+            "label": "品鉴",
+            "text": "Hosted Tasting Teaser约30澳元/人；自助拼盘、Whole Shee(p)Bang与金酒调配等另有价目。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "59 Devlyns Road, Birchs Bay TAS 7162"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6267 4099（+61 3 6267 4099）；邮箱：info@hartshorndistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周五至周一11:00–15:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "特纳蒸馏",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Turner Stillhouse",
+      "region": "塔斯马尼亚·罗斯维尔斯（Rosevears）",
+      "town": "Rosevears",
+      "postcode": "7277",
+      "info": {
+        "name": "特纳蒸馏（Turner Stillhouse）",
+        "desc": "Turner Stillhouse在罗斯维尔斯（Rosevears），1A Waldhorn Drive。Contact写每日10:00–17:00，可品鉴、导览与鸡尾酒。",
+        "tags": [
+          "品鉴室",
+          "导览",
+          "鸡尾酒"
+        ],
+        "terroir": {
+          "summary": "塔玛谷。品牌Three Cuts金酒/伏特加与Rosevears威士忌。大团建议预约。",
+          "subRegion": "罗斯维尔斯（Rosevears）",
+          "style": "金酒、伏特加、威士忌"
+        },
+        "story": {
+          "summary": "导览场次多见11:00与13:30；品鉴多在10:00–16:00时段内，以日历为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "1A Waldhorn Drive, Rosevears TAS 7277。"
+          },
+          {
+            "label": "预约",
+            "text": "电话(03) 6776 1414（+61 3 6776 1414）；邮箱info@turnerstillhouse.com。大团建议订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品金酒、伏特加与威士忌；亦可点鸡尾酒。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览",
+          "鸡尾酒"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "1A Waldhorn Drive, Rosevears TAS 7277"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6776 1414（+61 3 6776 1414）；邮箱：info@turnerstillhouse.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–17:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "德文特蒸馏",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Derwent Distillery",
+      "region": "塔斯马尼亚·德罗梅达里（Dromedary）",
+      "town": "Dromedary",
+      "postcode": "7030",
+      "info": {
+        "name": "德文特蒸馏（Derwent Distillery）",
+        "desc": "Derwent Distillery门店在德罗梅达里（Dromedary），715 Boyer Road，德文特河（Derwent River）边。Visit写周三至周五11:00–16:00，公众假日关闭。本条只写此门店。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "德文特河谷小批量金酒、单一麦芽与利口酒。导览须订，含多款品鉴，可含桶边。电池角（Battery Point）另有品鉴屋，不在本条。",
+          "subRegion": "德罗梅达里（Dromedary）",
+          "style": "单一麦芽威士忌、金酒、利口酒"
+        },
+        "story": {
+          "summary": "霍巴特以北约25分钟。周六萨拉曼卡市场常有档。酒牌93387。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "715 Boyer Road, Dromedary TAS 7030。"
+          },
+          {
+            "label": "预约",
+            "text": "散客门店可走入。导览须订。邮箱info@derwentdistillery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "导览含四款品鉴，结束后门店购酒常减10澳元。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "715 Boyer Road, Dromedary TAS 7030"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：info@derwentdistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周五11:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "漂泊终点",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Drifters End Distilling Company",
+      "region": "塔斯马尼亚·剑桥（Cambridge）",
+      "town": "Cambridge",
+      "postcode": "7170",
+      "info": {
+        "name": "漂泊终点（Drifters End Distilling Company）",
+        "desc": "Drifters End Distilling Company在剑桥（Cambridge），4 Cessna Way。夏季（9–5月）周三至周日10:00–16:00；冬季（6–8月）同日10:00–15:30。所列日也可能临时关门，出发前看其社交。",
+        "tags": [
+          "品鉴室",
+          "导览"
+        ],
+        "terroir": {
+          "summary": "机场旁小批量威士忌、金酒与利口酒。可品现酒与桶边威士忌，可买门店限定。",
+          "subRegion": "剑桥（Cambridge）",
+          "style": "威士忌、金酒、利口酒"
+        },
+        "story": {
+          "summary": "品鉴最晚开场夏季约15:30、冬季约15:00。导览多在周三至周五、须预约。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "4 Cessna Way, Cambridge TAS 7170。Kennedy Drive转Cherokee Drive再左转Cessna Way，右手第二户。"
+          },
+          {
+            "label": "预约",
+            "text": "电话0459 824 965（+61 459 824 965）；邮箱info@driftersenddistilling.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "品鉴约15澳元/人，买酒免收；导览另有价目。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "4 Cessna Way, Cambridge TAS 7170"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0459 824 965（+61 459 824 965）；邮箱：info@driftersenddistilling.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周三至周日10:00–16:00（9–5月）；6–8月10:00–15:30（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "众世界朗姆",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Many Worlds Rum",
+      "region": "塔斯马尼亚南部·新诺福尔（New Norfolk）",
+      "town": "New Norfolk",
+      "postcode": "7140",
+      "info": {
+        "name": "众世界朗姆（Many Worlds Rum，原New Norfolk Distillery）",
+        "desc": "Many Worlds Rum即原New Norfolk Distillery，2026年中更名。家族经营，在新诺福尔（New Norfolk）Willow Court旧医院园区内专做朗姆与甘蔗酒。现场发酵、蒸馏、装瓶与陈年。品鉴室与导览每日11:00–16:00，散客可走入，6人及以上建议预订。",
+        "tags": [
+          "品鉴室",
+          "导览",
+          "酒吧",
+          "可带犬"
+        ],
+        "terroir": {
+          "summary": "德文特河谷。自2019年起以糖蜜为主自行发酵。现有Near Horizon Spiced、Project Furiosa、Drone Riot、Misty Valley Silver、Dormant Star、Pillar of Autumn烟熏枫糖鸡尾酒，以及Voor Vader、Martian Sky、Mos Australis等利口酒，另有Jovian Wilderness金酒。",
+          "subRegion": "德文特河谷（Derwent Valley）·新诺福尔（New Norfolk）",
+          "style": "朗姆、甘蔗酒、利口酒；另有金酒"
+        },
+        "story": {
+          "summary": "创办人Tarrant Derksen在萨拉曼卡小酒馆意识到塔州没有专做朗姆的蒸馏厂，赴美国受训后开办。厂与品鉴室在Willow Court。2026年中改为Many Worlds Rum。",
+          "timeline": [
+            {
+              "year": "2019",
+              "title": "开厂",
+              "desc": "以New Norfolk Distillery之名在新诺福尔现场发酵、蒸馏、装瓶与陈年。"
+            },
+            {
+              "year": "2026",
+              "title": "更名",
+              "desc": "对外品牌改为Many Worlds Rum，厂址与团队不变。"
+            }
+          ]
+        },
+        "awards": [
+          {
+            "title": "Best Cane Spirit（Drone Riot Wild Fermented Silver Spirit）",
+            "year": "2022",
+            "issuer": "Australian Rum Awards"
+          },
+          {
+            "title": "World's Best Traditional Spiced Rum（Near Horizon Spiced）",
+            "year": "2025",
+            "issuer": "World Rum Awards"
+          },
+          {
+            "title": "World's Best Contemporary & Botanical Spiced Rum（Project Furiosa Australian Spiced）",
+            "year": "2025",
+            "issuer": "World Rum Awards"
+          },
+          {
+            "title": "World's Best Sugarcane Spirit（Drone Riot Wild Fermented Silver Spirit）",
+            "year": "2025",
+            "issuer": "World Rum Awards"
+          },
+          {
+            "title": "World's Best Traditional Spiced Rum（Near Horizon Spiced）",
+            "year": "2026",
+            "issuer": "World Rum Awards"
+          },
+          {
+            "title": "Production Team of the Year",
+            "year": "2026",
+            "issuer": "World Rum Awards"
+          },
+          {
+            "title": "World's Best Traditional Spiced Rum（Near Horizon Spiced）",
+            "year": "2026",
+            "issuer": "World Drink Awards"
+          }
+        ],
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "60 Humphrey Street, New Norfolk TAS 7140。Willow Court园区。距霍巴特约30分钟车程，距新诺福尔镇中心约10分钟步行。"
+          },
+          {
+            "label": "预约",
+            "text": "散客可走入。6人及以上建议预订。私人团请电话。hellothere@manyworldsrum.com；sales@newnorfolkdistillery.com；0491 651 636（+61 491 651 636）。"
+          },
+          {
+            "label": "品鉴与导览",
+            "text": "导览含品鉴45–60分钟、35澳元/人，不含品鉴10澳元/人。单独引导品鉴20–30分钟、20澳元/人（四款烈酒加一款利口酒）。须18岁以上方可品鉴；18岁以下免费。生产区须随团进入。价格以当日公示为准。"
+          },
+          {
+            "label": "酒吧",
+            "text": "The Electric Oasis周五至周日12:00–16:00。酒吧营业时有小食。"
+          },
+          {
+            "label": "体验课",
+            "text": "可预约自调香料朗姆、定制品鉴与一日蒸馏体验。价格与人数以预约时确认为准。"
+          },
+          {
+            "label": "市集",
+            "text": "每周六8:30–15:00在霍巴特萨拉曼卡市场152号摊（Irish Murphy's前）。朗塞斯顿Harvest Market部分周六出摊，日期以官网为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览",
+          "酒吧",
+          "活动场地",
+          "可带犬",
+          "网店"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "60 Humphrey Street, New Norfolk TAS 7140"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0491 651 636（+61 491 651 636）；邮箱：hellothere@manyworldsrum.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–16:00。酒吧周五至周日12:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "地狱火崖",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Hellfire Bluff Distillery",
+      "region": "塔斯马尼亚·布默湾（Boomer Bay）",
+      "town": "Boomer Bay",
+      "postcode": "7177",
+      "info": {
+        "name": "地狱火崖（Hellfire Bluff Distillery）",
+        "desc": "Hellfire Bluff Distillery在布默湾（Boomer Bay），55 Craig's Hill Road，Daly Farm。Contact写每日10:00–16:00。小团可不订，6人及以上建议先邮件。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "俯瞰马里恩湾（Marion Bay）。首页写金酒、伏特加、利口酒与spritz，用水为本地雨水。品鉴吧在生产场地内，可看到壶，无正式导览。",
+          "subRegion": "布默湾（Boomer Bay）",
+          "style": "金酒、伏特加、利口酒"
+        },
+        "story": {
+          "summary": "农作三十多年后开蒸馏。Visit页电话0492 276 561；邮编以Contact的7177为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "55 Craig's Hill Road, Boomer Bay TAS 7177。"
+          },
+          {
+            "label": "预约",
+            "text": "小团一般可不订。6人及以上建议先发administrator@hellfirebluff.com.au。电话0492 276 561（+61 492 276 561）。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品金酒、土豆伏特加与利口酒；无正式导览。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "awards": [
+          {
+            "title": "Dest Aus Varietal",
+            "year": "2022",
+            "issuer": "World Vodka Awards"
+          },
+          {
+            "title": "Gold",
+            "year": "2022",
+            "issuer": "San Francisco World Spirits Competition"
+          }
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "55 Craig's Hill Road, Boomer Bay TAS 7177"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0492 276 561（+61 492 276 561）；邮箱：administrator@hellfirebluff.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日10:00–16:00（AEST，澳大利亚东部标准时间）；钟点以当日公示为准"
+          }
+        ]
+      }
+    },
+    {
+      "title": "韦弗利",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Waverley Distillery",
+      "region": "塔斯马尼亚·奥福德（Orford）",
+      "town": "Orford",
+      "postcode": "7190",
+      "info": {
+        "name": "韦弗利（Waverley Distillery）",
+        "desc": "Waverley Distillery在奥福德（Orford），195 Alma Road。门店页写每日11:00–16:00，免费品鉴。俯瞰玛丽亚岛（Maria Island）与墨丘利水道（Mercury Passage）。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "东岸金酒。品牌与奥特兰兹（Oatlands）附近Waverley庄园有关；有大黄、樱桃等果味金酒。",
+          "subRegion": "奥福德（Orford）",
+          "style": "金酒"
+        },
+        "story": {
+          "summary": "联系人Mike、Sophie。第三方曾写改名与露营，本条仍用现官网名Waverley Distillery。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "195 Alma Road, Orford TAS 7190。"
+          },
+          {
+            "label": "预约",
+            "text": "Mike 0418 125 079（+61 418 125 079）；Sophie 0481 068 198（+61 481 068 198）。mike@waverleydistillery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "门店页写免费品鉴。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "195 Alma Road, Orford TAS 7190"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0418 125 079（+61 418 125 079）；邮箱：mike@waverleydistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "每日11:00–16:00（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "达纳利湾",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Dunalley Bay Distillery",
+      "region": "塔斯马尼亚·默邓纳（Murdunna）",
+      "town": "Murdunna",
+      "postcode": "7178",
+      "info": {
+        "name": "达纳利湾（Dunalley Bay Distillery）",
+        "desc": "Dunalley Bay Distillery品鉴棚在默邓纳（Murdunna）海边，3530 Arthur Highway。官网要电话或WhatsApp问当日钟点。旧稿Fulham Road不是现接待点。",
+        "tags": [
+          "品鉴室",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "塔斯曼半岛口。棚内金酒，另有咖啡、点心、奶酪、本地酒与精酿。运河边另有The Ginnery，在达纳利（Dunalley）鱼市旁。",
+          "subRegion": "默邓纳（Murdunna）",
+          "style": "金酒"
+        },
+        "story": {
+          "summary": "Sandra与Mark接待。可带犬。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "品鉴棚：3530 Arthur Hwy, Murdunna TAS 7178。Ginnery在Denison运河、Dunalley Fish Market旁，可品金酒与自酿Dunalley Dark、Baron Dunalley。"
+          },
+          {
+            "label": "预约",
+            "text": "须当日电话或WhatsApp确认。Sandra 0412 464 464（+61 412 464 464）；Mark 0417 271 322（+61 417 271 322）。官网建议先订。"
+          },
+          {
+            "label": "品鉴",
+            "text": "棚内金酒；另有咖啡、点心、奶酪、本地酒与精酿。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "3530 Arthur Hwy, Murdunna TAS 7178"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "Sandra：0412 464 464（+61 412 464 464）；Mark：0417 271 322（+61 417 271 322）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "须当日电话或WhatsApp确认是否开放（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "诺恩萨奇",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Nonesuch Distillery",
+      "region": "塔斯马尼亚东南·福塞特（Forcett）",
+      "town": "Forcett",
+      "postcode": "7173",
+      "info": {
+        "name": "诺恩萨奇（Nonesuch Distillery）",
+        "desc": "Nonesuch Distillery在福塞特（Forcett），491 Arthur Highway，作业农场上的小批量工艺蒸馏厂。品鉴在蒸馏车间内，可能看到壶运转。计划到访当日建议先电话确认。",
+        "tags": [
+          "品鉴室",
+          "须确认当日"
+        ],
+        "terroir": {
+          "summary": "塔州气候昼夜温差影响桶陈。网店现有Dry Gin、塔州伏特加、黑莓利口酒、六年Pinot Noir桶单一麦芽及其桶强、Triple Grain威士忌、黑莓威士忌利口酒，以及BURDONS麦芽威士忌。",
+          "subRegion": "福塞特（Forcett）",
+          "style": "金酒、伏特加、单一麦芽与谷物威士忌、利口酒"
+        },
+        "story": {
+          "summary": "Rex与Annette创办。官方公司名为Stillworks Tas Pty Ltd，对外用Nonesuch Distillery。",
+          "timeline": [
+            {
+              "year": "2026",
+              "title": "六年酒龄单一麦芽",
+              "desc": "博客写首款六年酒龄陈述的单一麦芽（Pinot Noir桶）接近上市。"
+            }
+          ]
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "491 Arthur Highway, Forcett TAS 7173。通讯：PO Box 47, Dodges Ferry TAS 7173。到访请当日电话确认是否在厂。"
+          },
+          {
+            "label": "预约",
+            "text": "营业时间内致电(03) 6128 3836（+61 3 6128 3836）。亦可发info@nonesuchdistillery.com.au。"
+          },
+          {
+            "label": "到访须知",
+            "text": "在生产区内品鉴，请注意周围并听从工作人员指引。"
+          },
+          {
+            "label": "购酒配送",
+            "text": "网店订单一般两个工作日内发出（特殊要求除外）。须18岁以上签收。条款以结算页为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "网店"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "491 Arthur Highway, Forcett TAS 7173"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6128 3836（+61 3 6128 3836）；邮箱：info@nonesuchdistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周一至周三9:00–14:00，周五9:00–15:00；周四、周六、周日关闭。钟点可能当日变动，出发前建议确认（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "七K",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "7K Distillery",
+      "region": "塔斯马尼亚·新诺福尔（New Norfolk）",
+      "town": "New Norfolk",
+      "postcode": "7140",
+      "info": {
+        "name": "七K（7K Distillery）",
+        "desc": "7K Distillery品鉴屋在新诺福尔（New Norfolk），55 Hamilton Road。官网写周二至周五10:00–16:00；周六、周日、周一与公众假日关闭。Contact另写参观与导览须预约。",
+        "tags": [
+          "品鉴室",
+          "导览",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "Tours页写核心金酒有Tasmanian Raspberry、Bramble、Dry Chilli、Tasmanian Modern、Mediterranean Coastal，另有利口酒、伏特加与威士忌。",
+          "subRegion": "新诺福尔（New Norfolk）",
+          "style": "金酒、威士忌、伏特加、利口酒"
+        },
+        "story": {
+          "summary": "Trail现写appointment only，与官网品鉴屋固定钟点并存：对外以官网Contact/Tours为准——品鉴屋有固定钟点，参观与导览须预约。周六在萨拉曼卡市场。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "55 Hamilton Rd, New Norfolk TAS 7140。Tours页写距霍巴特CBD约45分钟。"
+          },
+          {
+            "label": "预约",
+            "text": "参观与导览须预约。电话(03) 6292 5011（+61 3 6292 5011）；邮箱hello@7kdistillery.com。可走官网预订链。"
+          },
+          {
+            "label": "品鉴",
+            "text": "周二至周五有五款金酒、全系列或三款威士忌场次，含厂内走看。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "55 Hamilton Rd, New Norfolk TAS 7140"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6292 5011（+61 3 6292 5011）；邮箱：hello@7kdistillery.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "品鉴屋周二至周五10:00–16:00；参观/导览须预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "博根路",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Bogan Road Distillery",
+      "region": "塔斯马尼亚·夸姆比布鲁克（Quamby Brook）",
+      "town": "Quamby Brook",
+      "postcode": "7304",
+      "info": {
+        "name": "博根路（Bogan Road Distillery）",
+        "desc": "Bogan Road Distillery在夸姆比布鲁克（Quamby Brook），711 Bogan Road，夸姆比崖（Quamby Bluff）脚下。官网写预约，或大门开着可走入。",
+        "tags": [
+          "品鉴室",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "西台地（Great Western Tiers）林缘。自蒸馏单一麦芽；亦以Tasmanian Whisky Selectors名装瓶单桶。",
+          "subRegion": "夸姆比布鲁克（Quamby Brook）",
+          "style": "威士忌"
+        },
+        "story": {
+          "summary": "Karin与Shane接待。Discover Tasmania与多家目录写711 Bogan Road；官网Contact未写门牌，到访前建议电话确认。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "711 Bogan Road, Quamby Brook TAS 7304。"
+          },
+          {
+            "label": "预约",
+            "text": "建议预约。电话0409 949 768（+61 409 949 768）；邮箱info@tasmanianwhiskyselectors.com.au。门开时可走入。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可导览与品鉴；内容以当日确认为准。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "导览"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "711 Bogan Road, Quamby Brook TAS 7304"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0409 949 768（+61 409 949 768）；邮箱：info@tasmanianwhiskyselectors.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "仅预约，或大门开着可走入（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "科拉林",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Corra Linn Distillery",
+      "region": "塔斯马尼亚·雷尔比亚（Relbia）",
+      "town": "Relbia",
+      "postcode": "7258",
+      "info": {
+        "name": "科拉林（Corra Linn Distillery）",
+        "desc": "Corra Linn Distillery在雷尔比亚（Relbia），93 Correa Drive，俯瞰北埃斯克河（North Esk River）谷。须预约；无固定公开钟点。",
+        "tags": [
+          "品鉴室",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "用水来自山间保护区入北埃斯克河。系列名Signature Drop单一麦芽；有壶与柱式蒸馏，三重蒸馏。",
+          "subRegion": "雷尔比亚（Relbia）",
+          "style": "单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "联系人John。多家目录写93 Correa Drive；官网未写门牌，到访以电话确认为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "93 Correa Drive, Relbia TAS 7258（目录门牌；到访前请电话确认）。"
+          },
+          {
+            "label": "预约",
+            "text": "须预约。电话0418 135 150（+61 418 135 150）；邮箱john@corralinndistillery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "预约后可厂内走看与品鉴；价格以当日确认为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "93 Correa Drive, Relbia TAS 7258"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0418 135 150（+61 418 135 150）；邮箱：john@corralinndistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "仅预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "德文特炮台点",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Derwent Distillery Battery Point Tasting House",
+      "region": "塔斯马尼亚·霍巴特（Hobart）",
+      "town": "Battery Point",
+      "postcode": "7004",
+      "info": {
+        "name": "德文特炮台点（Derwent Distillery Battery Point Tasting House）",
+        "desc": "Derwent Distillery炮台点品鉴屋在炮台点（Battery Point），46 Hampden Road。与德罗梅达里（Dromedary）厂址分列。可品全系列单一麦芽、Last Sanctuary金酒与利口酒。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "霍巴特历史滨水街区门店。生产在德文特河（Derwent River）岸Dromedary，本址只做品鉴与购瓶。",
+          "subRegion": "炮台点（Battery Point）",
+          "style": "单一麦芽威士忌、金酒、利口酒"
+        },
+        "story": {
+          "summary": "Visit页把本址与Dromedary品鉴室、萨拉曼卡市场摊位并列。本条只写炮台点门店。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "46 Hampden Road, Battery Point TAS 7004。厂址另见715 Boyer Road, Dromedary。"
+          },
+          {
+            "label": "预约",
+            "text": "散客品鉴一般可直接到。团体或活动发info@derwentdistillery.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品全系列威士忌、金酒与利口酒。价格以当日公示为准。"
+          },
+          {
+            "label": "市集",
+            "text": "每周六8:30–15:00在萨拉曼卡市场Davey Street端83号摊。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "46 Hampden Road, Battery Point TAS 7004"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：info@derwentdistillery.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周六、周一10:00–16:00；周日关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "下沼泽",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Lower Marsh Distillery",
+      "region": "塔斯马尼亚·中央高地（Central Highlands）",
+      "town": "Apsley",
+      "postcode": "7030",
+      "info": {
+        "name": "下沼泽（Lower Marsh Distillery）",
+        "desc": "Lower Marsh Distillery在阿普斯利（Apsley），644 Lower Marshes Road。田到瓶单一麦芽。官网现写品鉴室关闭，到厂须预约。",
+        "tags": [
+          "品鉴室",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "中央高地农场。自种、自麦芽、发酵、蒸馏与装瓶。桶曾用Frogmore Creek酒庄桶。",
+          "subRegion": "阿普斯利（Apsley）",
+          "style": "单一麦芽威士忌"
+        },
+        "story": {
+          "summary": "Steve Knight与Corey Hazelwood约2021年起办。第三方曾写周四至周六11:00–16:00，对外以官网「品鉴室现关闭、须预约」为准。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "644 Lower Marshes Rd, Apsley TAS 7030。"
+          },
+          {
+            "label": "预约",
+            "text": "须预约。Corey Hazelwood 0423 007 844（+61 423 007 844）；邮箱lowermarshdistillery@mail.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "预约确认后方可到厂品鉴；内容与价格以当日确认为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "644 Lower Marshes Rd, Apsley TAS 7030"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0423 007 844（+61 423 007 844）；邮箱：lowermarshdistillery@mail.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "仅预约；官网写品鉴室现关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "桑迪格雷",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Sandy Gray Whisky Company",
+      "region": "塔斯马尼亚西北·斯普雷顿（Spreyton）",
+      "town": "Spreyton",
+      "postcode": "7310",
+      "info": {
+        "name": "桑迪格雷（Sandy Gray Whisky Company）",
+        "desc": "Sandy Gray Whisky Company在斯普雷顿（Spreyton），摇篮海岸（Cradle Coast）小批量蒸馏厂。做单一麦芽、金酒、咖啡利口酒与柠檬酒。访客须预约。",
+        "tags": [
+          "品鉴室",
+          "须预约"
+        ],
+        "terroir": {
+          "summary": "西北岸，通往谢菲尔德（Sheffield）与中央高地。用水取自高地。金酒为伦敦干式，威士忌有桶强与约46%装瓶。",
+          "subRegion": "斯普雷顿（Spreyton）",
+          "style": "单一麦芽威士忌、金酒、利口酒"
+        },
+        "story": {
+          "summary": "Neil Gray与Bob Connor约2016年起办，纪念Neil之父Alexander James（Sandy）Gray。官网Contact未写固定钟点与完整门牌，到访须邮件预约。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "斯普雷顿（Spreyton）TAS 7310。目录常见48 Woodrising Avenue；到访前以邮件确认为准。"
+          },
+          {
+            "label": "预约",
+            "text": "须预约。邮箱information@sandygraywhisky.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "预约后可品威士忌与金酒等；价格以当日确认为准。"
+          }
+        ],
+        "services": [
+          "品鉴室"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "Spreyton TAS 7310（目录：48 Woodrising Avenue；请邮件确认）"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "邮箱：information@sandygraywhisky.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "仅预约（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "塔州藏红花",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Tas-Saff Growers Own Distillery",
+      "region": "塔斯马尼亚南部·休恩谷（Huon Valley）",
+      "town": "Glaziers Bay",
+      "postcode": "7109",
+      "info": {
+        "name": "塔州藏红花（Tas-Saff Growers Own Distillery）",
+        "desc": "Tas-Saff在格莱齐尔斯湾（Glaziers Bay），155 Dillons Hill Road，休恩谷（Huon Valley）藏红花农场兼蒸馏点。农场门店多数工作日开放，可品藏红花金酒、伏特加、茶与蜂巢。",
+        "tags": [
+          "品鉴室",
+          "须确认当日"
+        ],
+        "terroir": {
+          "summary": "自种藏红花入Grower's Own Saffron Gin（约42%）。用水为过滤塔州雨水。壶设计减少过滤，保留藏红花香。",
+          "subRegion": "格莱齐尔斯湾（Glaziers Bay）",
+          "style": "金酒、伏特加"
+        },
+        "story": {
+          "summary": "Terry与Nicky Noonan约1990年起种藏红花。Trail写工作日农场门，周六萨拉曼卡市场，周日关闭；作业农场，建议先电话。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "155 Dillons Hill Road, Glaziers Bay TAS 7109。"
+          },
+          {
+            "label": "预约",
+            "text": "建议先订。电话(03) 6295 1921（+61 3 6295 1921）。作业日可能在田里。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品藏红花茶、金酒、伏特加与蜂巢。价格以当日公示为准。"
+          },
+          {
+            "label": "市集",
+            "text": "周六在霍巴特萨拉曼卡市场；周日关闭。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "农场门店"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "155 Dillons Hill Road, Glaziers Bay TAS 7109"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：(03) 6295 1921（+61 3 6295 1921）"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "多数周一至周五农场门店；周六市集、周日关闭。建议先电话（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "温瑟姆",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Winsome Spirits",
+      "region": "塔斯马尼亚南部·休恩谷（Huon Valley）",
+      "town": "Woodstock",
+      "postcode": "7109",
+      "info": {
+        "name": "温瑟姆（Winsome Spirits）",
+        "desc": "Winsome Spirits在伍德斯托克（Woodstock），8524 Channel Highway，休恩谷（Huon Valley）微型蒸馏厂。玻璃暖房品鉴室，周四至周六11:00–17:00。做苦艾酒、金酒、伏特加与利口酒。",
+        "tags": [
+          "品鉴室",
+          "可预约"
+        ],
+        "terroir": {
+          "summary": "Channel Highway沿线。网店有Woodstock Gin、Charon等苦艾酒系列，以及Cassis、Framboise、Myrtille、Limoncello等Drink Me利口酒。原料侧重塔州本地。",
+          "subRegion": "休恩谷（Huon Valley）·伍德斯托克（Woodstock）",
+          "style": "苦艾酒、金酒、伏特加、利口酒"
+        },
+        "story": {
+          "summary": "Brian与Louise Hatfield经营。Discover Tasmania与Spirit of Tasmania列入休恩谷餐饮点，玻璃暖房作品鉴与零售。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "8524 Channel Highway, Woodstock TAS 7109。休恩谷Channel Highway沿线。"
+          },
+          {
+            "label": "预约",
+            "text": "固定开放日可走入；官网Find Us可订私人品鉴。电话0428 279 479（+61 428 279 479）；邮箱brian.hatfield@winsomespirits.com。"
+          },
+          {
+            "label": "品鉴",
+            "text": "玻璃暖房品鉴室可品苦艾酒、金酒、伏特加与利口酒。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "8524 Channel Highway, Woodstock TAS 7109"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0428 279 479（+61 428 279 479）；邮箱：brian.hatfield@winsomespirits.com"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周六11:00–17:00；周一至周三关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "德凯特维尔",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "deQuetteville Distillery",
+      "region": "塔斯马尼亚南部·休恩谷（Huon Valley）",
+      "town": "Ranelagh",
+      "postcode": "7109",
+      "info": {
+        "name": "德凯特维尔（deQuetteville Distillery）",
+        "desc": "deQuetteville Distillery在雷纳拉（Ranelagh），2 Louisa Street，休恩谷小批量金酒厂。周四至周日11:00–16:00开放。Garden Gin系列含Celery、Citrus、Mulberry等。",
+        "tags": [
+          "品鉴室"
+        ],
+        "terroir": {
+          "summary": "休恩谷镇区门店。Celery Gin偏园圃芹菜咸鲜；Citrus Gin柑橘与杜松；另有Mulberry Gin与Garden Gin礼盒。",
+          "subRegion": "休恩谷（Huon Valley）·雷纳拉（Ranelagh）",
+          "style": "金酒"
+        },
+        "story": {
+          "summary": "休恩谷Craft Spirits。目录与地图核门牌2 Louisa Street；公开钟点周四至周日11:00–16:00。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "2 Louisa Street, Ranelagh TAS 7109。休恩维尔（Huonville）近郊。"
+          },
+          {
+            "label": "预约",
+            "text": "开放日可到访；大团建议先联系。电话0409 850 905（+61 409 850 905）；邮箱contact@deqd.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品Garden Gin系列。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "零售"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "2 Louisa Street, Ranelagh TAS 7109"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0409 850 905（+61 409 850 905）；邮箱：contact@deqd.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周日11:00–16:00；周一至周三关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    },
+    {
+      "title": "威尔莫特山丘",
+      "img": "",
+      "imgSource": [],
+      "enTitle": "Wilmot Hills Orchard & Distillery",
+      "region": "塔斯马尼亚西北·下威尔莫特（Lower Wilmot）",
+      "town": "Lower Wilmot",
+      "postcode": "7310",
+      "info": {
+        "name": "威尔莫特山丘（Wilmot Hills Orchard & Distillery）",
+        "desc": "Wilmot Hills Orchard & Distillery在下威尔莫特（Lower Wilmot），407 Back Road。果园兼微型蒸馏厂，现场发酵、蒸馏与陈年。周四至周二10:00起开放，周三关闭；冬季约17:00、夏季约18:00打烊。",
+        "tags": [
+          "品鉴室",
+          "果园"
+        ],
+        "terroir": {
+          "summary": "摇篮海岸（Cradle Coast）近罗兰山（Mount Roland）。自有约11个苹果品种做苹果酒；蒸馏金酒、卡尔瓦多斯式苹果白兰地、苦艾酒、柠檬酒、樱桃酒、葡萄渣白兰地等小批量酒。",
+          "subRegion": "下威尔莫特（Lower Wilmot）",
+          "style": "金酒、苹果白兰地、苦艾酒、利口酒；另有苹果酒"
+        },
+        "story": {
+          "summary": "Discover Tasmania与Tasting Trail列入西北餐饮点。团品宜约15人内；客厅可包场。同址果园与蒸馏，主接待为品鉴室。"
+        },
+        "visitGuide": [
+          {
+            "label": "怎么去",
+            "text": "407 Back Road, Lower Wilmot TAS 7310。德文港（Devonport）约40分钟；摇篮山（Cradle Mountain）约1小时。"
+          },
+          {
+            "label": "预约",
+            "text": "散客开放日可入；团品与包场建议先订。电话0439 605 999（+61 439 605 999）；邮箱jl@miq.com.au。"
+          },
+          {
+            "label": "品鉴",
+            "text": "可品金酒、苹果白兰地、苦艾酒与利口酒等。价格以当日公示为准。"
+          }
+        ],
+        "services": [
+          "品鉴室",
+          "果园"
+        ],
+        "features": [
+          {
+            "icon": "#22c55e",
+            "title": "地址",
+            "desc": "407 Back Road, Lower Wilmot TAS 7310"
+          },
+          {
+            "icon": "#3b82f6",
+            "title": "联系方式",
+            "desc": "电话：0439 605 999（+61 439 605 999）；邮箱：jl@miq.com.au"
+          },
+          {
+            "icon": "#f59e0b",
+            "title": "营业时间",
+            "desc": "周四至周二10:00起，冬季约17:00、夏季约18:00打烊；周三关闭（AEST，澳大利亚东部标准时间）"
+          }
+        ]
+      }
+    }
+  ]
+}
